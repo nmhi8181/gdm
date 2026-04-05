@@ -1,0 +1,1766 @@
+﻿TY  - JOUR
+AU  - Hur, JW
+TI  - Fostering AI literacy: overcoming concerns and nurturing confidence among preservice teachers
+T2  - INFORMATION AND LEARNING SCIENCES
+LA  - English
+KW  - Preservice teachers
+KW  - AI literacy
+KW  - ChatGPT
+KW  - Generative AI
+KW  - AI in education
+KW  - Concerns-based adoption model
+KW  - Stages of concern
+KW  - ARTIFICIAL-INTELLIGENCE
+AB  - PurposeThis study aims to investigate how preservice teachers' stages of concern, beliefs, confidence and interest in AI literacy education evolve as they deepen their understanding of AI concepts and AI literacy education.Design/methodology/approachAI literacy lessons were integrated into a technology integration course for preservice teachers, and the impacts of the lessons were evaluated through a mixed-methods study. The Concerns-Based Adoption Model was employed as the analytical framework to explore participants' specific concerns related to AI.FindingsFindings revealed that participants initially lacked AI knowledge and awareness. However, targeted AI literacy education enhanced preservice teachers' awareness and confidence in teaching AI. While acknowledging AI's educational benefits, participants expressed ongoing concerns after AI literacy lessons, such as fears of teacher displacement and the potential adverse effects of incorporating generative AI on students' critical learning skills development.Originality/valueDespite the importance of providing preservice teachers with AI literacy skills and knowledge, research in this domain remains scarce. This study fills this gap by enhancing the AI-related knowledge and skills of future educators, while also identifying their specific concerns regarding the integration of AI into their future classrooms. The findings of this study offer valuable insights and guidelines for teacher educators to incorporate AI literacy education into teacher training programs.
+AD  - Auburn Univ, Dept Educ Fdn Leadership & Technol, Auburn, AL 36849 USAC3  - Auburn University SystemC3  - Auburn UniversityPU  - EMERALD GROUP PUBLISHING LTD
+PI  - Leeds
+PA  - Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE, ENGLAND
+SN  - 2398-5348
+SN  - 2398-5356
+J9  - INFORM LEARN SCI
+JI  - Inf. Learn. Sci.
+DA  - FEB 6
+PY  - 2025
+VL  - 126
+IS  - 1/2
+SP  - 56
+EP  - 74
+DO  - 10.1108/ILS-11-2023-0170
+C6  - JUL 2024
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001259922800001
+N1  - Times Cited in Web of Science Core Collection:  41
+Total Times Cited:  55
+Cited Reference Count:  50
+ER  -
+
+TY  - CPAPER
+AU  - Vogt, M
+AU  - Ferraioli, V
+AU  - Abou-Khalil, V
+AU  - Hollenstein, L
+AU  - Mondada, F
+AU  - Vogt, F
+ED  - Cristea, AI
+ED  - Walker, E
+ED  - Lu, Y
+ED  - Santos, OC
+ED  - Isotani, S
+TI  - Teachers' Perspectives on Using and Teaching Artificial Intelligence in Early Primary Education
+T2  - ARTIFICIAL INTELLIGENCE IN EDUCATION: POSTERS AND LATE BREAKING RESULTS, WORKSHOPS AND TUTORIALS, INDUSTRY AND INNOVATION TRACKS, PRACTITIONERS, DOCTORAL CONSORTIUM, BLUE SKY, AND WIDEAIED, AIED 2025, PT III
+LA  - English
+CP  - 26th International Conference on Artificial Intelligence in Education-AIED
+KW  - AI literacy
+KW  - primary school
+KW  - teacher interviews
+KW  - barriers
+KW  - TECHNOLOGY
+AB  - As artificial intelligence (AI) becomes increasingly integrated into various aspects of daily life, the need for AI literacy continues to grow. Accordingly, both educators and students must develop a critical understanding of AI systems and acquire the skills to apply them responsibly. However, AI literacy education is associated with barriers for teachers. This study examines teacher perspectives on AI literacy education through focus group discussions and single interviews with 18 primary school teachers from all of Switzerland (French- Italian- and German-speaking regions). For the analysis of the interviews, a summarizing qualitative content analysis was applied, incorporating barriers to technology integration and AI literacy education taken from the research literature. The analysis sheds light on barriers to AI literacy education in the context of early primary education. The results indicate that barriers identified in the literature were also present in the context of primary school teachers in Switzerland. Moreover, it became apparent that misconceptions about the scope of AI are closely linked to a lack of ideas for pedagogical implementation of AI literacy. Additionally, teachers' concerns about AI's high transformative potential might be linked with teachers' hesitation to integrate AI literacy education in their classroom. Implications for teacher professional development (PD) are derived.
+AD  - St Gallen Univ Teacher Educ, CH-9000 St Gallen, SwitzerlandAD  - Swiss Fed Inst Technol Lausanne EPFL, CH-1010 Lausanne, SwitzerlandC3  - Swiss Federal Institutes of Technology DomainC3  - Ecole Polytechnique Federale de LausanneFU  - Jacobs Foundation as part of the consortium DEEP (Digital Education for Equity in Primary Schools)
+FX  - We would like to thank all the teachers for participating in the interviews and for the helpful insights they provided. This work was supported by the Jacobs Foundation as part of the consortium DEEP (Digital Education for Equity in Primary Schools).
+PU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 1865-0929
+SN  - 1865-0937
+SN  - 978-3-031-99266-7
+SN  - 978-3-031-99267-4
+J9  - COMM COM INF SC
+PY  - 2025
+VL  - 2592
+SP  - 176
+EP  - 183
+DO  - 10.1007/978-3-031-99267-4_22
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001655261700022
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  22
+ER  -
+
+TY  - JOUR
+AU  - Heung, YME
+AU  - Yin, HB
+AU  - English, L
+AU  - Chiu, TKF
+TI  - Theorizing AI literacy development using Habermas' three cognitive knowledge interests from a systematic review: A STEM interdisciplinary perspective
+T2  - COMPUTERS & EDUCATION
+LA  - English
+KW  - AI literacy
+KW  - Interdisciplinary learning
+KW  - Habermas' cognitive knowledge interests
+KW  - Data literacy
+KW  - Mathematical literacy
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - PERCEPTIONS
+KW  - EDUCATION
+AB  - Existing research demonstrates AI's potential to improve learning outcomes and engagement, emphasizing the importance of pedagogical designs that promote AI literacy. This systematic literature review investigates how different literacies connect to AI literacy and offers pedagogical suggestions from a science, technology, engineering, and mathematics (STEM) learning perspective. Using the PRISMA approach, we screened 1603 articles from four databases and selected 58 for this review. We theorize AI literacy development using Habermas' three cognitive knowledge interests: technical, practical, and emancipatory as the primary analytical framework. We examine each interest individually and collectively to structure and connect the progression levels within UNESCO's AI competency framework for teachers. Our findings highlight the need for an interdisciplinary approach, with various literacies-data, digital, mathematical, algorithmic, scientific, computational, media, language, and civic-being critical for developing AI literacy. We presented a hierarchical structure to describe how the literacies related to AI literacy. Moreover, we suggest age-appropriate, culturally sensitive pedagogical methodologies, with project-based and problem-based learning helpful in K-12 and higher education and game-based learning, which incorporates AI toys and role-play, especially advantageous in early childhood education. Furthermore, we emphasize case-based, reflective, and cultural learning as important strategies for establishing ethical AI citizenship by allowing students to balance sociocultural aspects while developing unbiased and responsible AI-enhanced applications for society and the environment.
+AD  - Chinese Univ Hong Kong, Dept Curriculum & Instruct, Hong Kong, Peoples R ChinaAD  - Educ Univ Hong Kong, Dept Math & Informat Technol, Hong Kong, Peoples R ChinaAD  - Queensland Univ Technol, Sch Educ, Fac Creat Ind Educ & Social Justice, Brisbane, AustraliaAD  - Chinese Univ Hong Kong, Ctr Learning Sci & Technol, Hong Kong, Peoples R ChinaAD  - Chinese Univ Hong Kong, Ctr Univ & Sch Partnership, Hong Kong, Peoples R ChinaC3  - Chinese University of Hong KongC3  - Education University of Hong Kong (EdUHK)C3  - Queensland University of Technology (QUT)C3  - Chinese University of Hong KongC3  - Chinese University of Hong KongFU  - General Research Fund from the University Grants Committee (Hong Kong) [14613024]
+FX  - This study is supported by the General Research Fund from the University Grants Committee (Hong Kong) . Project number is 14613024.
+PU  - PERGAMON-ELSEVIER SCIENCE LTD
+PI  - OXFORD
+PA  - THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN  - 0360-1315
+SN  - 1873-782X
+J9  - COMPUT EDUC
+JI  - Comput. Educ.
+DA  - MAR
+PY  - 2026
+VL  - 242
+C7  - 105492
+DO  - 10.1016/j.compedu.2025.105492
+C6  - NOV 2025
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:001617575400001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  109
+ER  -
+
+TY  - JOUR
+AU  - Pappa, CI
+AU  - Georgiou, D
+AU  - Pittich, D
+TI  - Technology education in primary schools: addressing teachers' perceptions, perceived barriers, and needs
+T2  - INTERNATIONAL JOURNAL OF TECHNOLOGY AND DESIGN EDUCATION
+LA  - English
+KW  - Technology education
+KW  - Primary school teachers
+KW  - Teachers' perceptions
+KW  - Technology integration
+KW  - STEM
+KW  - STEM integration
+KW  - Technology integration barriers
+KW  - Technical education
+KW  - CURRICULUM
+KW  - FRAMEWORK
+KW  - DESIGN
+KW  - STEM
+AB  - In primary schools, the benefits of incorporating technology in curricula have been addressed by several studies; however, technology integration as experienced by teachers is often overlooked. Teachers' lack of confidence teaching STEM and technology subjects, their lack of appropriate preparation along with unclear curricula frameworks in technology education, and the ambiguity of the definition of technology education have scarcely been discussed in the literature. This study explored teachers' experiences with the current integration of technology and identified challenges to the integration of technology and areas where support is needed. Semi-structured interviews were used to collect data and were analyzed using content analysis. Content knowledge, proper training, and professional development programs on the integration of technology along with the need for clear and unanimous curricula standards have been perceived as important factors in the integration of technology education. Participants also acknowledged the need for the establishment of teaching communities wherein they can learn from one another. Our study discusses implications for research and practice and provides a knowledge base for the establishment of well-structured professional development courses based on teacher needs.
+AD  - Tech Univ Munich TUM, Sch Social Sci & Technol, Arcisstr 21, D-80333 Munich, GermanyAD  - Univ Utrecht, Dept Pedag & Educ Sci, Utrecht, NetherlandsC3  - Technical University of MunichC3  - Utrecht UniversityPU  - SPRINGER
+PI  - DORDRECHT
+PA  - VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN  - 0957-7572
+SN  - 1573-1804
+J9  - INT J TECHNOL DES ED
+JI  - Int. J. Technol. Des. Educ.
+DA  - APR
+PY  - 2024
+VL  - 34
+IS  - 2
+SP  - 485
+EP  - 503
+DO  - 10.1007/s10798-023-09828-8
+C6  - APR 2023
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:000976322400001
+N1  - Times Cited in Web of Science Core Collection:  20
+Total Times Cited:  41
+Cited Reference Count:  54
+ER  -
+
+TY  - JOUR
+AU  - Dúo-Terrón, P
+AU  - Rodríguez-García, JD
+AU  - Robles-Martínez, G
+AU  - Moreno-Guerrero, AJ
+TI  - Artificial Intelligence Literacy: Scientific Impact of LearningML Software
+T2  - COMPUTER APPLICATIONS IN ENGINEERING EDUCATION
+LA  - English
+KW  - artificial intelligence
+KW  - computer software
+KW  - education
+KW  - literacy
+KW  - machine learning
+KW  - FIELD
+AB  - Creating with artificial intelligence (AI) is fundamental to AI literacy through effective teaching methods and programmes. The aim is to suggest strategies for AI literacy education using LearningML software, based on machine learning, which allows users to create artificial intelligence models to recognise text and images without the need for programming knowledge. The study method is based on a systematic review of different databases that have integrated LearningML since 2020, their authors, countries, affiliations, keywords, associated resources, objectives, study methods, and conclusions, in order to determine the impact of the LearningML tool for integrating and developing AI literacy in teachers, students, and any user. The results were 48 documents that position LearningML software as a resource that can be integrated into curricula to promote AI literacy from primary education (K-8) to university, and even for any citizen. The main conclusions position this software in STEM fields, such as medicine, which recommend this software for understanding the fundamentals of AI. This tool helps address the challenge of preparing citizens for the future and making decisions about the use of AI.
+AD  - Univ Granada, Fac Educ Econ & Technol Ceuta, Granada, SpainAD  - Minist Educ, Advisor Natl Inst Educ Technol & Teacher Training, Vocat Training & Sports, Madrid, SpainAD  - Rey Juan Carlos Univ, Madrid, SpainC3  - University of GranadaC3  - Universidad Rey Juan CarlosFU  - University of Granada/CBUA; Ministry of Science, Innovation and Universities for its collaboration through the AI4Software network [Red2022-134647-T]
+FX  - Funding for open access charge: University of Granada/CBUA. The authors thank the Ministry of Science, Innovation and Universities for its collaboration through the AI4Software network (Red2022-134647-T).
+PU  - WILEY
+PI  - HOBOKEN
+PA  - 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN  - 1061-3773
+SN  - 1099-0542
+J9  - COMPUT APPL ENG EDUC
+JI  - Comput. Appl. Eng. Educ.
+DA  - FEB 9
+PY  - 2026
+VL  - 34
+IS  - 2
+C7  - e70162
+DO  - 10.1002/cae.70162
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001685185000001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  87
+ER  -
+
+TY  - JOUR
+AU  - Aksit, O
+AU  - Akoglu, K
+AU  - Aydin, Z
+TI  - Investigating Preservice STEM Teachers' AI Literacy and Self-Efficacy Beliefs: Are They Ready for AI?
+T2  - INFORMATICS IN EDUCATION
+LA  - English
+KW  - preservice teachers
+KW  - STEM
+KW  - artificial intelligence
+KW  - AI literacy
+KW  - AI self-efficacy
+KW  - COMPUTER ANXIETY
+KW  - EDUCATION
+KW  - IMPACT
+AB  - As artificial intelligence (AI) becomes increasingly integrated into education, preservice science, technology, engineering and mathematics (STEM) teachers must develop both AI literacy and self-efficacy to effectively incorporate AI tools into instruction. This study examined the cognitive and affective orientations of 180 Turkish preservice STEM teachers toward AI, specifically AI literacy, self-efficacy, interest, and attitudes, and identified predictors of AI self-efficacy. Using a performance-based AI literacy test and validated scales, data was analyzed through Rasch modeling and hierarchical regression analysis. While participants demonstrated moderate AI literacy and self-efficacy, the regression results revealed that AI use frequency, interest in AI, and attitudes toward AI significantly predicted AI self-efficacy, whereas demographic, academic, and cognitive factors did not. The findings emphasize the importance of fostering interest and positive attitudes, alongside hands-on experiences with AI tools, in enhancing preservice teachers' confidence to use AI. The study underscores the need for teacher education programs to integrate both conceptual knowledge and experiential learning opportunities about AI by providing preservice teachers with practical and meaningful activities to explore AI-based tools and applications within their required coursework.
+AD  - Bogazici Univ, Fac Educ, Dept Math & Sci Educ, Istanbul, TurkiyeC3  - Bogazici UniversityPU  - VILNIUS UNIV PRESS
+PI  - VILNIUS
+PA  - 9 SAULETEKIO AV, VILNIUS, LITHUANIA
+SN  - 1648-5831
+SN  - 2335-8971
+J9  - INFORM EDUC
+JI  - Inform. Educ.
+PY  - 2025
+VL  - 24
+IS  - 4
+DO  - 10.15388/infedu.2025.22
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001655373500002
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  79
+ER  -
+
+TY  - JOUR
+AU  - Meegan, J
+AU  - Young, K
+TI  - It's a Tool Not a Crutch: A Pilot Generative AI Intervention to Enhance Pre-service Teachers' Self-efficacy and AI Literacy
+T2  - TECHNOLOGY KNOWLEDGE AND LEARNING
+LA  - English
+KW  - GenAI
+KW  - Scenario-based learning
+KW  - AI literacy
+KW  - Self-efficacy
+KW  - Initial teacher education
+KW  - EDUCATION
+KW  - SCHOOL
+KW  - IMPACT
+KW  - SCALE
+KW  - SENSE
+AB  - Generative Artificial Intelligence's (GenAI) integration in education has seen widespread changes in how students engage with, and how educators go about their practice and administrative duties, using this new technology. Therefore, the ways GenAI might successfully integrate into programmes of study, in this case, both primary and post-primary initial teacher education (ITE), and the complexity of its relationship with teachers and students requires further examination. This exploratory qualitative approach, with embedded quantitative elements, explored the pedagogical value of integrating and using GenAI to enhance pre-service teachers' self-efficacy and AI literacy using a scenario-based learning (SBL) approach. The research project comprised three distinct phases of data collection with cohorts of primary (n = 12) and post-primary (n = 6) pre-service teachers. The researchers designed and evaluated the impact of a pilot GenAI SBL intervention on pre-service teachers' self-efficacy and AI literacy. This pilot project sought to determine the feasibility and impact of integrating GenAI in an ITE programme. Results indicate the GenAI intervention positively impacted pre-service teachers' self-efficacy, AI literacy, and successfully boosted the confidence of pre-service teachers in their teaching capabilities. Further research is required to identify and highlight effective aspects of the intervention that significantly boost self-efficacy and AI literacy and assess the long-term impact of integrating the intervention into both primary and post-primary ITE programmes. The researchers posit this pilot demonstrates the positive and impactful potential of a GenAI SBL intervention and makes recommendations for its integration into programmes of study.
+AD  - Maynooth Univ, Froebel Dept Primary & Early Childhood Educ, Kildare, IrelandAD  - Mary Immaculate Coll, Dept STEM Educ, Limerick, IrelandC3  - Maynooth UniversityC3  - University of LimerickC3  - Mary Immaculate College - University LimerickFU  - IReL Consortium; National University of Ireland, Maynooth
+FX  - Open Access funding provided by the IReL Consortium. Funding was provided by National University of Ireland, Maynooth.
+PU  - SPRINGER
+PI  - DORDRECHT
+PA  - VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN  - 2211-1662
+SN  - 2211-1670
+J9  - TECHNOL KNOWL LEARN
+JI  - Technol. Knowl. Learn.
+DA  - DEC
+PY  - 2025
+VL  - 30
+IS  - 4
+SP  - 1895
+EP  - 1916
+DO  - 10.1007/s10758-025-09875-1
+C6  - AUG 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001545092600001
+N1  - Times Cited in Web of Science Core Collection:  4
+Total Times Cited:  4
+Cited Reference Count:  70
+ER  -
+
+TY  - JOUR
+AU  - Zhao, LL
+AU  - Wu, XF
+AU  - Luo, H
+TI  - Developing AI Literacy for Primary and Middle School Teachers in China: Based on a Structural Equation Modeling Analysis
+T2  - SUSTAINABILITY
+LA  - English
+KW  - artificial intelligence
+KW  - literacy
+KW  - teacher
+KW  - structural equation modeling
+KW  - survey research
+KW  - China
+KW  - sustainable development
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - EDUCATION
+AB  - As smart technology promotes the development of various industries, artificial intelligence (AI) has also become an important driving force for innovation and transformation in education. For teachers, how to skillfully apply AI in teaching and improve their AI literacy has become a necessary goal for their sustainable professional development. This research examines the correlations among the dimensions of AI literacy of teachers in order to promote the effectiveness of class teaching and the adoption of artificial intelligence literacy (AIL). Our findings are based on the analysis of 1013 survey results, where we tested the level of AI literacy of teachers, including Knowing and Understanding AI (KUAI), Applying AI (AAI), Evaluating AI Application (EAIA), and AI Ethics (AIE). We find that AAI had a significant, positive effect on the other three dimensions. Thus, based on the analysis, the government should take action to cultivate teachers' AI literacy. In order to improve teachers' AI literacy, the choice of curriculum, content, methods, and practical resources for special training should be diverse and committed to making AI literacy an essential enabler for teachers' sustainable future development.
+AD  - Jiangnan Univ, Sch Humanities, Wuxi 214122, Jiangsu, Peoples R ChinaAD  - Cent China Normal Univ, Fac Artificial Intelligence Educ, Wuhan 430079, Peoples R ChinaC3  - Jiangnan UniversityC3  - Central China Normal UniversityFU  - China Children's Center Children's Artificial Intelligence Education Institute [CNCCYJY202202]
+FX  - This research was funded by China Children's Center Children's Artificial Intelligence Education Institute, grant number CNCCYJY202202.
+PU  - MDPI
+PI  - BASEL
+PA  - ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+SN  - 2071-1050
+J9  - SUSTAINABILITY-BASEL
+JI  - Sustainability
+DA  - NOV
+PY  - 2022
+VL  - 14
+IS  - 21
+C7  - 14549
+DO  - 10.3390/su142114549
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:000884880400001
+N1  - Times Cited in Web of Science Core Collection:  112
+Total Times Cited:  150
+Cited Reference Count:  77
+ER  -
+
+TY  - JOUR
+AU  - Pei, B
+AU  - Lu, J
+AU  - Jing, XL
+TI  - Empowering preservice teachers' AI literacy: Current understanding, influential factors, and strategies for improvement
+T2  - COMPUTERS AND EDUCATION: ARTIFICIAL INTELLIGENCE
+LA  - English
+KW  - AI literacy
+KW  - Pre-service teachers
+KW  - AI mechanisms
+KW  - Ethical issues
+KW  - Professional development
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - EDUCATION
+KW  - FUTURE
+AB  - Artificial Intelligence (AI) holds significant potential in transforming future educational practices by enhancing teaching and learning. However, its full realization heavily depends on teachers' AI literacy, which significantly influences their engagement levels with AI technologies and their abilities to adopt AI technologies effectively in similar settings. In this study, we conduct a holistic analysis examining pre-service teachers' AI literacy for providing insights about current understanding of AI technologies, perceptions of the applications of AI in education, ethical issues and strategies for effectively enhancing AI literacy. Guided by Bloom's Taxonomy, a comprehensive, layered survey was designed to systematically evaluate pre-service teachers' AI literacy competencies. The Technology Acceptance Model 3 (TAM3) was mapped onto each layer to design questions that identify factors influencing pre-service teachers' AI literacy proficiency. The survey was administered to a sample of 200 pre-service teachers in a large public university. Descriptive analysis and ANOVA were conducted to examine how the influential factors influence AI literacy within and across layers. We also conducted a thematic analysis to identify the most preferred strategies to enhance pre-service teachers' AI literacy. The analytical results revealed a significant gap in understanding levels of AI mechanisms among pre-service teachers and highlighted its positive associations with their engagement, perceptions and ethical considerations of AI in educational settings. The findings also underscored the importance of hands-on, practical training and in-person collaborative learning for enhancing pre-service teachers' AI literacy. Finally, we discussed practical implications regarding implementing training and professional development programs for fostering pre-service teachers' AI literacy.
+AD  - Univ S Florida, Dept Educ & Psychol Studies, Tampa, FL 33620 USAAD  - Univ Georgia, Workforce Educ & Instruct Technol, Athens, GA USAC3  - State University System of FloridaC3  - University of South FloridaC3  - University System of GeorgiaC3  - University of GeorgiaPU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-920X
+J9  - COMPUT EDUC-ARTIF IN
+JI  - Comput. Educ. Artif. Intell.
+DA  - JUN
+PY  - 2025
+VL  - 8
+C7  - 100406
+DO  - 10.1016/j.caeai.2025.100406
+C6  - APR 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001651580900013
+N1  - Times Cited in Web of Science Core Collection:  18
+Total Times Cited:  20
+Cited Reference Count:  71
+ER  -
+
+TY  - JOUR
+AU  - Wijaya, TT
+AU  - Yu, QC
+AU  - Cao, YM
+AU  - He, YH
+AU  - Leung, FKS
+TI  - Latent Profile Analysis of AI Literacy and Trust in Mathematics Teachers and Their Relations with AI Dependency and 21st-Century Skills
+T2  - BEHAVIORAL SCIENCES
+LA  - English
+KW  - ChatGPT
+KW  - AI tools
+KW  - latent profile analysis
+KW  - dependency
+KW  - 21st-century skills
+KW  - STUDENTS
+KW  - TECHNOLOGY
+AB  - Artificial Intelligence (AI) technology, particularly generative AI, has positively impacted education by enhancing mathematics instruction with personalized learning experiences and improved data analysis. Nonetheless, variations in AI literacy, trust in AI, and dependency on these technologies among mathematics teachers can significantly influence their development of 21st-century skills such as self-confidence, problem-solving, critical thinking, creative thinking, and collaboration. This study aims to identify distinct profiles of AI literacy, trust, and dependency among mathematics teachers and examines how these profiles correlate with variations in the aforementioned skills. Using a cross-sectional research design, the study collected data from 489 mathematics teachers in China. A robust three-step latent profile analysis method was utilized to analyze the data. The research revealed five distinct profiles of AI literacy and trust among the teachers: (1) Basic AI Engagement; (2) Developing AI Literacy, Skeptical of AI; (3) Balanced AI Competence; (4) Advanced AI Integration; and (5) AI Expertise and Confidence. The study found that an increase in AI literacy and trust directly correlates with an increase in AI dependency and a decrease in skills such as self-confidence, problem-solving, critical thinking, creative thinking, and collaboration. The findings underscore the need for careful integration of AI technologies in educational settings. Excessive reliance on AI can lead to detrimental dependencies, which may hinder the development of essential 21st-century skills. The study contributes to the existing literature by providing empirical evidence on the impact of AI literacy and trust on the professional development of mathematics teachers. It also offers practical implications for educational policymakers and institutions to consider balanced approaches to AI integration, ensuring that AI enhances rather than replaces the critical thinking and problem-solving capacities of educators.
+AD  - Beijing Normal Univ, Sch Math Sci, Beijing 100088, Peoples R ChinaAD  - Natl Res Inst Math Teaching Mat, Beijing 100190, Peoples R ChinaAD  - Capital Normal Univ, Sch Math Sci, Beijing 100048, Peoples R ChinaAD  - Beijing Normal Univ, Coll Educ Future, Zhuhai 519087, Peoples R ChinaC3  - Beijing Normal UniversityC3  - Capital Normal UniversityC3  - Beijing Normal UniversityFU  - National Research Institute for Mathematics Teaching Materials;  [2023GH-ZDA-JJ-Y-04]
+FX  - This research was funded by the National Research Institute for Mathematics Teaching Materials (2023GH-ZDA-JJ-Y-04).
+PU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2076-328X
+J9  - BEHAV SCI-BASEL
+JI  - Behav. Sci.
+DA  - NOV
+PY  - 2024
+VL  - 14
+IS  - 11
+C7  - 1008
+DO  - 10.3390/bs14111008
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001363933800001
+N1  - Times Cited in Web of Science Core Collection:  38
+Total Times Cited:  42
+Cited Reference Count:  132
+ER  -
+
+TY  - JOUR
+AU  - Tikhonova, NV
+AU  - Sabirova, DR
+TI  - Teacher AI literacy: a theoretical conceptualisation
+T2  - OBRAZOVANIE I NAUKA-EDUCATION AND SCIENCE
+LA  - Russian
+KW  - artificial intelligence in education
+KW  - AI literacy
+KW  - teacher professional development
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - STUDENTS
+AB  - Introduction. The rapid development of artificial intelligence (AI) technologies and their inte-gration into the educational system necessitate that teachers become proficient in applying AI tools in their professional activities. Currently, the advancement of artificial intelligence literacy (AI literacy) is a focal point internationally, with educational programmes aimed at enhancing AI literacy for both stu-dents and teachers being implemented. However, despite a general interest in the topic of artificial intel-ligence, the term "AI literacy" is rarely used in Russian scientific publications. Therefore, there is a clear need to understand the concept of "literacy in the field of artificial intelligence" from a new perspective. In this context, the professional activities of teachers and the identification of their content become the aim of this study. Methodology and research methods. The primary research methods employed included the analysis of scientific, pedagogical, and methodological literature, as well as the synthesis, systema-tisation, and generalisation of facts and concepts. Additionally, content analysis was conducted on the materials sourced from leading quotation and analytical databases. Results and scientific novelty. In this paper, AI literacy is defined as a set of knowledge, skills, and abilities in the field of artificial intelligence that enables individuals to understand the fundamental principles of AI technologies and interact with them effectively while addressing both professional and personal tasks. Additionally, it allows individ-uals to critically evaluate the ethical risks and societal consequences associated with the use of these technologies. The authors have developed and presented a component structure of teachers' AI literacy, which comprises five interrelated components: cognitive, activity-based, reflexive, personal, and ethical. The authors have elucidated the content of each component and proposed potential directions for the professional development of teachers in this domain. Practical significance. The materials presented in this paper can serve as a foundation for enhancing the professional development system for teachers in the context of digital transformation in education.
+AD  - Kazan Volga Reg Fed Univ, Inst Int Relat Hist & Oriental Studies, Dept European Languages & Cultures, Kazan, RussiaAD  - Kazan Volga Reg Fed Univ, Inst Int Relat Hist & Oriental Studies, Kazan, RussiaAD  - Kazan Volga Reg Fed Univ, Inst Int Relat Hist & Translat Studies, Higher Sch Foreign Languages, Kazan, RussiaC3  - Kazan Federal UniversityC3  - Kazan Federal UniversityC3  - Kazan Federal UniversityFU  - Kazan Federal University Strategic Academic Leadership Programme
+FX  - This paper was supported by the Kazan Federal University Strategic Academic Leadership Programme (Priority-2030) . The authors would like to thank the reviewers, whose comments contributed to enhancing the structure and content of the material presented in this article.
+PU  - RUSSIAN STATE VOCATIONAL PEDAGOGICAL UNIV
+PI  - YEKATERINBURG
+PA  - UL LUNACHARSKOGO, 85A, OFIS 203, YEKATERINBURG, 620075, RUSSIA
+SN  - 1994-5639
+SN  - 2310-5828
+J9  - OBRAZOVANIE NAUKA
+JI  - Obrazov. Nauka
+DA  - JUN
+PY  - 2025
+VL  - 27
+IS  - 6
+SP  - 180
+EP  - 206
+DO  - 10.17853/1994-5639-2025-6-180-206
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001504467400007
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  2
+Cited Reference Count:  43
+ER  -
+
+TY  - JOUR
+AU  - Lademann, J
+AU  - Henze, J
+AU  - Honke, N
+AU  - Wollny, C
+AU  - Becker-Genschow, S
+TI  - Teacher training in the age of AI: impact on AI literacy and teachers' attitudes
+T2  - FRONTIERS IN EDUCATION
+LA  - English
+KW  - AI literacy
+KW  - artificial intelligence
+KW  - attitudes towards AI
+KW  - teacher education
+KW  - teacher training
+AB  - The rapid integration of artificial intelligence (AI) in education requires teachers to develop AI competencies while preparing students for a society influenced by AI. This study evaluates the impact of an online teacher training program on German in-service teachers' AI literacy, usage behaviors, and attitudes toward AI. A pre-post design study was conducted with teachers (N = 436 for attitude assessment, among whom NL = 291 teachers for AI literacy) participating in the course. The program combined synchronous and asynchronous learning formats, including webinars, self-paced modules, and practical projects. The participants exhibited notable improvements across all domains: AI literacy scores increased significantly, and all attitude items regarding AI usage and integration demonstrated significant positive changes. Teachers reported increased confidence in AI integration. Structured teacher training programs effectively enhance AI literacy and foster positive attitudes toward AI in education.
+AD  - Univ Cologne, Fac Math & Nat Sci, Digital Educ Res, Cologne, GermanyAD  - Univ Cologne, Inst Phys Educ, Fac Math & Nat Sci, Cologne, GermanyC3  - University of CologneC3  - University of ColognePU  - FRONTIERS MEDIA SA
+PI  - LAUSANNE
+PA  - AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+SN  - 2504-284X
+J9  - FRONT EDUC
+JI  - Front. Educ.
+DA  - JAN 6
+PY  - 2026
+VL  - 10
+C7  - 1671306
+DO  - 10.3389/feduc.2025.1671306
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001664741300001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  58
+ER  -
+
+TY  - JOUR
+AU  - Hsu, TC
+AU  - Lao, N
+TI  - Editorial: From Policy to Pedagogy - Building Human-Centered AI Literacy Across Educational Contexts
+T2  - INFORMATICS IN EDUCATION
+LA  - English
+KW  - AI literacy
+KW  - human-centered education
+KW  - ethics in AI
+KW  - constructionist learning
+KW  - generative AI
+KW  - policy and practice
+AB  - This editorial connects policy framework suggestions for AI literacy in elementary and secondary schools and the papers published in this special issue. The suggested framework emphasizes a human-centered vision for AI education, encompassing four domains for students - Human-Centered Mindset, AI Ethics, AI Technology and Application, and AI System Design - and five dimensions for teachers, including AI-Empowered Pedagogy and Professional Development, aligning with UNESCO AI Competency Frameworks for Students and for Teachers. Collectively, the featured papers illustrate how this policy vision can be enacted through evidence-based practice: a systematic review of AI in primary education highlights pedagogically grounded, equity-driven approaches; an empirical study on an ethical reasoning curriculum demonstrating how responsible AI thinking can be taught and assessed; a constructionist review showcases hands-on, design-based strategies that foster active learning and creativity; a qualitative study on generative AI in the applied arts reveals new professional literacies for an AIaugmented creative economy; a GenAI-integrated data-science course illustrates how usability, reliability, privacy, and ethics can be woven into disciplinary learning; a survey of preservice STEM teachers identifies affective and experiential predictors of AI self-efficacy for educators; a Structured Controversy platform shows how debate and case-based reasoning can cultivate nuanced ethical judgment in computer science students; and a problem-based mathematics course demonstrates how we can teach students to discern which types of AI tools can better support different problem-solving tasks in real-world business contexts. Together, these studies illuminate a coherent pathway from policy to practice - one that advances human-centered, ethical, and sustainable AI literacy across lifelong learning and development.
+AD  - Natl Taiwan Normal Univ, Dept Technol Applicat & Human Resource Dev, Taipei, TaiwanAD  - MIT, Dept Elect Engn & Comp Sci, Cambridge, MA USAC3  - National Taiwan Normal UniversityC3  - Massachusetts Institute of Technology (MIT)PU  - VILNIUS UNIV PRESS
+PI  - VILNIUS
+PA  - 9 SAULETEKIO AV, VILNIUS, LITHUANIA
+SN  - 1648-5831
+SN  - 2335-8971
+J9  - INFORM EDUC
+JI  - Inform. Educ.
+PY  - 2025
+VL  - 24
+IS  - 4
+DO  - 10.15388/infedu.2025.00
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001655373500001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  9
+ER  -
+
+TY  - JOUR
+AU  - Abdulayeva, A
+AU  - Zhanatbekova, N
+AU  - Andasbayev, Y
+AU  - Boribekova, F
+TI  - Fostering AI literacy in pre-service physics teachers: inputs from training and co-variables
+T2  - FRONTIERS IN EDUCATION
+LA  - English
+KW  - AI literacy
+KW  - behavioral control
+KW  - behavioral intention
+KW  - perceived usefulness
+KW  - physics education
+KW  - student-teachers
+KW  - ACCEPTANCE
+AB  - Background While the transformative potential of artificial intelligence (AI) in education is widely recognized, the rapid evolution of these technologies necessitates a corresponding evolution in teacher education. This research sought to investigate the impact of a targeted training program on pre-service physics teachers' AI literacy levels and their subsequent attitudes and intentions toward AI adoption in their future teaching.Methods A pre-post-test control group quasi-experimental study was implemented among physics teacher education students. A 5 weeks long out-of-curriculum intervention was designed and implemented that combined theoretical grounding with practical, problem-based learning activities, with a focus on the use of various AI tools.Results There was a significant upswing in AI literacy performance post-intervention, showcasing that the training was effective in facilitating participants' understanding and application of AI in educational contexts. Additionally, perceived usefulness of AI was found to be a partial mediator in the link between literacy scores and behavioral intention to embed generative solutions into potential teaching.Conclusion The study concludes that incorporating comprehensive AI literacy programs into teacher education curricula is essential for fostering a technologically adept and pedagogically innovatively minded teaching workforce. Further research is needed to explore the long-term effects of AI literacy training on teacher practice and student learning outcomes.
+AD  - Zhetysu Univ, Dept Phys & Math, Taldykorgan, KazakhstanAD  - Zhetysu Univ, Dept Teaching Methods & Educ, Taldykorgan, KazakhstanFU  - Ministry of Science and Higher Education of the Republic of Kazakhstan [AP22683901]
+FX  - The author(s) declare that financial support was received for the research, authorship, and/or publication of this article. This work was supported by the Ministry of Science and Higher Education of the Republic of Kazakhstan under Grant AP22683901.
+PU  - FRONTIERS MEDIA SA
+PI  - LAUSANNE
+PA  - AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+SN  - 2504-284X
+J9  - FRONT EDUC
+JI  - Front. Educ.
+DA  - FEB 20
+PY  - 2025
+VL  - 10
+C7  - 1505420
+DO  - 10.3389/feduc.2025.1505420
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001437766100001
+N1  - Times Cited in Web of Science Core Collection:  7
+Total Times Cited:  13
+Cited Reference Count:  55
+ER  -
+
+TY  - JOUR
+AU  - Ramli, FNA
+AU  - Arsad, NM
+TI  - STEM TEACHER DIGITAL LITERACY: RELATIONSHIP BETWEEN DIGITAL LITERACY AND TECHNOLOGY INTEGRATION IN TEACHING AND LEARNING POST COVID-19
+T2  - JOURNAL OF NUSANTARA STUDIES-JONUS
+LA  - English
+KW  - STEM teacher
+KW  - digital literacy
+KW  - knowledge
+KW  - technology integration
+KW  - Covid-19
+KW  - AGGRESSION
+KW  - COMPETENCE
+KW  - KNOWLEDGE
+AB  - Background and Purpose: The purpose of this study is to investigate STEM teachers' digital literacy and technological integration skills. The willingness of teachers to implement new teaching methods is one of the most important determinants of educational success. Engagement, confidence, curiosity, and comprehension of integrated STEM disciplines will increase as a result of indirect STEM integration teaching experiences. Therefore, it is essential to conduct research on STEM teachers' digital literacy knowledge since it is believed that STEM education, which focuses primarily on Science, Technology, Engineering, and Mathematics, involves complex science and engineering practices.Methodology: 150 teachers in STEM subjects from Kuala Terengganu were randomly selected to participate in the study using a simple and stratified random selection method. The data was collected using a questionnaire with five sections: respondent information, comprehension of digital tools, communication and collaboration, creation of digital content, security, problem-solving, and technology integration. Correlation and linear regression were used to analyse the data.Findings: Based on the findings, the level of digital literacy knowledge after COVID-19 was moderately high. In addition, there is a correlation between STEM teachers' digital literacy knowledge and their technology integration. It is estimated that STEM teachers' knowledge of digital literacy influenced approximately 47% to technology integration.Contributions: This study's findings may be beneficial for identifying the digital literacy challenges teachers in STEM fields confront post-Covid-19. Future research can therefore emphasize the identification and development of effective educational materials and programmes for STEM teachers, as well as the integration of technology into teaching and learning, in order to further develop the digital literacy of STEM teachers.
+AD  - Univ Kebangsaan Malaysia, Fac Educ, Bangi 43600, Selangor, MalaysiaC3  - Universiti Kebangsaan MalaysiaPU  - UNIV SULTAN ZAINAL ABIDIN
+PI  - TERENGGANU DARUL IMAN
+PA  - 21300 KUALA NERUS, TERENGGANU DARUL IMAN, 00000, MALAYSIA
+SN  - 0127-9319
+SN  - 0127-9386
+J9  - J NUSANT STUD-JONUS
+JI  - J. Nusant. Stud.-JONUS
+PY  - 2023
+VL  - 8
+IS  - 2
+SP  - 316
+EP  - 333
+DO  - 10.24200/jonus.vol8iss2pp316-333
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001034228600015
+N1  - Times Cited in Web of Science Core Collection:  9
+Total Times Cited:  10
+Cited Reference Count:  31
+ER  -
+
+TY  - CPAPER
+AU  - Ritchie, D
+AU  - Tate, T
+AU  - Hang, Z
+AU  - Werry, K
+AU  - Warschauer, M
+ED  - Cristea, AI
+ED  - Walker, E
+ED  - Lu, Y
+ED  - Santos, OC
+ED  - Isotani, S
+TI  - Supporting Middle School English Teachers' AI Literacy Goals Through a Generative AI Tutor
+T2  - ARTIFICIAL INTELLIGENCE IN EDUCATION, AIED 2025, PT VI
+LA  - English
+CP  - 26th International Conference on Artificial Intelligence in Education-AIED
+KW  - AI literacy
+KW  - Participatory design
+KW  - Education about AI
+KW  - AI tools
+KW  - Classroom AI use
+KW  - CURRICULUM
+KW  - ETHICS
+AB  - Generative artificial intelligence (AI) tools are increasingly present in classrooms, yet both teachers and students often lack the AI literacy needed to engage with these technologies productively and responsibly. Using a tool that emphasizes student agency, scaffolds interactions, and provides authentic AI experiences, our research team aided four middle school English Language Arts (ELA) teachers in developing their own AI literacy and that of their students. Key findings from this study reveal that teachers prioritize supporting students' understanding of AI properties, authorship, and ethical use. Students benefited from concise, developmentally appropriate AI responses, enhancing their writing skills while learning to use generative AI. The study underscores the importance of aligning AI tools with pedagogical objectives to support AI literacy development. Design implications include fostering student agency, promoting experimentation with AI, and enhancing the transparency of AI systems. This work contributes practical insights for integrating AI tools in educational settings, ultimately preparing students for future interactions with AI across contexts.
+AD  - Univ Calif Irvine, Irvine, CA 92697 USAC3  - University of California SystemC3  - University of California IrvineFU  - National Science Foundation [2315294, DGE-1839285]; UCI Beall Applied Innovation (Proof of Product grant); Learning Agency Lab (RUA Challenge)
+FX  - This study was funded by the National Science Foundation (Grant #2315294 & DGE-1839285), UCI Beall Applied Innovation (Proof of Product grant), and the Learning Agency Lab (RUA Challenge).
+PU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 2945-9133
+SN  - 1611-3349
+SN  - 978-3-031-98464-8
+SN  - 978-3-031-98465-5
+J9  - LECT NOTES ARTIF INT
+PY  - 2025
+VL  - 15882
+SP  - 283
+EP  - 290
+DO  - 10.1007/978-3-031-98465-5_36
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001655278000036
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  26
+ER  -
+
+TY  - JOUR
+AU  - Pingmuang, P
+AU  - Koraneekij, P
+AU  - Khlaisang, J
+TI  - Development and Validation of an AI Literacy Scale for Pre-Service Teachers in Thailand
+T2  - ELECTRONIC JOURNAL OF E-LEARNING
+LA  - English
+KW  - AI literacy for teacher
+KW  - AI for teacher development
+KW  - AI for education
+KW  - Pre-Service teachers
+KW  - Teacher education
+KW  - Confirmatory factor analysis
+KW  - SAMPLE-SIZE
+KW  - POWER
+AB  - Artificial intelligence (AI) is having a significant impact on contemporary lives, especially in learning and instruction design. The exploration of AI literacy in teacher education is an essential foundation for the redesign of instructional approaches to enhance pre-service teachers' AI literacy. This study aimed to develop the scale of AI literacy by employing exploratory factor analysis (EFA) and confirmatory factor analysis (CFA) to develop the items and validate a self-assessment AI literacy scale for pre-service teachers for practical implementation for teacher development courses in undergraduate curricula. In this study, AI literacy, synthesized from relevant studies and drawing on experts in educational technology, includes four constructs: 1) recognition, 2) fundamental comprehension, 3) pedagogy, and 4) ethical use of AI, offering comprehensive and versatile instrument for the measurement of AI literacy in teaching professional development. The instrument's reliability and construct validity were confirmed using statistical analyses of data collected from 1,673 undergraduate pre-service students studying teaching and education at Thai universities, including both public and private universities. The findings indicated that the four constructs proposed had a good fit and showed excellent internal consistency (alpha = 0.94). The average variance extracted, and composite reliability (CR) values met the criteria for validity. the EFA, the items were reduced from 42 items to 39 items, which had a Kaiser-Meyer-Olkin of 0.993 and a significant test of sphericity (p-value < .0001). The CFA results revealed a chi-Square value of 480 (p < 0.001), an RMSEA of 0.035, an SRMR of 0.022, a comparative fit index (CFI) of 0.974, and a GFI of 0.974. Thus, the AI literacy scale for pre-service teachers developed in this study is a valid and reliable instrument for assessing pre-service teachers' AI literacy. Although it was not yet implemented in classroom settings, the established validity and reliability of the scale provide a foundation for future research and practical applications in teacher education.
+AD  - Chulalongkorn Univ, Fac Educ, Ctr Excellence Educ Invent & Innovat, Dept Educ Technol & Commun, Bangkok, ThailandC3  - Chulalongkorn UniversityFU  - The 90th Anniversary of Chulalongkorn University, Rachadapisek Sompote Fund
+FX  - This research is supported by the 90th Anniversary of Chulalongkorn University, Rachadapisek Sompote Fund.
+PU  - ACAD CONFERENCES & PUBL INT LTD
+PI  - NR READING
+PA  - CURTIS FARM, KIDMORE END, NR READING, RG4 9AY, ENGLAND
+SN  - 1479-4403
+J9  - ELECTRON J E-LEARN
+JI  - Electron. J. E-Learn.
+DA  - DEC
+PY  - 2025
+VL  - 24
+IS  - 1
+SP  - 1
+EP  - 18
+DO  - 10.34190/ejel.24.1.3990
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001647821300001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  74
+ER  -
+
+TY  - CPAPER
+AU  - Robinig, W
+AU  - Burgsteiner, H
+AU  - Steinbauer-Wagner, G
+ED  - Smith, BK
+ED  - Borge, M
+TI  - AI Literacy and Integration Practices Among Digital Education Teachers: A Survey Study of Knowledge, Attitudes, and Professional Development Needs
+T2  - LEARNING AND COLLABORATION TECHNOLOGIES, LCT 2025, PT II
+LA  - English
+CP  - 12th International Conference on Learning and Collaboration Technologies-LCT
+KW  - AI Literacy
+KW  - Artificial Intelligence
+KW  - Digital Education
+KW  - Teacher Training
+KW  - K-12 Education
+AB  - This study investigates Artificial Intelligence (AI) experiences and strategies among 48 in-service teachers of the school subject "Digital Basic Education", examining their knowledge, practices, and perceptions of AI in educational contexts. An anonymous online questionnaire, explored the teachers' self-reported AI tool usage, current literacy levels, existing knowledge, pedagogical strategies, and professional development needs. Results indicate high adoption rates of AI chatbots for lesson preparation (>80%) and predominantly positive attitudes toward AI integration in education. Analysis revealed that 68% of spontaneously mentioned AI applications related to generative AI tools, suggesting strong influence of recent technological developments on teachers' AI conceptualization. While 78% of participants reported teaching AI-related content, focusing primarily on fundamental concepts, risks, and ethical considerations, they also expressed substantial interest in professional development, particularly regarding practical teaching examples and AI application methods. The teachers demonstrated professional discretion by completely avoiding AI tools for student assessment.
+AD  - Univ Coll Teacher Educ Styria, Inst Digital Media Educ, Hasnerpl 12, A-8010 Graz, AustriaAD  - Graz Univ Technol, Inst Software Engn & Artificial Intelligence, Inffeldgasse 16b-2, A-8010 Graz, AustriaC3  - Graz University of TechnologyFU  - Austrian Federal Ministry of Education, Science, and Research
+FX  - This research was done as part of the "FutureDEAL - Future of Digital Education and Learning" initiative within the doctoral program "Bildungsinnovation braucht Bildungsforschung", which is supported and partially funded by the Austrian Federal Ministry of Education, Science, and Research.
+PU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 0302-9743
+SN  - 1611-3349
+SN  - 978-3-031-93566-4
+SN  - 978-3-031-93567-1
+J9  - LECT NOTES COMPUT SC
+PY  - 2025
+VL  - 15807
+SP  - 141
+EP  - 153
+DO  - 10.1007/978-3-031-93567-1_10
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001543787600010
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  19
+ER  -
+
+TY  - JOUR
+AU  - Kohnke, L
+AU  - Zou, D
+AU  - Ou, AW
+AU  - Gu, MM
+TI  - Preparing future educators for AI-enhanced classrooms: Insights into AI literacy and integration
+T2  - COMPUTERS AND EDUCATION: ARTIFICIAL INTELLIGENCE
+LA  - English
+KW  - AI literacy
+KW  - Pre-service teachers
+KW  - Teacher education
+KW  - Artificial intelligence integration
+KW  - Self-directed learning
+KW  - Qualitative study
+KW  - TECHNOLOGY
+AB  - The rapid transformation of educational practice by artificial intelligence (AI) requires that teacher-education programmes prepare pre-service teachers to integrate AI into their teaching. This qualitative study explores pre-service teachers' perceptions of AI integration in education and identifies the support they need to develop AI literacy. We conducted semi-structured interviews with 15 pre-service teachers and used thematic analysis to interpret the data. Our findings revealed that these future educators recognised AI's potential to enhance personalised learning and increase classroom efficiency but worried about relying on AI too much and losing the human element in teaching. The participants also highlighted significant challenges in developing AI literacy, including insufficient training and a lack of institutional support in their programmes. The need to maintain data privacy and protect against algorithmic bias emerged as critical areas of concern. This study underscored the urgent need for comprehensive AI literacy curricula in teacher education that encompass both technical skills and ethical understanding. We recommend that educational institutions provide practical AI experiences, establish clear ethical guidelines and offer continuous professional development opportunities. By addressing these needs, teacher-education programmes can prepare future educators to leverage AI technologies to enhance educational outcomes.
+AD  - Educ Univ Hong Kong, Dept English Language Educ, Hong Kong Special Adm Reg China, Hong Kong, Peoples R ChinaAD  - Hong Kong Polytech Univ, Dept English & Commun, Hong Kong Special Adm Reg China, Hong Kong, Peoples R ChinaAD  - Univ Gothenburg, Fac Humanities, Dept Languages & Literatures, Gothenburg, SwedenC3  - Education University of Hong Kong (EdUHK)C3  - Hong Kong Polytechnic UniversityC3  - University of GothenburgFU  - General Research Fund (GRF) - Research Grant Council, Hong Kong, China [18607723]; Education University of Hong Kong [02186]
+FX  - This research is supported by General Research Fund (GRF) (Project Number: 18607723) , funded by Research Grant Council, Hong Kong, China, and JC_AI research fund (Project number: 02186) , funded by the Education University of Hong Kong.
+PU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-920X
+J9  - COMPUT EDUC-ARTIF IN
+JI  - Comput. Educ. Artif. Intell.
+DA  - JUN
+PY  - 2025
+VL  - 8
+C7  - 100398
+DO  - 10.1016/j.caeai.2025.100398
+C6  - MAR 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001651580900004
+N1  - Times Cited in Web of Science Core Collection:  32
+Total Times Cited:  39
+Cited Reference Count:  57
+ER  -
+
+TY  - JOUR
+AU  - Wang, N
+AU  - Lester, J
+TI  - K-12 Education in the Age of AI: A Call to Action for K-12 AI Literacy
+T2  - INTERNATIONAL JOURNAL OF ARTIFICIAL INTELLIGENCE IN EDUCATION
+LA  - English
+KW  - AI education
+KW  - K-12 education
+KW  - K-12 AI education
+KW  - Computer science education
+AB  - The emergence of increasingly powerful AI technologies calls for the design and development of K-12 AI literacy curricula that can support students who will be entering a profoundly changed labor market. However, developing, implementing, and scaling AI literacy curricula poses significant challenges. It will be essential to develop a robust, evidence-based AI education research foundation that can inform AI literacy curriculum development. Unlike K-12 science and mathematics education, there is not currently a research foundation for K-12 AI education. In this article we provide a component-based definition of AI literacy, present the need for implementing AI literacy education across all grade bands, and argue for the creation of research programs across four areas of AI education: (1) K-12 AI Learning & Technology; (2) K-12 AI Education Integration into STEM, Language Arts, and Social Science Education; (3) K-12 AI Professional Development for Teachers and Administrators; and (4) K-12 AI Assessment.
+AD  - Univ Southern Calif, Inst Creat Technol, Los Angeles, CA 90007 USAAD  - North Carolina State Univ, Ctr Educ Informat, Raleigh, NC USAC3  - University of Southern CaliforniaC3  - North Carolina State UniversityFU  - National Science Foundation (NSF) [DRL-1, 938, 758, 778]; SCELC, Statewide California Electronic Library Consortium
+FX  - This research was supported by funding from the National Science Foundation (NSF) under grants DRL-1, 938 , 758 and DRL-1, 938, 778. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation. Open access funding provided by SCELC, Statewide California Electronic Library Consortium
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1560-4292
+SN  - 1560-4306
+J9  - INT J ARTIF INTELL E
+JI  - Int. J. Artif. Intell. Educ.
+DA  - JUN
+PY  - 2023
+VL  - 33
+IS  - 2
+SP  - 228
+EP  - 232
+DO  - 10.1007/s40593-023-00358-x
+C6  - JUN 2023
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001022073800001
+N1  - Times Cited in Web of Science Core Collection:  58
+Total Times Cited:  71
+Cited Reference Count:  0
+ER  -
+
+TY  - JOUR
+AU  - Co, SJ
+AU  - Dabu, JP
+AU  - Sanchez, PJ
+TI  - AI Literacy and Academic Performance: A Cross-Sectional Analysis of Senior High School Students
+T2  - INTERNATIONAL JOURNAL OF TECHNOLOGY IN EDUCATION
+LA  - English
+KW  - AI literacy
+KW  - Artificial intelligence
+KW  - Academic performance
+KW  - Student learning
+KW  - Philippines
+AB  - This study investigates the relationship between artificial intelligence (AI) literacy and academic performance among senior high school students using the validated Artificial Intelligence Literacy Scale (AILS). A cross-sectional correlational study examined 525 students from four academic strands. Despite widespread AI tool adoption (85.7% use ChatGPT), learning remains predominantly informal and peerdriven rather than teacher-guided. AI literacy was measured across four dimensions: awareness, usage, evaluation, and ethics. Academic performance was assessed through grade point averages and standardized test scores. Results reveal significant positive relationships between AI literacy and academic performance (r = .27-.28, p < .001), with awareness and ethics dimensions emerging as primary predictors over technical usage skills. AI literacy explained 7.2% of variance in grades and 7.7% of variance in test scores. Students demonstrated significant variations across academic strands- STEM students significantly outperformed business and general academic students, while humanities students achieved levels comparable to STEM students. This suggests interdisciplinary approaches combining critical thinking with technology understanding may be optimal for AI literacy development. The prominence of conceptual understanding over technical skills challenges prevailing assumptions about AI education priorities. Findings provide empirical evidence for integrating strand-specific AI literacy curricula and demonstrate urgent need for systematic AI literacy education to address current informal learning gaps in secondary education globally.
+AD  - Far Eastern Univ, Nicanor Reyes St, Manila, PhilippinesAD  - FEU High Sch, Nicanor Reyes St, Manila, PhilippinesC3  - Far Eastern UniversityPU  - INT SOC TECHNOLOGY EDUCATION & SCIENCE-ISTES
+PI  - MONUMENT
+PA  - 19723 LINDENMERE DR, MONUMENT, COLORADO, UNITED STATES
+SN  - 2689-2758
+J9  - INT J TECHNOL EDUC
+JI  - Int. J. Technol. Educ.
+PY  - 2026
+VL  - 9
+IS  - 2
+SP  - 476
+EP  - 490
+DO  - 10.46328/ijte.5335
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001709508300009
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  27
+ER  -
+
+TY  - CPAPER
+AU  - Cesaro, L
+AU  - Menegatti, E
+ED  - Marengo, E
+ED  - Striani, M
+ED  - Ponticorvo, M
+TI  - Empowering teachers to bring AI into STEM Education
+T2  - PROCEEDINGS OF THE 2ND INTERNATIONAL WORKSHOP ON EDUCATION FOR ARTIFICIAL INTELLIGENCE, EDU4AI 2025
+LA  - English
+CP  - 2nd International Workshop on Education for Artificial Intelligence
+KW  - AI Literacy
+KW  - STEM Education
+KW  - Teacher Professional Development
+KW  - Generative AI Tools
+AB  - The integration of Artificial Intelligence (AI) in secondary STEM education remains fragmented and limited, largely due to educators' lack of both conceptual AI understanding and relevant pedagogical tools. The European Erasmus+ project AI2Schools aims to address this gap by proposing a structured, transnational strategy for teachers' professional development focused on embedding critical AI literacy across STEM curricula. The training adopts a blended, design-based approach, enhancing conceptual understanding of core AI mechanisms alongside ethical and pedagogical reflection. AI2Schools offers a scalable and pedagogically grounded model for fostering sustained, inclusive innovation in STEM teaching and learning. This paper outlines the structure of the project and illustrates how its vision is implemented in the classroom through a learning scenario. In the presented scenario, teachers guide the students to use AI tools to co-create a podcast that explains scientist's life, discoveries, and impact, while critically reflecting on the accuracy, bias, and ethical implications of AI-generated narratives.
+AD  - Dept Informat Engn, Via Gradenigo 6-A, I-35131 Padua, ItalyPU  - CEUR-WS
+PI  - Skovde
+PA  - c/o Manfred Jeusfeld, University of Skovde, School of Informatics (IIT), Box 408, Skovde, SWEDEN
+SN  - 1613-0073
+J9  - CEUR WORKSHOP PROCEE
+PY  - 2025
+VL  - 4114
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001661575300011
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  20
+ER  -
+
+TY  - JOUR
+AU  - Sperling, K
+AU  - Stenberg, CJ
+AU  - Mcgrath, C
+AU  - Akerfeldt, A
+AU  - Heintz, F
+AU  - Stenliden, L
+TI  - In search of artificial intelligence (AI) literacy in teacher education: A scoping review
+T2  - COMPUTERS AND EDUCATION OPEN
+LA  - English
+KW  - AI education
+KW  - Professional development
+KW  - Teacher training
+KW  - Aristoteles
+KW  - AI readiness
+KW  - Pre -service teachers
+KW  - INFORMATION
+KW  - DATAFICATION
+KW  - INSTRUCTION
+KW  - CURRICULUM
+AB  - Artificial intelligence (AI) literacy has recently emerged on the educational agenda raising expectations on teachers' and teacher educators' professional knowledge. This scoping review examines how the scientific literature conceptualises AI literacy in relation to teachers' different forms of professional knowledge relevant for Teacher Education (TE). The search strategy included papers and proceedings from 2000 to 2023 related to AI literacy and TE as well as the intersection of AI and teaching. Thirty-four papers were included in the analysis. The Aristotelian concepts episteme (theoretical-scientific knowledge), techne (practical-productive knowledge), and phronesis (professional judgement) were used as a lens to capture implicit and explicit dimensions of teachers' professional knowledge. Results indicate that AI literacy is a globally emerging research topic in education but almost absent in the context of TE. The literature covers many different topics and draws on different methodological approaches. Computer science and exploratory teaching approaches influence the type of epistemic, practical, and ethical knowledge. Currently, teachers' professional knowledge is not broadly addressed or captured in the research. Questions of ethics are predominantly addressed as a matter of understanding technical configurations of data-driven AI technologies. Teachers' practical knowledge tends to translate into the adoption of digital resources for teaching about AI or the integration of AI EdTech into teaching. By identifying several research gaps, particularly concerning teachers' practical and ethical knowledge, this paper adds to a more comprehensive understanding of AI literacy in teaching and can contribute to a more wellinformed AI literacy education in TE as well as laying the ground for future research related to teachers' professional knowledge.
+AD  - Linkoping Univ, Dept Behav Sci & Learning, S-60174 Norrkoping, SwedenAD  - Stockholm Univ, Dept Educ, Stockholm, SwedenAD  - Stockholm Univ, Dept Teaching & Learning, Stockholm, SwedenAD  - Linkoping Univ, Dept Comp & Informat Sci, Linkoping, SwedenC3  - Linkoping UniversityC3  - Stockholm UniversityC3  - Stockholm UniversityC3  - Linkoping UniversityPU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-5573
+J9  - COMPUT EDUC OPEN
+JI  - Computer Educ. Open
+DA  - JUN
+PY  - 2024
+VL  - 6
+C7  - 100169
+DO  - 10.1016/j.caeo.2024.100169
+C6  - MAR 2024
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001224342800001
+N1  - Times Cited in Web of Science Core Collection:  171
+Total Times Cited:  221
+Cited Reference Count:  109
+ER  -
+
+TY  - CPAPER
+AU  - Li, HQ
+AU  - Xiao, RW
+AU  - Nieu, H
+AU  - Tseng, YJ
+AU  - Liao, GZ
+ED  - Walsh, T
+ED  - Shah, J
+ED  - Kolter, Z
+TI  - "From Unseen Needs to Classroom Solutions": Exploring AI Literacy Challenges & Opportunities with Project-Based Learning Toolkit in K-12 Education
+T2  - THIRTY-NINTH AAAI CONFERENCE ON ARTIFICIAL INTELLIGENCE, AAAI-25, VOL 39 NO 28
+LA  - English
+CP  - 39th AAAI Conference on Artificial Intelligence
+AB  - As artificial intelligence (AI) becomes increasingly central to various fields, there is a growing need to equip K-12 students with AI literacy skills that extend beyond computer science. This paper explores the integration of a Project-Based Learning (PBL) AI toolkit into diverse subject areas, aimed at helping educators teach AI concepts more effectively. Through interviews and co-design sessions with K-12 teachers, we examined their current AI literacy levels and how these teachers adapt AI tools like the AI Art Lab, AI Music Studio, and AI Chatbot into their course designs. While teachers appreciated the potential of AI tools to foster creativity and critical thinking, they also expressed concerns about the accuracy, trustworthiness, and ethical implications of AI-generated content. Our findings reveal the challenges teachers face, including limited resources, varying student and instructor skill levels, and the need for scalable, adaptable AI tools. This research contributes insights that can inform the development of AI curricula tailored to diverse educational contexts.
+AD  - NYU, New York, NY 10003 USAAD  - Carnegie Mellon Univ, Pittsburgh, PA 15213 USAAD  - Taiwan Natl Tsing Hua Univ, Hsinchu, TaiwanC3  - New York UniversityC3  - Carnegie Mellon UniversityPU  - ASSOC ADVANCEMENT ARTIFICIAL INTELLIGENCE
+PI  - PALO ALTO
+PA  - 2275 E BAYSHORE RD, STE 160, PALO ALTO, CA 94303 USA
+SN  - 2159-5399
+SN  - 2374-3468
+J9  - AAAI CONF ARTIF INTE
+PY  - 2025
+SP  - 29145
+EP  - 29152
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001477477000050
+N1  - Times Cited in Web of Science Core Collection:  5
+Total Times Cited:  5
+Cited Reference Count:  27
+ER  -
+
+TY  - JOUR
+AU  - Ding, ACE
+AU  - Shi, LH
+AU  - Yang, HT
+AU  - Choi, I
+TI  - Enhancing teacher AI literacy and integration through different types of cases in teacher professional development
+T2  - COMPUTERS AND EDUCATION OPEN
+LA  - English
+KW  - AI integration
+KW  - Teacher professional development
+KW  - Case problems
+KW  - Cased-based discussion
+KW  - Teacher AI literacy
+KW  - INSTRUCTIONAL-DESIGN
+KW  - SUPPORT
+KW  - KNOWLEDGE
+AB  - Integrating artificial intelligence (AI) into teaching practices is increasingly vital for preparing students for a technology -centric future. This study examined the influence of a case -based AI professional development (PD) program on AI integration strategies and AI literacy among seven middle school science teachers. Employing three distinct case problems, from well -structured to ill -structured, the AI PD program aimed to stimulate teachers' reflection on AI literacy development and encourage the construction of problem -solving and AI integration strategies within various pedagogical contexts. Analysis of video -recorded case discussions revealed that teachers primarily drew on personal experiences for collaborative problem -solving across the three cases. However, the complexity of the case problems influenced their approach to knowledge co -construction, and dealing with ill -structured problems promoted the application of new knowledge. Through analyzing the survey data, we found a marked increase in teachers' AI literacy, particularly in the domain of knowing and understanding AI, suggesting a pivotal role for direct instruction that supports AI literacy growth. However, their application of this AI knowledge was limited during the case discussions, while other domains of teacher AI literacy were more frequently employed. The findings highlight the importance of combining direct instruction with case -based discussions in AI -related PD programs to bolster teacher AI literacy effectively. The research has implications for using a case -based learning approach during short-term PD initiatives and advocates the ongoing need for comprehensive AI literacy development to facilitate teachers' AI integration in subject -specific teaching.
+AD  - Univ Georgia, Dept Workforce Educ & Instructional Technol, 131 Rivers Crossing 850,Coll Stn Rd, Athens, GA 30602 USAAD  - Emory Univ, Nell Hodgson Woodruff Sch Nursing, Atlanta, GA USAC3  - University System of GeorgiaC3  - University of GeorgiaC3  - Emory UniversityPU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-5573
+J9  - COMPUT EDUC OPEN
+JI  - Computer Educ. Open
+DA  - JUN
+PY  - 2024
+VL  - 6
+C7  - 100178
+DO  - 10.1016/j.caeo.2024.100178
+C6  - APR 2024
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001232393600001
+N1  - Times Cited in Web of Science Core Collection:  100
+Total Times Cited:  119
+Cited Reference Count:  60
+ER  -
+
+TY  - CPAPER
+AU  - Kochová, P
+AU  - Kilianová, K
+AU  - Slepankova, M
+AU  - Kostolanyova, K
+AU  - Schmid, A
+ED  - Moriera, F
+TI  - AI Literacy in Teacher Education in the Czech Republic
+T2  - PROCEEDINGS OF THE 23RD EUROPEAN CONFERENCE ON E-LEARNING, ECEL 2024
+LA  - English
+CP  - 23rd European Conference on e-Learning
+KW  - AI literacy
+KW  - Digital competencies
+KW  - Czech education system
+KW  - AI integration to education
+KW  - Critical thinking
+AB  - The development of artificial intelligence is rapidly transforming education systems worldwide, including those in the Czech Republic. This paper assesses the level of AI literacy among teachers and its integration into the Czech education system. The aim is to determine how well teachers are equipped with knowledge, skills, and understanding of AI, and how effectively they can integrate AI and AI awareness into their teaching. The methodology entails gathering data via a questionnaire survey distributed to teachers across various educational levels. The survey comprises questions that concentrate on AI literacy aspects, such as basic AI principles, the capacity to apply AI to teaching, discussing ethical issues related to AI use in the school environment, and critical thinking abilities. The questionnaire analyses the current state and challenges teachers face when integrating AI into teaching and learning practices. The results will be evaluated to identify areas where teachers' AI literacy needs strengthening and to propose strategies and recommendations for improving teacher training programmes and support. These strategies comprise teacher training, the provision of resources and support for integrating AI into the classroom, and reflection on the ethical and societal aspects of AI. It is equally important to invest in the long-term development of AI literacy among teachers as a fundamental step towards effectively harnessing the potential of AI in education and preparing students for the digital future. This article presents strategies and recommendations for the further development of AI literacy among teachers in the Czech Republic. The objective is to enhance their capacity and facilitate the more effective utilisation of AI in education.
+AD  - Univ Ostrava, Ostrava, Czech RepublicC3  - University of OstravaPU  - ACAD  CONFERENCES LTD
+PI  - NR READING
+PA  - CURTIS FARM, KIDMORE END, NR READING, RG4 9AY, ENGLAND
+SN  - 2048-8637
+SN  - 978-1-917204-21-7
+SN  - 978-1-917204-22-4
+J9  - PROC EUR CONF ELEARN
+PY  - 2024
+VL  - 23/1
+SP  - 178
+EP  - 186
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001438533400022
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  7
+ER  -
+
+TY  - JOUR
+AU  - Tondeur, J
+AU  - Scherer, R
+AU  - Baran, E
+AU  - Siddiq, F
+AU  - Valtonen, T
+AU  - Sointu, E
+TI  - Teacher educators as gatekeepers: Preparing the next generation of teachers for technology integration in education
+T2  - BRITISH JOURNAL OF EDUCATIONAL TECHNOLOGY
+LA  - English
+KW  - PEDAGOGICAL CONTENT KNOWLEDGE
+KW  - COMPUTER SELF-EFFICACY
+KW  - PRESERVICE TEACHERS
+KW  - USE ICT
+KW  - BELIEFS
+KW  - INTENTIONS
+KW  - ATTITUDES
+KW  - MODELS
+KW  - IMPACT
+AB  - This study aims at investigating the profiles of teacher educators in order to explore their ability to prepare preservice teachers for technology integration in education. Specifically, the current study examines whether teacher educators can be grouped on the basis of their attitudes toward ICT (in education), their ICT self-efficacy to design ICT-rich learning environments, their competencies to use ICT in their teaching practice and the strategies they use to prepare preservice teachers for technology integration. These strategies are included in the SQD (Synthesis of Qualitative Data) model and comprise: (1) teacher educators as role models, (2) reflecting on the role of technology in education, (3) learning how to use technology by design, (4) collaboration with peers, (5) scaffolding authentic technology experiences and (6) providing continuous feedback. Data were collected from a sample of 284 teacher educators in Flanders, the Dutch-speaking part of Belgium, and submitted to latent profile analysis. The added value of the current study lies in the account of how SQD strategies and a typical set of determinants of ICT integration can be associated within teacher educators' profile. Based on the profiles emerging from this study, teacher training institutions should consider their teacher educators to be gatekeepers when preparing future generations of teachers for the learning environments of the twenty-first century. In the discussion section, the implications for practice and future research are discussed.
+AD  - Vrije Univ Brussel, Brussels, BelgiumAD  - Univ Ghent, Ghent, BelgiumAD  - Univ Oslo, Dept Teacher Educ & Sch Res, Oslo, NorwayAD  - Iowa State Univ, Sch Educ, Ames, IA USAAD  - Univ South Eastern Norway, Notodden, NorwayAD  - Univ Eastern Finland, Kuopio, FinlandAD  - Univ Eastern Finland, Learning & Novel Teaching Methods, Kuopio, FinlandC3  - Vrije Universiteit BrusselC3  - Ghent UniversityC3  - University of OsloC3  - Iowa State UniversityC3  - University of South-Eastern NorwayC3  - University of Eastern FinlandC3  - University of Eastern FinlandPU  - WILEY
+PI  - HOBOKEN
+PA  - 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN  - 0007-1013
+SN  - 1467-8535
+J9  - BRIT J EDUC TECHNOL
+JI  - Br. J. Educ. Technol.
+DA  - MAY
+PY  - 2019
+VL  - 50
+IS  - 3
+SP  - 1189
+EP  - 1209
+DO  - 10.1111/bjet.12748
+WE  - Social Science Citation Index (SSCI)AN  - WOS:000465340800017
+N1  - Times Cited in Web of Science Core Collection:  149
+Total Times Cited:  246
+Cited Reference Count:  61
+ER  -
+
+TY  - JOUR
+AU  - Elsayary, A
+AU  - Kuhail, MA
+AU  - Hojeij, Z
+TI  - Examining the Role of Prompt Engineering in Utilizing Generative AI Tools for Lesson Planning: Insights From Teachers' Experiences and Perceptions
+T2  - HUMAN BEHAVIOR AND EMERGING TECHNOLOGIES
+LA  - English
+KW  - AI literacy
+KW  - generative AI (GenAI) tools
+KW  - prompt engineering
+KW  - teacher perceptions
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - EDUCATION
+AB  - The purpose of this study is to explore the role of prompt engineering in utilizing GenAI tools like EduAid, Magic School, and ChatGPT to enhance lesson planning efficiency and content relevance. Additionally, it highlights the need for AI literacy and continuous professional development to align AI outputs with diverse student needs. A qualitative case study was used to collect data from 17 high school teachers from private and governmental schools. Document analysis, written reflections, and focus group talks were used as data sources to get detailed information about how the teachers used and thought about GenAI tools. The results show that effective prompts helped teachers use GenAI tools better, which makes lesson planning and material more relevant. Teachers emphasized that AI-generated material needed to be constantly improved to better meet the needs of all of their students. This study highlights the importance of developing AI literacy through continuous professional training to effectively enable teachers to integrate AI tools into their teaching practices.
+AD  - Zayed Univ, Coll Interdisciplinary Studies, Abu Dhabi, U Arab EmiratesAD  - Zayed Univ, Coll Technol Innovat, Abu Dhabi, U Arab EmiratesC3  - Zayed UniversityC3  - Zayed UniversityFU  - Zayed University Research Incentive (RIF) Grant [23071]
+FX  - This work was supported by the Zayed University Research Incentive (RIF) Grant (Grant number 23071).
+PU  - WILEY
+PI  - HOBOKEN
+PA  - 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN  - 2578-1863
+J9  - HUM BEHAV EMERG TECH
+JI  - Hum. Behav. Emerg. Tech.
+PY  - 2025
+VL  - 2025
+IS  - 1
+C7  - 9986139
+DO  - 10.1155/hbe2/9986139
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001450312200001
+N1  - Times Cited in Web of Science Core Collection:  6
+Total Times Cited:  6
+Cited Reference Count:  29
+ER  -
+
+TY  - CPAPER
+AU  - Bautista, N
+AU  - Femiani, J
+AU  - Inclezan, D
+ED  - Walsh, T
+ED  - Shah, J
+ED  - Kolter, Z
+TI  - Understanding K-12 Teachers' Needs for AI Education: A Survey-Based Study
+T2  - THIRTY-NINTH AAAI CONFERENCE ON ARTIFICIAL INTELLIGENCE, AAAI-25, VOL 39 NO 28
+LA  - English
+CP  - 39th AAAI Conference on Artificial Intelligence
+KW  - PROFESSIONAL-DEVELOPMENT
+KW  - AGENCY
+AB  - With the rapid rise of AI technologies such as ChatGPT, understanding and integrating AI into K-12 education has become increasingly important. However, teachers often lack the AI literacy necessary to navigate these tools, which can lead to the perpetuation of misconceptions and biases in the classroom. This study seeks to identify K-12 teachers' self-identified needs regarding AI education and compare them with existing research on professional development (PD) for AI integration. We surveyed 34 K-12 teachers to assess their knowledge of AI, identify areas where they require further support, and evaluate the relevance of current PD offerings. Our findings reveal a significant disconnect between the top-down assumptions of expert-driven PD initiatives and the practical needs articulated by teachers. Key themes emerged, including a diverse range of AI understanding among educators, a strong preference for hands-on, practical training, and a demand for ongoing institutional support. Additionally, teachers expressed a desire for collaborative learning environments to share strategies and experiences related to AI. This study underscores the importance of tailoring PD programs to address the unique contexts and challenges faced by educators, advocating for a more personalized approach that fosters confidence and competence in AI integration. By aligning PD offerings with teachers' needs, we aim to enhance their ability to effectively utilize AI tools in the classroom, ultimately enriching the educational experience for students.
+AD  - Miami Univ, Oxford, OH 45056 USAC3  - University System of OhioC3  - Miami UniversityPU  - ASSOC ADVANCEMENT ARTIFICIAL INTELLIGENCE
+PI  - PALO ALTO
+PA  - 2275 E BAYSHORE RD, STE 160, PALO ALTO, CA 94303 USA
+SN  - 2159-5399
+SN  - 2374-3468
+J9  - AAAI CONF ARTIF INTE
+PY  - 2025
+SP  - 29112
+EP  - 29119
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001477477000046
+N1  - Times Cited in Web of Science Core Collection:  2
+Total Times Cited:  2
+Cited Reference Count:  13
+ER  -
+
+TY  - CPAPER
+AU  - Vivian, R
+AU  - Falkner, K
+A1  - Assoc Comp Machinery
+TI  - Identifying Teachers' Technological Pedagogical Content Knowledge for Computer Science in the Primary Years
+T2  - ICER '19 - PROCEEDINGS OF THE 2019 ACM CONFERENCE ON INTERNATIONAL COMPUTING EDUCATION RESEARCH
+LA  - English
+CP  - 15th ACM Annual International Computing Education Research (ICER) Conference
+KW  - Computer Science education
+KW  - Pedagogy
+KW  - Technological pedagogical and content knowledge
+KW  - Teacher professional development
+KW  - TPACK
+AB  - Best practice for building teacher capacity in subject domains requires strong links to be made between the curriculum content, pedagogy and the effective use of teaching resources. Until recently primary school computing education has largely focused on developing digital literacy and the effective use Information Communication Technologies (ICTs) for learning and teaching. However, the introduction of new Computer Science (CS) curricula worldwide raises a significant need for finding ways to build our understanding of effective learning and teaching and how to build teacher capacity.
+   The technological, pedagogical and content knowledge (TPACK) model has been adopted by teachers and education researchers for understanding and designing purposeful classroom technology integration across subject areas. While TPACK has been wellresearched in other subject areas, such as mathematics and science, limited research has harnessed TPACK for CS.
+   We adopt the TPACK model as a framework to analyse teachers' contributions to an online teacher professional development (PD) community for algorithms and programming, further exploring differences associated with teacher confidence. We present examples of TPACK generated by teachers that demonstrate the unique and complex nature of TPACK for CS and build a conceptualisation of TPACK for primary years' CS. Our paper has implications for the design of primary years CS PD for teachers and the evaluation of teachers' professional knowledge in CS education.
+AD  - Univ Adelaide, Sch Comp Sci, Adelaide, SA, AustraliaC3  - Adelaide UniversityC3  - University of AdelaidePU  - ASSOC COMPUTING MACHINERY
+PI  - NEW YORK
+PA  - 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+SN  - 978-1-4503-6185-9
+PY  - 2019
+SP  - 147
+EP  - 155
+DO  - 10.1145/3291279.3339410
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:000520117800016
+N1  - Times Cited in Web of Science Core Collection:  20
+Total Times Cited:  28
+Cited Reference Count:  29
+ER  -
+
+TY  - JOUR
+AU  - Tenberga, I
+AU  - Daniela, L
+TI  - Artificial Intelligence Literacy Competencies for Teachers Through Self-Assessment Tools
+T2  - SUSTAINABILITY
+LA  - English
+KW  - AI competencies
+KW  - teachers' digital competencies
+KW  - self-evaluation
+KW  - criteria development
+KW  - AI in education
+AB  - This study investigates the key components of teachers' self-assessed artificial intelligence (AI) literacy competencies and how they align with existing digital literacy frameworks. The rapid development of AI technologies has highlighted the need for educators to develop AI-related skills and competencies in order to meaningfully integrate these technologies into their professional practice. A pilot study was conducted using a self-assessment questionnaire developed from frameworks such as DigiCompEdu and the Selfie for Teachers tool. The study aimed to explore the relationships between AI literacy competence and already defined digital skills and competencies through principal component analysis (PCA). The results revealed distinct components of AI literacy and digital competencies, highlighting competence overlaps in some areas, for example, digital resource management, while also confirming that AI literacy competencies form a separate and essential category. The findings show that although AI literacy aligns with other digital skills and competencies, focused attention is required to professionally develop AI-specific competencies. These insights are key elements of future research to refine and expand AI literacy tools for educators, providing targeted professional development programs to ensure that teachers are ready for the opportunities and challenges of AI in education.
+AD  - Univ Latvia, Fac Educ Sci & Psychol, LV-1083 Riga, LatviaC3  - University of LatviaFU  - University of Latvia, Faculty of Educational Sciences and Psychology, Scientific Institute of Pedagogy
+FX  - This research was funded by University of Latvia, Faculty of Educational Sciences and Psychology, Scientific Institute of Pedagogy.
+PU  - MDPI
+PI  - BASEL
+PA  - ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+SN  - 2071-1050
+J9  - SUSTAINABILITY-BASEL
+JI  - Sustainability
+DA  - DEC
+PY  - 2024
+VL  - 16
+IS  - 23
+C7  - 10386
+DO  - 10.3390/su162310386
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:001377752500001
+N1  - Times Cited in Web of Science Core Collection:  19
+Total Times Cited:  24
+Cited Reference Count:  42
+ER  -
+
+TY  - JOUR
+AU  - Wohlfart, O
+AU  - Wagner, I
+TI  - Teachers' role in digitalizing education: an umbrella review
+T2  - ETR&D-EDUCATIONAL TECHNOLOGY RESEARCH AND DEVELOPMENT
+LA  - English
+KW  - TPACK
+KW  - Digital literacy
+KW  - Technology integration
+KW  - Strategies
+KW  - PEDAGOGICAL CONTENT KNOWLEDGE
+KW  - SYSTEMATIC REVIEWS
+KW  - INTEGRATE TECHNOLOGY
+KW  - TPACK
+KW  - COMPETENCE
+KW  - BELIEFS
+KW  - CONTEXT
+KW  - REFORMS
+AB  - As teachers are central to digitalizing education, we summarize 40 years of research on their role in that process within a systematic umbrella review that includes 23 systematic reviews with a total of 1062 primary studies focusing technology integration and aspects of digital literacy. Our findings highlight the international acceptance of the TPACK framework as well as the need for a clear concept of digital literacy. It is unique that we identify and discuss parallels in developing teachers' digital literacy and integrating digital technologies in the teaching profession as well as barriers to those goals. We conclude by suggesting future directions for research and describing the implications for schools, teacher education, and institutions providing professional development to in-service teachers.Kindly check and confirm whether the corresponding author is correctly identified.Olivia Wohlfart is correctly identified as corresponding author.
+AD  - Karlsruhe Inst Technol KIT, Inst Sch Pedag & Didact, Kaiserstr 12, D-76131 Karlsruhe, GermanyC3  - Helmholtz AssociationC3  - Karlsruhe Institute of TechnologyFU  - Projekt DEAL; Vector Foundation; Federal Ministry of Education and Research
+FX  - Open Access funding enabled and organized by Projekt DEAL. The writing of this article and the underlying study were supported, in part, by the Vector Foundation as well as through the funding of the project "digiMINT," which is a part of the Qualitatsoffensive Lehrerbildung, a joint initiative of the Federal Government and the Lander that aims to improve the quality of teacher training. The program is funded by the Federal Ministry of Education and Research. The authors are responsible for the content of this publication.
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1042-1629
+SN  - 1556-6501
+J9  - ETR&D-EDUC TECH RES
+JI  - ETR&D-Educ. Tech. Res. Dev.
+DA  - APR
+PY  - 2023
+VL  - 71
+IS  - 2
+SP  - 339
+EP  - 365
+DO  - 10.1007/s11423-022-10166-0
+C6  - OCT 2022
+WE  - Social Science Citation Index (SSCI)AN  - WOS:000876847800002
+N1  - Times Cited in Web of Science Core Collection:  49
+Total Times Cited:  61
+Cited Reference Count:  53
+ER  -
+
+TY  - JOUR
+AU  - Yim, IHY
+AU  - Su, JH
+TI  - Artificial intelligence literacy education in primary schools: a review
+T2  - INTERNATIONAL JOURNAL OF TECHNOLOGY AND DESIGN EDUCATION
+LA  - English
+KW  - Artificial intelligence literacy primary education
+KW  - AI literacy teaching and learning
+KW  - AI ethics
+KW  - Conceptual and theoretical framework
+KW  - Young students
+KW  - Systematic reviews
+KW  - K-12
+AB  - Artificial intelligence (AI) has become an important part of 21st-century life and this requires that students understand how to adapt to this change. Despite calls to extend AI literacy education from university to young students, there remains a lack of evidence-based research informing educators and researchers on the content of AI literacy education at the primary school level. This study aims to offer a comprehensive overview of what constitutes AI literacy education in primary schools, including its theoretical frameworks, pedagogical strategies, learning tools, assessment methods, educational outcomes, and challenges. The study presents a systematic review mapping process using Scopus and the Web of Science. Twenty-five empirical studies focusing on the primary school context were selected. The review revealed that (1) AI literacy encompasses a fluid conceptual understanding of digital literacy in terms of interacting and collaborating with AI, computational thinking, critical data literacy, and AI ethics; (2) constructionism, the constructivist theoretical framework, and the ARCS (Attention, Relevance, Confidence, and Satisfaction) model of instructional design were the dominant means of constructing the research design of the selected studies; (3) constructivist methodologies, project-based learning, programming, and human-agent interaction were commonly used by the selected studies, and AI learning tools, particularly intelligent agents, were often adopted in AI literacy teaching and learning research; (4) mixed-research methods were the most common, with surveys, interviews, and artifacts being employed to evaluate students' learning outcomes; and (5) there were positive academic, affective, and behavioral educational outcomes, as well as course satisfaction. To our knowledge, this is the first systematic review to offer a detailed perspective on AI literacy at the primary school level, providing valuable insights for researchers, policymakers, and educators designing future educational frameworks, curricula, and assessment. Future research directions are also discussed.
+AD  - Univ Cambridge, Fac Educ, 184 Hills Rd, Cambridge CB2 8PQ, EnglandAD  - Univ Hong Kong, Fac Educ, Hong Kong, Peoples R ChinaC3  - University of CambridgeC3  - University of Hong KongPU  - SPRINGER
+PI  - DORDRECHT
+PA  - VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN  - 0957-7572
+SN  - 1573-1804
+J9  - INT J TECHNOL DES ED
+JI  - Int. J. Technol. Des. Educ.
+DA  - NOV
+PY  - 2025
+VL  - 35
+IS  - 5
+SP  - 2175
+EP  - 2204
+DO  - 10.1007/s10798-025-09979-w
+C6  - APR 2025
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:001477760400001
+N1  - Times Cited in Web of Science Core Collection:  7
+Total Times Cited:  17
+Cited Reference Count:  80
+ER  -
+
+TY  - JOUR
+AU  - Kohnke, L
+AU  - Zou, D
+AU  - Xie, HR
+TI  - Microlearning and generative AI for pre-service teacher education: a qualitative case study
+T2  - EDUCATION AND INFORMATION TECHNOLOGIES
+LA  - English
+KW  - Microlearning
+KW  - Generative Artificial Intelligence
+KW  - Teacher Education
+KW  - Pre-Service Teachers
+KW  - PEDAGOGICAL CONTENT KNOWLEDGE
+KW  - PROFESSIONAL DIGITAL COMPETENCE
+KW  - SELF-REGULATION
+KW  - MOTIVATION
+KW  - ATTITUDES
+KW  - BELIEFS
+KW  - SYSTEM
+KW  - IMPACT
+AB  - The rapid emergence of generative artificial intelligence (GenAI) tools has underscored the urgent need for pre-service teachers to develop technological pedagogical content knowledge (TPACK) and self-regulated learning (SRL) strategies - both critical for integrating AI into classrooms. However, existing teacher education programmes lack structured approaches to equip pre-service teachers with AI literacy and pedagogical adaptation skills. Traditional training models remain too generalised and fail to provide incremental, hands-on experiences for AI integration. This qualitative case study addresses these gaps by investigating the use of microlearning modules - bite-sized, multimodal instructional units - to enhance pre-service teachers' TPACK and SRL in English language teaching (ELT). Over 13 weeks, 19 participants engaged with GenAI-focused microlearning modules that progressively developed their ability to adapt AI tools such as ChatGPT, Twee, Mizou, Perplexity and MagicSchool for differentiated instruction, formative assessment and culturally responsive teaching. Thematic analysis of participants reflective journals and semi-structured interviews revealed three key findings: (1) microlearning facilitated a structured, low-cognitive-load approach to developing GenAI competencies, (2) participants gained confidence and autonomy in using AI for lesson planning, and (3) SRL strategies such as goal setting and iterative refinement were essential for AI integration. Participants mitigated challenges such as GenAI tool limitations and initial AI anxiety by refining prompt engineering techniques and cross-validating AI outputs. These findings highlight microlearning's potential to bridge AI literacy and pedagogical applications of AI, offering a scalable model for teacher education.
+AD  - Educ Univ Hong Kong, Dept English Language Educ, Room B4-1-F-07,10 Lo Ping Rd,Tai Po, Hong Kong, Peoples R ChinaAD  - Hong Kong Polytech Univ, Dept English & Commun, Hung Hom, G428,Chung Sze Yuen Bldg, Hong Kong, Peoples R ChinaAD  - Lingnan Univ, Sch Data Sci, Div Artificial Intelligence, Off AD105-7,1-F,Wong Adm Bldg, Hong Kong, Peoples R ChinaC3  - Education University of Hong Kong (EdUHK)C3  - Hong Kong Polytechnic UniversityC3  - Lingnan UniversityPU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1360-2357
+SN  - 1573-7608
+J9  - EDUC INF TECHNOL
+JI  - Educ. Inf. Technol.
+DA  - OCT
+PY  - 2025
+VL  - 30
+IS  - 15
+SP  - 21221
+EP  - 21248
+DO  - 10.1007/s10639-025-13606-5
+C6  - MAY 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001494282200001
+N1  - Times Cited in Web of Science Core Collection:  9
+Total Times Cited:  10
+Cited Reference Count:  86
+ER  -
+
+TY  - CPAPER
+AU  - Kong, SC
+AU  - Ogata, H
+AU  - Shih, JL
+AU  - Biswas, G
+ED  - Rodrigo, MMT
+ED  - Iyer, S
+ED  - Mitrovic, A
+TI  - The Role of Artificial Intelligence in STEM Education
+T2  - 29TH INTERNATIONAL CONFERENCE ON COMPUTERS IN EDUCATION (ICCE 2021), VOL II
+LA  - English
+CP  - 29th International Conference on Computers in Education (ICCE)
+KW  - Artificial intelligence
+KW  - STEM education
+KW  - role
+KW  - curriculum
+KW  - digital era
+KW  - international perspective
+AB  - STEM education is a recent focus in curriculum design across different educational levels. Artificial intelligence (AI) is a growing attention in different educational sectors in the digital era. STEM education targets at cultivating students' creative mindset and cross-disciplinary ability to create artifacts that solve problems of humankind and serve human needs. AI targets at solving problems together with computers for automating parts of the problem-solving processes in a manner comparable with humans' processes. This panel will provide a platform for sharing an international perspective with panelists from different countries about the role of AI in STEM education. The discussion will focus on three directions: (1) the role of STEM activities in promoting students to effectively develop AI literacy; (2) the role of AI elements in promoting students to develop STEM knowledge with fun; and (3) the synergy between AI elements and STEM activities for closely linking up students' school learning with daily life, especially through applying AI literacy in the design of STEM artifacts.
+AD  - Educ Univ Hong Kong, Hong Kong, Peoples R ChinaAD  - Kyoto Univ, Kyoto, JapanAD  - Natl Cent Univ, Taoyuan, TaiwanAD  - Vanderbilt Univ, 221 Kirkland Hall, Nashville, TN 37235 USAC3  - Education University of Hong Kong (EdUHK)C3  - Kyoto UniversityC3  - National Central UniversityC3  - Vanderbilt UniversityPU  - ASIA PACIFIC SOC COMPUTERS IN EDUCATION
+PI  - TAOYUAN CITY
+PA  - NO 300, JUNGDA RD, JHONGLI DISTRICT, TAOYUAN CITY, 320, TAIWAN
+SN  - 978-986-97214-8-6
+PY  - 2021
+SP  - 774
+EP  - 776
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:000773079500119
+N1  - Times Cited in Web of Science Core Collection:  6
+Total Times Cited:  8
+Cited Reference Count:  9
+ER  -
+
+TY  - JOUR
+AU  - Tan, Q
+AU  - Tang, X
+TI  - Unveiling AI literacy in K-12 education: a systematic literature review of empirical research
+T2  - INTERACTIVE LEARNING ENVIRONMENTS
+LA  - English
+KW  - Artificial intelligence
+KW  - AI literacy
+KW  - K-12 education
+KW  - AI education
+KW  - systematic review
+KW  - ARTIFICIAL-INTELLIGENCE
+AB  - With the rise of AI, students must develop AI literacy for digital citizenship and future careers. Many countries are promoting AI curriculum integration in K-12 education. However, reviews summarizing empirical studies on AI literacy in K-12 education are scarce. This study conducts a systematic review of 22 studies from three databases. Bibliometric analysis indicated an increasing academic interest in this field, with most studies employing mixed methods, particularly focusing on secondary education. The thematic analysis identified three categories and six subcategories: knowing AI literacy in K-12 education (dimensions of AI literacy and perceptions of AI literacy education), integrating AI literacy into K-12 education (development of AI literacy and influencing factors of AI literacy), and assessing AI literacy in K-12 education (measurement of AI literacy and effects of AI literacy). Additionally, the findings highlighted some under-researched issues, including the factors influencing AI literacy, the development of AI literacy among K-12 teachers, and the perceptions of stakeholders such as parents, teachers, and students. This study offers insights into the current state of AI literacy research in K-12 education, highlighting key trends, methodologies, and emerging themes. It provides guidance for future research and informs policy and curriculum design for AI literacy education.
+AD  - East China Normal Univ, Sch Math Sci, Shanghai, Peoples R ChinaC3  - East China Normal UniversityPU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 1049-4820
+SN  - 1744-5191
+J9  - INTERACT LEARN ENVIR
+JI  - Interact. Learn. Environ.
+DA  - OCT 21
+PY  - 2025
+VL  - 33
+IS  - 9
+SP  - 5347
+EP  - 5363
+DO  - 10.1080/10494820.2025.2482586
+C6  - MAR 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001455778700001
+N1  - Times Cited in Web of Science Core Collection:  13
+Total Times Cited:  15
+Cited Reference Count:  72
+ER  -
+
+TY  - JOUR
+AU  - Wu, D
+AU  - Chen, M
+AU  - Chen, X
+AU  - Liu, X
+TI  - Analyzing K-12 AI education: A large language model study of classroom instruction on learning theories, pedagogy, tools, and AI literacy
+T2  - COMPUTERS AND EDUCATION: ARTIFICIAL INTELLIGENCE
+LA  - English
+KW  - AI education
+KW  - Large language models
+KW  - Pedagogical approaches
+KW  - AI literacy
+KW  - ARTIFICIAL-INTELLIGENCE
+AB  - There is growing recognition among researchers and stakeholders about the significant impact of artificial intelligence (AI) technology on classroom instruction. As a crucial element in developing AI literacy, AI education in K-12 schools is increasingly gaining attention. However, most existing research on K-12 AI education relies on experiential methodologies and suffers from a lack of quantitative analysis based on extensive classroom data, hindering a comprehensive depiction of AI education's current state at these educational levels. To address this gap, this article employs the advanced semantic understanding capabilities of large language models (LLMs) to create an intelligent analysis framework that identifies learning theories, pedagogical approaches, learning tools, and levels of AI literacy in AI classroom instruction. Compared with the results of manual analysis, analysis based on LLMs can achieve more than 90% consistency. Our findings, based on the analysis of 98 classroom instruction videos in central Chinese cities, reveal that current AI classroom instruction insufficiently foster AI literacy, with only 35.71% addressing higher-level skills such as evaluating and creating AI. AI ethics are even less commonly addressed, featured in just 5.1% of classroom instruction. We classified AI classroom instruction into three categories: conceptual (50%), heuristic (18.37%), and experimental (31.63%). Correlation analysis suggests a significant relationship between the adoption of pedagogical approaches and the development of advanced AI literacy. Specifically, integrating Project-based/Problem-based learning (PBL) with Collaborative learning appears effective in cultivating the capacity to evaluate and create AI.
+AD  - Cent China Normal Univ, Fac Artificial Intelligence Educ, Wuhan 430079, Peoples R ChinaC3  - Central China Normal UniversityFU  - National Natural Science Foundation of China [42301496]
+FX  - This work was supported by the National Natural Science Foundation of China (Grant No 42301496) .
+PU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-920X
+J9  - COMPUT EDUC-ARTIF IN
+JI  - Comput. Educ. Artif. Intell.
+DA  - DEC
+PY  - 2024
+VL  - 7
+C7  - 100295
+DO  - 10.1016/j.caeai.2024.100295
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001651596800036
+N1  - Times Cited in Web of Science Core Collection:  19
+Total Times Cited:  26
+Cited Reference Count:  58
+ER  -
+
+TY  - JOUR
+AU  - Ng, DTK
+AU  - Su, JH
+AU  - Leung, JKL
+AU  - Chu, SKW
+TI  - Artificial intelligence (AI) literacy education in secondary schools: a review
+T2  - INTERACTIVE LEARNING ENVIRONMENTS
+LA  - English
+KW  - Artificial intelligence
+KW  - AI literacy
+KW  - review
+KW  - secondary
+KW  - STUDENTS
+AB  - Artificial intelligence (AI) literacy has emerged to equip students with digital skills for effective evaluation, communication, collaboration, and ethical use of AI in online, home, and workplace settings. Countries are increasingly developing AI curricula to support students' technological skills for future studies and careers. However, there is a lack of reviews summarizing AI education in secondary schools. This study aims to provide an up-to-date summary of the literature, informing researchers, policymakers, and educators on fostering students' AI literacy. A thematic analysis of 50 AI education studies from 2016 to 2022 was conducted, evaluating pedagogies, teaching tools, learning contents, and assessment methods among secondary students. Results were identified: (1) Collaborative project-based learning, involving interdisciplinary problem-solving through artifact creation, emerged as the most common pedagogical approach; (2) Teaching tools were categorized into hardware, software, intelligent agents, and unplugged tools; (3) Junior students focused on experiencing AI and basic concepts, while senior students explored advanced and technical components; (4) Assessments included knowledge tests, questionnaires, and qualitative analysis (e.g., videos, documents, presentations); (5) Students' learning effects were measured across affective, behavioral, cognitive, and ethical dimensions. The study identifies suggestions and challenges for implementing AI education in secondary schools, offering valuable insights and recommendations for educators and decision-makers.
+AD  - Univ Hong Kong, Fac Educ, Hong Kong, Peoples R ChinaAD  - Hong Kong Univ Sci & Technol, Div Integrat Syst & Design, Hong Kong, Peoples R ChinaAD  - Hong Kong Metropolitan Univ, Sch Nursing & Hlth Studies, Hong Kong, Peoples R ChinaC3  - University of Hong KongC3  - Hong Kong University of Science & TechnologyC3  - Hong Kong Metropolitan UniversityPU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 1049-4820
+SN  - 1744-5191
+J9  - INTERACT LEARN ENVIR
+JI  - Interact. Learn. Environ.
+DA  - NOV 25
+PY  - 2024
+VL  - 32
+IS  - 10
+SP  - 6204
+EP  - 6224
+DO  - 10.1080/10494820.2023.2255228
+C6  - SEP 2023
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001061437100001
+N1  - Times Cited in Web of Science Core Collection:  95
+Total Times Cited:  127
+Cited Reference Count:  68
+ER  -
+
+TY  - JOUR
+AU  - Faruqe, F
+AU  - Watkins, R
+AU  - Medsker, L
+TI  - Competency Model Approach to AI Literacy: Research-Based Path From Initial Framework to Model
+T2  - ADVANCES IN ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING
+LA  - English
+KW  - AI
+KW  - Competency model
+KW  - AI literacy
+KW  - AI education
+KW  - Assessment
+AB  - The recent developments in Artificial Intelligence (AI) technologies challenge educators and educational insti-tutions to respond with curriculum and resources that prepare students of all ages with the foundational knowledge and skills for success in the AI workplace. Research on AI Literacy could lead to an effective and practical platform for developing these skills. We propose and advocate for a pathway for developing AI Literacy as a pragmatic and useful tool for AI education. Such a discipline requires moving beyond a conceptual framework to a multilevel competency model with associated competency assessments. This approach to an AI Literacy could guide future development of instructional content as we prepare a range of groups (i.e., consumers, coworkers, collaborators, and creators). We propose here a research matrix as an initial step in the development of a roadmap for AI Literacy research, which requires a systematic and coordinated effort with the support of publication outlets and research funding, to expand the areas of competency and assessments.
+AD  - George Washington Univ, Human Technol Collaborat Lab, Washington, DC 20052 USAC3  - George Washington UniversityPU  - Shimur Publications
+PI  - New Moti Nagar
+PA  - Tc-1/7, TC-1, New Moti Nagar, Delhi, INDIA
+SN  - 2582-9793
+J9  - ADV ARTIF INTELL MAC
+JI  - Adv. Artif. Intell. Mach. Learn.
+PY  - 2022
+VL  - 2
+IS  - 4
+SP  - 580
+EP  - 587
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001545355600009
+N1  - Times Cited in Web of Science Core Collection:  15
+Total Times Cited:  19
+Cited Reference Count:  7
+ER  -
+
+TY  - JOUR
+AU  - Chiu, TKF
+AU  - Ahmad, Z
+AU  - Ismailov, M
+AU  - Sanusi, IT
+TI  - What are artificial intelligence literacy and competency? A comprehensive framework to support them
+T2  - COMPUTERS AND EDUCATION OPEN
+LA  - English
+KW  - AI literacy
+KW  - AI competency
+KW  - K-12 education
+KW  - Machine learning
+KW  - Data literacy
+KW  - Generative AI
+AB  - Artificial intelligence (AI) education in K-12 schools is a global initiative, yet planning and executing AI education is challenging. The major frameworks are focused on identifying content and technical knowledge (AI literacy). Most of the current definitions of AI literacy for a non -technical audience are developed from an engineering perspective and may not be appropriate for K-12 education. Teacher perspectives are essential to making sense of this initiative. Literacy is about knowing (knowledge, what skills); competency is about applying the knowledge in a beneficial way (confidence, how well). They are strongly related. This study goes beyond knowledge (AI literacy), and its two main goals are to (i) define AI literacy and competency by adding the aspects of confidence and self -reflective mindsets, and (ii) propose a more comprehensive framework for K-12 AI education. These definitions are needed for this emerging and disruptive technology (e.g., ChatGPT and Sora, generative AI). We used the definitions and the basic curriculum design approaches as the analytical framework and teacher perspectives. Participants included 30 experienced AI teachers from 15 middle schools. We employed an iterative co -design cycle to discuss and revise the framework throughout four cycles. The definition of AI competency has five abilities that take confidence into account, and the proposed framework comprises five key components: technology, impact, ethics, collaboration, and self -reflection. We also identify five effective learning experiences to foster abilities and confidences, and suggest five future research directions: prompt engineering, data literacy, algorithmic literacy, self -reflective mindset, and empirical research.
+AD  - Chinese Univ Hong Kong, Ctr Learning Sci & Technol, Dept Curriculum & Instruct, Hong Kong, Peoples R ChinaAD  - Chinese Univ Hong Kong, Ctr Univ & Sch Partnership, Hong Kong, Peoples R ChinaAD  - Qatar Univ, Module Dev & Publicat, Doha, QatarAD  - Univ Tsukuba, Inst Humanities & Social Sci, Tsukuba, JapanAD  - Univ Eastern Finland, Sch Comp, Kuopio, FinlandAD  - Qatar Univ, Young Scientists Ctr QUYSC, Doha 2713, QatarAD  - Chinese Univ Hong Kong, Fac Educ, Shatin, Hong Kong, Peoples R ChinaC3  - Chinese University of Hong KongC3  - Chinese University of Hong KongC3  - Qatar UniversityC3  - University of TsukubaC3  - University of Eastern FinlandC3  - Qatar UniversityC3  - Chinese University of Hong KongFU  - General Research Fund [14610522]; Research Grant Council, Hong Kong, SAR
+FX  - This is supported by General Research Fund (project code: 14610522) , Research Grant Council, Hong Kong, SAR.
+PU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-5573
+J9  - COMPUT EDUC OPEN
+JI  - Computer Educ. Open
+DA  - JUN
+PY  - 2024
+VL  - 6
+C7  - 100171
+DO  - 10.1016/j.caeo.2024.100171
+C6  - MAR 2024
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001208501500001
+N1  - Times Cited in Web of Science Core Collection:  197
+Total Times Cited:  239
+Cited Reference Count:  50
+ER  -
+
+TY  - JOUR
+AU  - Park, J
+TI  - A systematic literature review of generative artificial intelligence (GenAI) literacy in schools
+T2  - COMPUTERS AND EDUCATION: ARTIFICIAL INTELLIGENCE
+LA  - English
+KW  - Generative artificial intelligence
+KW  - Generative AI literacy
+KW  - AI literacy
+KW  - GenAI literacy
+KW  - Systematic review
+KW  - DIGITAL LITERACY
+KW  - AI LITERACY
+KW  - IMPACT
+AB  - Given the rapid integration of generative artificial intelligence (GenAI) technologies, such as large language models, into educational contexts, fostering students' GenAI literacy has become essential. However, previous AI literacy frameworks may inadequately reflect specific competencies necessary for proficient GenAI use. To address this gap, this study aimed to conceptualise a GenAI specific literacy framework tailored explicitly for educational settings and systematically examine recent research trends concerning GenAI literacy. Employing a systematic literature review approach, 51 empirical studies published in 2023 and 2024 were selected and analysed based on five identified competencies of GenAI literacy: (1) know and understand GenAI, (2) use and apply GenAI, (3) evaluate and incorporate GenAI, (4) GenAI ethics, and (5) attitudes towards GenAI. The findings indicate that students demonstrated moderate understanding of GenAI concepts but frequently faced challenges in prompt engineering and critical evaluation of AI-generated outputs. Ethical considerations, particularly related to academic integrity, privacy, and data security, were highlighted as significant concerns. Furthermore, positive student attitudes towards GenAI, including curiosity and self-efficacy, emerged as vital components enhancing engagement with GenAI tools. A five-step interaction model was proposed to help in fostering students' GenAI literacy, emphasising iterative and dynamic engagement with GenAI tools. This study underscores the necessity of explicitly integrating GenAI-specific competencies into educational practices and recommends clear institutional policies, and further empirical research to support the responsible, effective, and reflective use of GenAI in school settings.
+AD  - Nanyang Technol Univ, Natl Inst Educ, Singapore, SingaporeC3  - Nanyang Technological UniversityC3  - National Institute of Education (NIE) SingaporeFU  - Singapore Ministry of Education (MOE) under the Education Research Funding Programme [ERFP 19/23 PJ]
+FX  - This study was funded by Singapore Ministry of Education (MOE) under the Education Research Funding Programme (ERFP 19/23 PJ) . Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author (s) and do not necessarily reflect the views of the Singapore MOE.
+PU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-920X
+J9  - COMPUT EDUC-ARTIF IN
+JI  - Comput. Educ. Artif. Intell.
+DA  - DEC
+PY  - 2025
+VL  - 9
+C7  - 100487
+DO  - 10.1016/j.caeai.2025.100487
+C6  - OCT 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001651707400019
+N1  - Times Cited in Web of Science Core Collection:  6
+Total Times Cited:  8
+Cited Reference Count:  88
+ER  -
+
+TY  - JOUR
+AU  - Stolpe, K
+AU  - Hallström, J
+TI  - Artificial intelligence literacy for technology education
+T2  - COMPUTERS AND EDUCATION OPEN
+LA  - English
+KW  - AI literacy
+KW  - Ethical issues
+KW  - AI in education
+AB  - The interest in artificial intelligence (AI) in education has erupted during the last few years, primarily due to technological advances in AI. It is therefore argued that students should learn about AI, although it is debated exactly how it should be applied in education. AI literacy has been suggested as a way of defining competencies for students to acquire to meet a future everyday- and working life with AI. This study argues that researchers and educators need a framework for integrating AI literacy into technological literacy, where the latter is viewed as a multiliteracy. This study thus aims to critically analyse and discuss different components of AI literacy found in the literature in relation to technological literacy. The data consists of five AI literacy frameworks related to three traditions of technological knowledge: technical skills, technological scientific knowledge, and socioethical technical understanding. The results show that AI literacy for technology education emphasises technological scientific knowledge (e.g., knowledge about what AI is, how to recognise AI, and systems thinking) and socio-ethical technical understanding (e.g., AI ethics and the role of humans in AI). Technical skills such as programming competencies also appear but are less emphasised. Implications for technology education are also discussed, and a framework for AI literacy for technology education is suggested.
+AD  - Linkoping Univ, Dept Behav Sci & Learning IBL, Linkoping, SwedenC3  - Linkoping UniversityPU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-5573
+J9  - COMPUT EDUC OPEN
+JI  - Computer Educ. Open
+DA  - JUN
+PY  - 2024
+VL  - 6
+C7  - 100159
+DO  - 10.1016/j.caeo.2024.100159
+C6  - JAN 2024
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001154497200001
+N1  - Times Cited in Web of Science Core Collection:  102
+Total Times Cited:  139
+Cited Reference Count:  56
+ER  -
+
+TY  - JOUR
+AU  - Le, TH
+AU  - Huynh, L
+AU  - Dang, BL
+AU  - Pham, H
+AU  - Nguyen, NTV
+AU  - Nguyen, A
+TI  - Development and evaluation of artificial intelligence literacy training for teacher education students
+T2  - BRITISH JOURNAL OF EDUCATIONAL TECHNOLOGY
+LA  - English
+KW  - AI competency
+KW  - AI literacy
+KW  - Design-based research
+KW  - Human-AI collaboration
+KW  - Human-AI shared regulation of learning
+KW  - Hybrid Intelligence
+KW  - Teacher education students
+KW  - TECHNOLOGY PROFESSIONAL-DEVELOPMENT
+KW  - DESIGN-BASED RESEARCH
+AB  - Teacher education students play double role as present learners and future educators. Hence, they need targeted training to navigate the growing influence of Generative Artificial Intelligence (GenAI) on teaching, learning and professional identity. However, existing artificial intelligence (AI) literacy programmes predominantly emphasize technical AI knowledge and pre-GenAI tools or are offered by GenAI platforms that focus on their own technologies' features, thereby lacking pedagogically structured frameworks that address non-technical dimensions such as ethics, contextual understanding and the development of human-centered, critical and lifelong learning mindsets to adapt to rapid technology changes. Furthermore, limitation of time in teacher education syllabus and faculty's lack of AI literacy require targeted intervention. This design-based research (DBR) aims to fill this gap by developing and evaluating a set of design principles for GenAI literacy training in teacher education. Integrating contemporary AI competency frameworks for learners and teachers, the study implements these principles in a workshop that serves as the research prototype. The prototype was first piloted with 14 master's students and then evaluated with 29 teacher education (TE) students. Results show significant gains in participants' AI competence self-efficacy, attitudes towards GenAI and commitment to critical, ethical and pedagogical engagement with GenAI tools. The findings highlight the need for teacher education programmes to integrate GenAI literacy that supports teachers' evolving roles as reflective practitioners, co-creators and lifelong learners in an AI-driven world.Practitioner notes What is already known about this topic Students' self-efficacy and mindset influence their adoption of GenAI in learning and teaching. GenAI competency is essential for teacher education students, encompassing technological, ethical and sociocultural dimensions. Implementing AI literacy training faces challenges such as educators' limited AI literacy, the lack of pedagogical frameworks and the need to integrate technical knowledge with ethical reasoning, self-regulated learning and metacognitive skills. Transformative learning is crucial in preparing teacher education students as co-creators and facilitators in AI-enhanced education. What this paper adds This study presents the design and evaluation of an AI competency training programme to enhance teacher education students' self-efficacy, critical and human-centered AI mindsets and human-AI interaction skills. Using design-based research, it identifies key principles for AI literacy training, demonstrating how transformative, active and experiential learning approaches can prepare teacher education students for evolving roles in AI-enhanced education. Implications for practice and/or policy Educational technologists can apply the proposed design principles to develop GenAI tools and AI systems that enhance AI competency and self-regulated learning (SRL). Educators can integrate these AI training principles into their teaching strategies and enhance their task assignments and assessments to foster deep learning, self-regulated learning and metacognitive skills in the age of GenAI. Policymakers should update teacher education curriculum to include AI competency, strengthen content and pedagogical knowledge, especially in social emotional learning, formative and authentic assessment methods and establish guidelines for selecting GenAI tools that support human intelligence and mitigate over-reliance.
+AD  - Univ Oulu, Learning & Educ Technol LET Res Unit, Oulu, FinlandAD  - Thanh do Univ, VNU Univ Educ, Natl Univ Hanoi, Reduvat Res Grp, Hanoi, VietnamAD  - Hanoi Pedag Univ 2, Hanoi, VietnamC3  - University of OuluC3  - Vietnam National University Hanoi (VNU Hanoi) SystemC3  - Hanoi Pedagogical University 2 (HPU2)FU  - Oulun Yliopisto; Research Council of Finland
+FX  - This research has been funded by the Research Council of Finland (aka. Academy of Finland) [grant number 350249], and the University of Oulu profiling project Profi7 Hybrid Intelligence-352788.
+PU  - WILEY
+PI  - HOBOKEN
+PA  - 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN  - 0007-1013
+SN  - 1467-8535
+J9  - BRIT J EDUC TECHNOL
+JI  - Br. J. Educ. Technol.
+DA  - 2026 JAN 27
+PY  - 2026
+DO  - 10.1111/bjet.70047
+C6  - JAN 2026
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001707780100001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  1
+Cited Reference Count:  101
+ER  -
+
+TY  - JOUR
+AU  - Ng, DTK
+AU  - Lee, M
+AU  - Tan, RJY
+AU  - Hu, X
+AU  - Downie, JS
+AU  - Chu, SKW
+TI  - A review of AI teaching and learning from 2000 to 2020
+T2  - EDUCATION AND INFORMATION TECHNOLOGIES
+LA  - English
+KW  - AI teaching and learning
+KW  - AI literacy
+KW  - Pedagogy
+KW  - Teaching tools
+KW  - Systematic review
+KW  - INTELLIGENT TUTORING SYSTEMS
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - GAME DESIGN
+KW  - BIG DATA
+KW  - STUDENTS
+KW  - ETHICS
+KW  - GAMIFICATION
+KW  - TECHNOLOGY
+KW  - EDUCATION
+KW  - WORLD
+AB  - In recent years, with the popularity of AI technologies in our everyday life, researchers have begun to discuss an emerging term "AI literacy". However, there is a lack of review to understand how AI teaching and learning (AITL) research looks like over the past two decades to provide the research basis for AI literacy education. To summarize the empirical findings from the literature, this systematic literature review conducts a thematic and content analysis of 49 publications from 2000 to 2020 to pave the way for recent AI literacy education. The related pedagogical models, teaching tools and challenges identified help set the stage for today's AI literacy. The results show that AITL focused more on computer science education at the university level before 2021. Teaching AI had not become popular in K-12 classrooms at that time due to a lack of age-appropriate teaching tools for scaffolding support. However, the pedagogies learnt from the review are valuable for educators to reflect how they should develop students' AI literacy today. Educators have adopted collaborative project-based learning approaches, featuring activities like software development, problem-solving, tinkering with robots, and using game elements. However, most of the activities require programming prerequisites and are not ready to scaffold students' AI understandings. With suitable teaching tools and pedagogical support in recent years, teaching AI shifts from technology-oriented to interdisciplinary design. Moreover, global initiatives have started to include AI literacy in the latest educational standards and strategic initiatives. These findings provide a research foundation to inform educators and researchers the growth of AI literacy education that can help them to design pedagogical strategies and curricula that use suitable technologies to better prepare students to become responsible educated citizens for today's growing AI economy.
+AD  - Univ Hong Kong, Fac Educ, Hong Kong, Peoples R ChinaAD  - Nanyang Technol Univ, Fac Educ, Singapore, SingaporeAD  - Univ Illinois, Sch Informat Sci, Champaign, IL USAC3  - University of Hong KongC3  - Nanyang Technological UniversityC3  - University of Illinois SystemC3  - University of Illinois Urbana-ChampaignPU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1360-2357
+SN  - 1573-7608
+J9  - EDUC INF TECHNOL
+JI  - Educ. Inf. Technol.
+DA  - JUL
+PY  - 2023
+VL  - 28
+IS  - 7
+SP  - 8445
+EP  - 8501
+DO  - 10.1007/s10639-022-11491-w
+C6  - DEC 2022
+WE  - Social Science Citation Index (SSCI)AN  - WOS:000901853400003
+N1  - Times Cited in Web of Science Core Collection:  217
+Total Times Cited:  267
+Cited Reference Count:  173
+ER  -
+
+TY  - CPAPER
+AU  - Kim, S
+AU  - Jang, Y
+AU  - Kim, W
+AU  - Choi, S
+AU  - Jung, H
+AU  - Kim, S
+AU  - Kim, H
+A1  - Assoc Advancement Artificial Intelligence
+TI  - Why and What to Teach: AI Curriculum for Elementary School
+T2  - THIRTY-FIFTH AAAI CONFERENCE ON ARTIFICIAL INTELLIGENCE, THIRTY-THIRD CONFERENCE ON INNOVATIVE APPLICATIONS OF ARTIFICIAL INTELLIGENCE AND THE ELEVENTH SYMPOSIUM ON EDUCATIONAL ADVANCES IN ARTIFICIAL INTELLIGENCE
+LA  - English
+CP  - 35th AAAI Conference on Artificial Intelligence / 33rd Conference on Innovative Applications of Artificial Intelligence / 11th Symposium on Educational Advances in Artificial Intelligence
+AB  - With the rapid technological change of society with Artificial Intelligence, elementary schools' goal should be to prepare the next generations according to competencies. We propose an AI curriculum to cultivate students' AI literacy to answer the question of 'why and what to teach' on AL The proposed AI curriculum focuses on achieving AI literacy based on three competencies: AI Knowledge, AI Skill, and AI Attitude. We anticipate that the proposed curriculum will equip students with core competencies for the future with AI.
+AD  - Korea Univ, Dept Comp Sci & Engn, Seoul, South KoreaAD  - Chongshin Univ, Seoul, South KoreaC3  - Korea UniversityFU  - MSIT(Ministry of Science and ICT), Korea, under the ITRC(Information Technology Research Center) support program [IITP-2018-0-01405]
+FX  - This research was supported by the MSIT(Ministry of Science and ICT), Korea, under the ITRC(Information Technology Research Center) support program(IITP-2018-0-01405) supervised by the IITP(Institute for Information & communications Technology Promotion).
+PU  - ASSOC ADVANCEMENT ARTIFICIAL INTELLIGENCE
+PI  - PALO ALTO
+PA  - 2275 E BAYSHORE RD, STE 160, PALO ALTO, CA 94303 USA
+SN  - 2159-5399
+SN  - 2374-3468
+SN  - 978-1-57735-866-4
+J9  - AAAI CONF ARTIF INTE
+PY  - 2021
+VL  - 35
+SP  - 15569
+EP  - 15576
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:000681269807034
+N1  - Times Cited in Web of Science Core Collection:  75
+Total Times Cited:  94
+Cited Reference Count:  22
+ER  -
+
+TY  - JOUR
+AU  - Bas, C
+AU  - Kiraz, A
+TI  - Primary School Teachers' Needs for AI-Supported STEM Education
+T2  - SUSTAINABILITY
+LA  - English
+KW  - 21st-century skills
+KW  - STEM education
+KW  - artificial intelligence
+KW  - education needs
+KW  - SCIENCE
+AB  - In the globalizing world, raising individuals equipped with 21st-century skills is very important for the economic development of countries. Educational practices that support 21st-century skills are also gaining importance. In this context, STEM education, an interdisciplinary educational practice that develops 21st-century skills, emerges. STEM education aims to contribute to sustainable development by training individuals equipped with 21st-century skills and competencies. In a globalizing world, countries must set sustainable development goals to gain a foothold in the global market. In today's world, where artificial intelligence also shows itself in every area of human life, it is possible to discuss the importance of artificial intelligence-supported STEM education. This study aims to reveal the educational needs of primary school teachers regarding artificial intelligence-supported STEM education. The study was conducted according to the phenomenological design, and the data were collected using a semi-structured interview form and literature review techniques. The thematic analysis method was used in the analysis of the data. According to the research results obtained from the findings of the study, teachers need training on 21st-century skills, interdisciplinary thinking, technology integration into courses, and artificial intelligence practices in courses to develop their knowledge and skills in the context of artificial intelligence-supported STEM education.
+AD  - Near East Univ, Ataturk Fac Educ, CY-99138 Nicosia, CyprusC3  - Near East UniversityPU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2071-1050
+J9  - SUSTAINABILITY-BASEL
+JI  - Sustainability
+DA  - AUG 3
+PY  - 2025
+VL  - 17
+IS  - 15
+C7  - 7044
+DO  - 10.3390/su17157044
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:001549721300001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  2
+Cited Reference Count:  65
+ER  -
+
+TY  - CPAPER
+AU  - Possaghi, I
+AU  - Papavlasopoulou, S
+A1  - IEEE
+TI  - Challenges in Digital STEM Education Delivery: A Case Study from the Teachers' Perspective
+T2  - 2024 IEEE GLOBAL ENGINEERING EDUCATION CONFERENCE, EDUCON 2024
+LA  - English
+CP  - 15th IEEE Global Engineering Education Conference (IEEE EDUCON)
+KW  - Digital Literacy
+KW  - STEM
+KW  - Digital Education
+KW  - Learning
+KW  - Educational Technology
+KW  - Teachers
+KW  - TECHNOLOGY-INTEGRATION
+KW  - BARRIERS
+KW  - QUEST
+AB  - In the last decade, educational reforms introduced technologies and digital tools to a higher degree, serving as powerful catalysts in educational innovation for creating, managing, and delivering content in STEM education with a focus on computational and engineering subjects. However, in the small reality of the classroom, some discrepancies arise between policy objectives and everyday practice. The research community emphasises the importance of providing technology infusions based on educators' pedagogical beliefs as well as needs rooted in the authentic scholarly environment. Considering this perspective when orchestrating in-classroom technology can support educators in their daily experiences and enhance their digital competencies. To contribute to this aim, we propose a case study carried out via interviews with fellow primary and secondary teachers, tackling challenges in STEM (Science, Technology, Engineering, and Mathematics), including Computer Science (CS) and Computational thinking (CT) education delivery. Along with the teachers' perspectives, our study aims to obtain a detailed account of the classroom's internal dynamics as perceived by the teachers. The most prominent findings concern the disparity among educators' proficiency in technology endorsement, impacting the consistency in content delivery, the complexity of the assessment of students' learning process if it is digital-based, and the inclusivity and trustworthiness of online content. Finally, we suggest guidance for a further mindful in-school uptake of technology to support teachers in orchestrating content delivery with educational technologies and enhance their confidence in this aspect.
+AD  - Norwegian Univ Sci & Technol NTNU, Dept Comp Sci, Trondheim, NorwayC3  - Norwegian University of Science & Technology (NTNU)FU  - European Union [101060231]
+FX  - Funded by the European Union. Views and opinions expressed are, however those of the author only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them. This research has received funding from the European Union's Horizon Europe Framework Programme for Research and Innovation under Grant Agreement No. 101060231, Exten.D.T.2 - Extending Design Thinking with Emerging Digital Technologies. The authors recognize the use of automated tools for grammar checking and written fluency enhancement.
+PU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 2165-9559
+SN  - 979-8-3503-9402-3
+SN  - 979-8-3503-9403-0
+J9  - IEEE GLOB ENG EDUC C
+PY  - 2024
+DO  - 10.1109/EDUCON60312.2024.10578908
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001289091100349
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  44
+ER  -
+
+TY  - JOUR
+AU  - Huang, XR
+AU  - Jiang, HZ
+AU  - Zhou, WY
+AU  - Chugh, R
+TI  - A Systematic Review of Teacher Prerequisites for Integrating Technology-Supported Formative Assessment in K-12 STEM Education
+T2  - EUROPEAN JOURNAL OF EDUCATION
+LA  - English
+KW  - formative assessment
+KW  - STEM classroom practice
+KW  - systematic review
+KW  - teacher prerequisites
+KW  - technology-supported
+KW  - SCIENCE
+KW  - IMPLEMENTATION
+KW  - KNOWLEDGE
+KW  - BOUNDARIES
+KW  - CLASSROOMS
+KW  - INQUIRY
+KW  - DESIGN
+AB  - As technology continues to grow in significance and popularity, a noticeable gap persists in understanding its potential to support formative assessment in science, technology, engineering, and mathematics (STEM) classroom practices for K-12 students. This study systematically reviewed 39 empirical articles to identify the prerequisites that teachers should possess to use technology-supported formative assessment in STEM classrooms. This study conducted a systematic review, in which the educational settings, teaching subjects, research methodologies, technology types, and teacher prerequisites were coded and analysed. The review revealed that the number of articles focusing on junior high education exceeded those on primary and senior high education. Science and mathematics were the most frequently researched subjects, with very few studies exploring integrated STEM teaching. Qualitative and mixed-method approaches dominated the research methodologies. Both hardware, such as interactive whiteboards, and software tools, such as Math-Mapper, were identified as essential components facilitating formative assessments, with a trend toward their combined use to enhance classroom interaction and provide more effective student feedback. The findings also highlight 16 teacher prerequisites for effective technology-supported formative assessment in STEM education, which are organised into three overarching categories: knowledge and skill factors, social factors, and psychological factors, echoing classifications found in prior research. This review provides actionable insights and recommendations to inform STEM teacher professional development programs and contributes to the broader discourse on technology integration in STEM education.
+AD  - East China Normal Univ, Inst Curriculum & Instruct, Shanghai, Peoples R ChinaAD  - Zhejiang Univ, Coll Educ, Hangzhou, Zhejiang, Peoples R ChinaAD  - Cent Queensland Univ, CML NET & CREATE Res Ctr, Sch Engn & Technol, North Rockhampton, Qld, AustraliaC3  - East China Normal UniversityC3  - Zhejiang UniversityC3  - Central Queensland UniversityFU  - National Education Science Planning Project of China [BHA230143]
+FX  - This work was supported by the 2023 National Education Science Planning Project of China (Grant No. BHA230143).
+PU  - WILEY
+PI  - HOBOKEN
+PA  - 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN  - 0141-8211
+SN  - 1465-3435
+J9  - EUR J EDUC
+JI  - Eur. J. Educ.
+DA  - JAN 21
+PY  - 2026
+VL  - 61
+IS  - 1
+C7  - e70474
+DO  - 10.1111/ejed.70474
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001703632400001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  127
+ER  -
+
+TY  - JOUR
+AU  - Kazmierczak, R
+AU  - Grunwald, G
+AU  - Skowronski, R
+AU  - Kazmierczak, L
+AU  - Kowalczyk, C
+TI  - Augmented reality tools for mathematics and geoscience education
+T2  - SCIENTIFIC REPORTS
+LA  - English
+KW  - Augmented reality in education
+KW  - Interactive learning environments
+KW  - Educational technology integration
+KW  - Technology accessibility in education
+KW  - VISUALIZATION
+AB  - This study introduces EDU-MAT COPERNICUS, an innovative educational platform that integrates augmented reality (AR) with satellite technologies to support mathematics and geoscience learning among primary school students. The platform features interactive mathematical tasks embedded in a narrative led by the avatar of Nicolaus Copernicus and incorporates real-world data from Earth observation systems such as Copernicus, Galileo, and European Geostationary Navigation Overlay Service (EGNOS). Designed using a user-centred approach and grounded in cognitive load theory, the prototype was evaluated through interviews with 10 mathematics tutors, user testing with 30 students, and feedback from parents. Findings suggest that AR-enhanced tasks improve students' spatial reasoning, engagement, and motivation to learn mathematics. Teachers expressed interest in using AR tools but highlighted the need for training and integration with existing curricula. While the platform aligns with current trends in STEM (Science, Technology, Engineering, and Mathematics) education and digital pedagogy, challenges such as unequal access to technology and the small scale of testing remain. Future research should explore broader implementation and assess long-term learning outcomes. EDU-MAT Copernicus demonstrates strong potential as a scalable, interactive learning tool that combines mathematical thinking with space education in both formal and informal learning environments.
+AD  - Univ Warmia & Mazury, Inst Spatial Management & Geog, Fac Geoengn, Dept Land Management, Prawochenskiego 15, PL-10724 Olsztyn, PolandAD  - Univ Warmia & Mazury, Inst Geodesy & Civil Engn, Fac Geoengn, Dept Geodesy, Heweliusza 5, PL-10724 Olsztyn, PolandAD  - Konstanty Ildefons Galczynski Primary Sch Olsztyn, Gdynska 17, PL-10608 Olsztyn, PolandC3  - University of Warmia & MazuryC3  - University of Warmia & MazuryFU  - EUROPEAN SPACE AGENCY
+FX  - The authors wish to thank all the students, who participated in the research and training.
+PU  - NATURE PORTFOLIO
+PI  - BERLIN
+PA  - HEIDELBERGER PLATZ 3, BERLIN, 14197, GERMANY
+SN  - 2045-2322
+J9  - SCI REP-UK
+JI  - Sci Rep
+DA  - MAY 17
+PY  - 2025
+VL  - 15
+IS  - 1
+C7  - 17129
+DO  - 10.1038/s41598-025-02090-z
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001489973400003
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  2
+Cited Reference Count:  61
+ER  -
+
+TY  - JOUR
+AU  - Fan, YC
+AU  - Kuo, BC
+AU  - Wu, PC
+AU  - Liao, CH
+TI  - A model for developing AI pedagogical and content knowledge in inservice and preservice non-STEM elementary teachers
+T2  - EDUCATION AND INFORMATION TECHNOLOGIES
+LA  - English
+KW  - Artificial intelligence
+KW  - Elementary teacher
+KW  - Inservice teacher
+KW  - Preservice teacher
+KW  - Technological pedagogical content knowledge
+KW  - COMPETENCES
+KW  - TPACK
+AB  - Rapid advances in artificial intelligence (AI) have transformed instruction and learning. This study developed and evaluated a nationwide teacher training model for enhancing the AI knowledge, AI pedagogical knowledge, AI content knowledge, and AI pedagogical and content knowledge (AIPACK) of inservice and preservice elementary teachers (ISETs and PSETs, respectively) with non-STEM backgrounds. The study applied a quasi-experimental design and included 31 ISETs and 28 PSETs who participated in an 18-hr training program covering basic knowledge about AI, AI-driven technologies, AI tools, AI platforms, and strategies for integrating AI into subject-specific teaching. The participants' AIPACK was assessed before and after training by using pretests and posttests of AIPACK questionnaire. The findings validated the effectiveness of the AIPACK model. The results revealed no significant difference in the pretest and posttest AIPACK scores between the ISETs and PSETs but significant improvements in all dimensions of AIPACK in both groups after training. This study also discussed the implications of the AIPACK training model for professional development, teacher education, and potential directions for future research in the era of AI.
+AD  - Natl Taichung Univ Educ, Dept Educ, Taichung, TaiwanAD  - Natl Taichung Univ Educ, Grad Inst Educ Informat & Measurement, Taichung, TaiwanAD  - Natl Taichung Univ Educ, Dept Special Educ, Taichung, TaiwanC3  - National Taichung University of EducationC3  - National Taichung University of EducationC3  - National Taichung University of EducationFU  - Ministry of Education, Taiwan
+FX  - The authors gratefully acknowledge the financial support from "Enhancing Curriculum Development and Teaching Capacity for Preservice and Inservice Teachers AIPACK" project, the Ministry of Education, Taiwan.
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1360-2357
+SN  - 1573-7608
+J9  - EDUC INF TECHNOL
+JI  - Educ. Inf. Technol.
+DA  - DEC
+PY  - 2025
+VL  - 30
+IS  - 18
+SP  - 26877
+EP  - 26897
+DO  - 10.1007/s10639-025-13813-0
+C6  - OCT 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001594019700001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  2
+Cited Reference Count:  37
+ER  -
+

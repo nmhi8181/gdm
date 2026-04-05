@@ -1,0 +1,137 @@
+Report: D:\codex\gdm\ref\downloaded_articles\reports\download_report_20260405_124220.csv
+Generated: 2026-04-05 12:42:20
+
+Status summary:
+no_open_pdf_found: 136
+downloaded_pdf: 127
+oa_found_but_not_downloaded: 98
+metadata_lookup_failed: 7
+
+Downloaded files:
+D:\codex\gdm\ref\downloaded_articles\pdf\002_Artificial Intelligence Literacy Scientific Impact of LearningML Software.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\022_Understanding K-12 teachers' technological pedagogical content knowledge readiness and attitudes toward artificial intelligence education.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\024_Development and validation of teacher artificial intelligence (AI) competence self-efficacy (TAICS) scale.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\029_Implementation and Assessment Methodologies of Teachers' Training Courses for STEM Activities.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\030_It's a Tool Not a Crutch A Pilot Generative AI Intervention to Enhance Pre-service Teachers' Self-efficacy and AI Literacy.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\033_Notions of Creativity in Mathematics Education Research a Systematic Literature Review.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\034_'I Have Seen STEM in Action and It's Quite Do-able!' The Impact of an Extended Professional Development Model on Teacher Efficacy in Primary.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\036_Technology education in primary schools addressing teachers' perceptions, perceived barriers, and needs.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\037_Artificial intelligence literacy education in primary schools a review.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\041_A Proposed Case-Based Learning Framework for Fostering Undergraduate Engineering Students' Creative and Critical Thinking.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\042_Pre-Service Science Teachers' Intention to use Generative Artificial Intelligence in Inquiry-Based Teaching.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\047_The effects of meta-creative pedagogy on elementary school students' creative thinking.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\048_Teachers' role in digitalizing education an umbrella review.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\049_Evidence-based development of an instrument for the assessment of teachers' self-perceptions of their artificial intelligence competence.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\054_Ways of thinking in STEM-based problem solving.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\057_AI Curriculum for European High Schools An Embedded Intelligence Approach.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\058_Designing Game-Based Learning for High School Artificial Intelligence Education.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\059_K-12 Education in the Age of AI A Call to Action for K-12 AI Literacy.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\060_What Explains Teachers' Trust in AI in Education Across Six Countries.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\062_Generative artificial intelligence competency self-efficacy scale for teachers and researchers (GAICS-TR) in higher education.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\085_AI in STEM education The relationship between teacher perceptions and ChatGPT use.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\095_Psychometric analysis of the Scale of Teacher's Perception of School Adjustment (PROF-A).pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\101_The impact on student achievement of an assessment for learning teacher professional development program.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\102_Measuring the quality of teacher professional development A large-scale validation study of an 18-item instrument for daily use.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\103_Teacher self-assessment A mechanism for facilitating professional growth.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\105_An evaluation of the Behavior and Instructional Management Scale's psychometric properties using Portuguese teachers.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\107_How competent do teachers feel instructing self-regulated learning strategies Development and validation of the teacher self-efficacy scale.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\111_Promoting pupils' creative thinking in primary school mathematics A case study.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\117_Supporting creative problem solving in primary geometry education.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\127_Augmented reality tools for mathematics and geoscience education.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\128_Quantifying teachers' readiness for artificial intelligence adoption in education a mathematical modeling perspective.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\129_Study on design and practice of PBL teaching model based on STEM education concept.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\131_Exploring the effects of AI literacy in teacher learning an empirical study.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\132_Emerging trends and effective strategies in STEM teacher professional development A systematic review.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\133_Assessing Pakistan's readiness for STEM education an analysis of teacher preparedness, policy frameworks, and resource availability.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\137_Developing an Instrument for Teacher Feedback Using the Rasch Model to Explore Teachers' Development of Effective Teaching Strategies and Be.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\141_The impact of a three-year teacher professional development course on quality of teaching strengths and limitations of the dynamic approach.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\142_Assessment for Learning developing the required teacher competencies.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\146_Development and evaluation of a questionnaire measuring pre-service teachers' teaching behaviour a Rasch modelling approach.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\147_Identifying the characteristics of effective teacher professional development a critical review.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\157_Further development of the Teacher Attitudes to Inclusion Scale principal components and Rasch analysis.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\174_Profile of senior high school students' creative thinking skills on biology material in low, medium, and high academic perspective.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\175_The impacts of science, technology, engineering, and mathematics (STEM) on critical thinking in elementary school.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\176_Students' creative thinking process in completing mathematical PISA test concerning space and shape.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\177_Implementation of integrated inquiry collaborative learning based on the lesson study for learning community to improve students' creative t.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\178_Natural Science Learning with Modified Free Inquiry to Develop Student's Creative Thinking Skills.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\179_Creative thinking skills of prospective physics teacher.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\180_Hybrid-PjBL Creative thinking skills and self-regulated learning of pre-service teachers.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\181_Gender differences in science learning how is students' questioning quality through STEM based e-module.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\182_Developing creativity through STEM education.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\183_Analysis of teachers' difficulties in implementing STEM approach in learning a study literature.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\184_How to Assess Creative Thinking Skill in Making Products of Liquid Pressure.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\185_Characteristic of critical and creative thinking of students of mathematics education study program.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\186_Effect of Thinking Skill-Based Inquiry Learning Method on Learning Outcomes of Social Studies A Quasi-Experimental Study on Grade VIII Stude.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\191_Digital Tools, Technologies, and Learning Methodologies for Education 4.0 Frameworks A STEM Oriented Survey.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\203_Serving Women with a Purposeful Vision.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\204_Experts Speak Out About Artificial Intelligence in Education First of Two Roundtables.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\207_Creativity in mathematics performance The role of divergent and convergent thinking.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\230_Prompt Machine A Tangible Generative AI Tool for Supporting Children's Learning and Literacy.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\252_The relationship between higher-order thinking and problem-solving skills development among pre-service teachers using generative AI an anal.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\253_Inquiry and critical thinking skills for the next generation from artificial intelligence back to human intelligence.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\254_The teachers' role in developing, opening, and nurturing an inclusive STEM-focused school.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\255_Assessing teacher education and professional development needs for the implementation of integrated approaches to STEM education.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\256_Defining interdisciplinary collaboration based on high school teachers' beliefs and practices of STEM integration using a complex designed s.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\257_The application of AI technologies in STEM education a systematic review from 2011 to 2021.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\258_Integrating artificial intelligence into science lessons teachers' experiences and views.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\259_Diogene-CT tools and methodologies for teaching and learning coding.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\261_Development and Validation of a Teacher Success Questionnaire Using the Rasch Model.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\262_General and special education teachers' readiness for artificial intelligence in classrooms A structural equation modeling study of knowledg.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\263_The Effects of Subject-Based Critical Thinking Education in Mathematics on Students' Critical Thinking Skills and Virtues.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\266_Editorial From Policy to Pedagogy - Building Human-Centered AI Literacy Across Educational Contexts.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\267_Investigating Preservice STEM Teachers' AI Literacy and Self-Efficacy Beliefs Are They Ready for AI.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\268_Empowering STEAM Educators through AI A Conceptual Framework for Adaptive, Inclusive Professional Development.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\270_Integration of STEM Project-Based Learning into 21st Century Learning and Innovation Skills (4Cs) in Vocational Education Using SEM Model An.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\271_The Effects of a Robotics Program on Preschool-Students' Creative Thinking Skills.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\272_Developing and Validating a Professional Development Inventory Novice and Experienced Teachers' Perceptions in Focus.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\274_Artificial intelligence in school mathematics education awareness, readiness, and usage among mathematics teachers.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\275_Teacher AI literacy a theoretical conceptualisation.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\276_Elementary Teachers' Noticing of Students' How to Stimulate Students' Critical and Creative Thinking.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\277_The development of creative thinking of primary school students at the English lessons in Kazakhstan.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\279_INNOVATIVE PRACTICES IN DEVELOPING CREATIVE THINKING IN MATHEMATICS LEARNING.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\280_Application of Multirepresentation-Based Creative Problem-Solving Learning Models to Improve Critical and Creative Thinking Skills for Stude.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\281_Effectiveness of Ethnoecological-STEM Project-Based Learning Model to Improve Critical Thinking Skills, Creativity, and Science Concept Mast.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\282_STEM TEACHER DIGITAL LITERACY RELATIONSHIP BETWEEN DIGITAL LITERACY AND TECHNOLOGY INTEGRATION IN TEACHING AND LEARNING POST COVID-19.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\283_FOSTERING CREATIVITY IN STUDENTS VIA MATHEMATICAL LEARNING.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\284_Exploring the creative potential of mathematical tasks in teacher education.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\285_Integrating generative AI into STEM education Insights from science and mathematics teachers.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\286_Improving Students' Collaboration Thinking Skill Under the Implementation of the Quantum Teaching Model.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\287_Creativity Development of Secondary School Students Using Four Thinking Activities Blended Inquiry-Based Learning.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\288_Professional Development of Preservice Teachers in Artificial Intelligence (AI) Empirical Evidence from a Theory- and Practice-Based Seminar.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\292_Innovative teaching How pre-service teachers use artificial intelligence to teach science to fourth graders.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\293_Pre-service science teachers' perception on using generative artificial intelligence in science education.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\296_Effective Teacher Professional Development New Theory and a Meta-Analytic Test.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\298_THE READINESS TO USE AI IN TEACHING SCIENCE SCIENCE TEACHERS' PERSPECTIVE.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\299_PERSPECTIVES OF IMPLEMENTATION OF PERSONALIZED LEARNING USING ARTIFICIAL INTELLIGENCE IN HIGHER EDUCATION.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\301_Impacts of STEM Professional Development on Teachers' Knowledge, Self-Efficacy, and Practice.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\302_Developing Pre-service Teachers Conceptualization of STEM and STEM Pedagogical Practices.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\303_Teacher's Perceptions of Using an Artificial Intelligence-Based Educational Tool for Scientific Writing.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\304_How Might We Raise Interest in Robotics, Coding, Artificial Intelligence, STEAM and Sustainable Development in University and On-the-Job Tea.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\305_Challenges and best practices in training teachers to utilize artificial intelligence a systematic review.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\306_Fostering AI literacy in pre-service physics teachers inputs from training and co-variables.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\307_AI teachers (AI-based robots as teachers) history, potential, concerns and recommendations.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\308_Empowering educational leaders for AI integration in rural STEM education Challenges and strategies.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\309_Strategic innovations and future directions in deep learning for engineering applications a systematic literature review.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\310_Artificial intelligence in STEM education a transdisciplinary framework for engagement and innovation.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\311_Assessing teachers' readiness and perceived usefulness of AI in education an Estonian perspective.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\312_Teacher training in the age of AI impact on AI literacy and teachers' attitudes.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\313_Machine learning (ML) in science and STEM education a systematic review.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\314_AI for adaptive science teaching strengthening teacher self-efficacy and perceived usefulness.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\315_Psychometric Properties and Rasch Validation of the Teachers' Version of the Perception of Resources Questionnaire.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\316_Teachers and school administrators' experiences with professional development feedback The classroom strategies assessment system implementa.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\317_Influence of theoretical and practical artificial intelligence knowledge on the primary school teachers' sustainable AI integration ability.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\349_Development and Validation of an AI Literacy Scale for Pre-Service Teachers in Thailand.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\350_SUPPORTING MATHEMATICAL AND DIGITAL COMPETENCES USEFUL FOR STEM EDUCATION.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\351_Future Teachers' Intellectual and Creative Skills Development in the Multicultural Educational Sphere.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\352_The Creative Project Design, Implementation, and Assessment.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\353_A Study on Computer Teaching Based on Computational Thinking.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\356_Empowering Educators for the AI Revolution Bridging Gaps in Preparedness and Equity in Classrooms.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\357_AI Literacy and Academic Performance A Cross-Sectional Analysis of Senior High School Students.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\358_Profile of Pre-service Elementary Teacher Creativity in Developing Higher Order Thinking Skills-oriented Science Worksheets.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\359_Problem-Solving Learning Model Based on Ethnomathematics to Improve Student's Creative Thinking in Elementary School.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\362_FACTORS INFLUENCING AI LEARNING MOTIVATION AND PERSONALISATION AMONG PRE-SERVICE TEACH-ERS IN HIGHER EDUCATION.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\364_IMPACT OF A SPANISH HIGHER EDUCATION TEACHER DEVELOPMENT PROGRAMME ON APPROACHES TO TEACHING. PSYCHOMETRIC PROPERTIES OF THE S-ATI-20 SCALE.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\365_The tutorial function in nursery and primary school activities and difficulty perceived by the teachers.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\366_Learning in the Digital Age The Educational Revolution with Artificial Intelligence and LKT.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\367_EXPLORATORY SURVEY ON NEWLY RECRUITED TEACHERS' PERCEPTIONS OF THE USE OF ARTIFICIAL INTELLIGENCE IN TEACHING STRONG POINTS, OBSTACLES AND P.pdf
+D:\codex\gdm\ref\downloaded_articles\pdf\368_A Model Proposal for Teacher Training STEM Teacher Institutes Training Model.pdf

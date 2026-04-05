@@ -1,0 +1,51 @@
+Total downloaded articles analyzed: 127
+High relevance: 52
+Medium relevance: 52
+Low relevance: 23
+
+Theme cluster counts:
+Theme Cluster
+Review / Synthesis                  46
+Instrument Development              18
+Critical and Creative Thinking      16
+Creative Thinking                   14
+Teacher Professional Development    12
+Teacher Readiness / Competence       7
+Critical Thinking                    6
+General Education Study              4
+AI Education / Integration           4
+
+Education level counts:
+Education Level
+Higher Education           32
+Pre-service Teachers       25
+Secondary / High School    18
+Primary / Elementary       17
+Teachers / Mixed           12
+K-12 / Mixed School         9
+Early Childhood             8
+Middle School               4
+Not clearly extracted       2
+
+AI focus counts:
+AI Focus
+Not clearly extracted           58
+Generative AI                   21
+AI Readiness / Self-Efficacy    14
+Machine Learning Education      10
+General AI in Education          8
+AI Literacy                      8
+AI / Robotics Integration        4
+AI Competence                    4
+
+Critical thinking alignment counts:
+Critical Thinking Alignment
+Not central    69
+Direct         38
+Indirect       20
+
+Creative thinking alignment counts:
+Creative Thinking Alignment
+Not central    58
+Direct         45
+Indirect       24

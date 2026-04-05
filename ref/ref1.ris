@@ -1,0 +1,1745 @@
+﻿TY  - CPAPER
+AU  - Wang, XC
+AU  - Fang, HG
+AU  - Shu, LL
+AU  - Li, ZY
+A1  - ASSOC COMPUTING MACHINERY
+TI  - Creative Accessibility in the Era of Artificial Intelligence and Its Applied Technology Research
+T2  - 2024 THE INTERNATIONAL CONFERENCE ON ARTIFICIAL INTELLIGENCE AND TEACHER EDUCATION, ICAITE 2024
+LA  - English
+CP  - 2024 International Conference on Artificial Intelligence and Teacher Education
+KW  - Artificial Intelligence Education
+KW  - Creative Accessibility
+KW  - Large Models
+KW  - Educational Prompt Engineering
+KW  - AI Dual-Teacher Classroom
+AB  - In the era of artificial intelligence, an AI dual-teacher classroom environment constructed using technologies such as knowledge graphs, large models, and educational robots will facilitate students in achieving the cognitive goals related to creativity in Bloom's Taxonomy of educational objectives. The use of artificial intelligence technology, especially large model technology, can promote students' inclination towards creativity and creative thinking. However, it is essential to guide students to engage in deep thinking before designing prompts based on their ideas, thereby fostering their creative and critical thinking through human-machine collaboration. This study takes a certain experimental school as a case to explore the effectiveness of creative accessibility in the AI dual-teacher classroom environment and its application technology in primary and secondary schools.
+AD  - Capital Normal Univ, Coll Educ, Beijing, Peoples R ChinaC3  - Capital Normal UniversityPU  - ASSOC COMPUTING MACHINERY
+PI  - NEW YORK
+PA  - 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+SN  - 979-8-4007-1013-1
+PY  - 2024
+SP  - 50
+EP  - 56
+DO  - 10.1145/3702386.3702400
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001443289300008
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  26
+ER  -
+
+TY  - JOUR
+AU  - Alghamdi, AA
+TI  - University students' perceptions of generative AI for critical thinking and creativity: The influence of self-efficacy and disciplinary differences
+T2  - INNOVATIONS IN EDUCATION AND TEACHING INTERNATIONAL
+LA  - English
+KW  - ChatGPT
+KW  - critical thinking
+KW  - creativity
+KW  - self-efficacy
+KW  - generative AI
+KW  - STEM
+KW  - HIGHER-EDUCATION
+AB  - The rapid integration of generative artificial intelligence tools, such as ChatGPT, into higher education has prompted debates about their influence on students' cognitive and creative capacities. This quantitative, cross-sectional study surveyed 405 undergraduates to explore how academic discipline (STEM vs. non-STEM) and AI-related self-efficacy shape these perceptions. Results indicate that students hold moderately positive views of Generative AI's impact on critical thinking and creativity. Independent-samples t-tests showed that STEM students rated AI's support for critical thinking significantly higher than non-STEM peers, whereas disciplinary differences in creativity perceptions were non-significant. Simple linear regression revealed that self-efficacy in AI use is a significant predictor of perceived critical-thinking enhancement and creativity support. These findings underscore the central role of students' confidence in leveraging AI tools as an educational asset. We conclude that developing targeted interventions to bolster AI self-efficacy will maximize AI's potential to foster higher-order thinking and innovative idea generation.
+AD  - King Saud Univ, Selfdev Skills Dept, Riyadh 11451, Saudi ArabiaC3  - King Saud UniversityPU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 1470-3297
+SN  - 1470-3300
+J9  - INNOV EDUC TEACH INT
+JI  - Innov. Educ. Teach. Int.
+DA  - 2025 DEC 8
+PY  - 2025
+DO  - 10.1080/14703297.2025.2600476
+C6  - DEC 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001631902800001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  32
+ER  -
+
+TY  - CPAPER
+AU  - Liu, Q
+AU  - Wang, F
+AU  - Lin, FQ
+AU  - Yao, CY
+AU  - Wang, YDY
+A1  - IEEE
+TI  - Research on Differentiated Training Program of Primary School Mathematics Education Based on Artificial Intelligence
+T2  - 2022 10TH INTERNATIONAL CONFERENCE ON INFORMATION AND EDUCATION TECHNOLOGY (ICIET 2022)
+LA  - English
+CP  - 10th International Conference on Information and Education Technology (ICIET)
+KW  - artificial intelligence
+KW  - elementary school mathematics education
+KW  - big data analysis
+KW  - differentiated teaching
+KW  - TECHNOLOGY
+AB  - In recent years, there have been more and more discussions about the entry of personalized teaching into primary school classrooms. However, when scholars study the integration of elementary school mathematics education and personalized teaching, most of them focus on the cultivation of primary school students' comprehensive abilities, rather than precise discussion of a certain subject. Therefore, this article is driven by data, supported by artificial intelligence and big data technology, and focused on various directional courses as the main content. Aiming at the research on the differential training program of primary school mathematics education, it compares the difference between traditional primary school classrooms and primary school classrooms after the introduction of artificial intelligence. The Feasibility of combining elementary mathematics education with artificial intelligence is discussed from the aspects of training ideas, evaluation standards and data analysis methods. This research is expected to improve the mathematics teaching level of elementary schools and strengthen the accuracy and scientificity of the mathematics level of primary school students. Inject new vitality into the exploration of the combination of primary school mathematics teaching and big data, and provide directional help for the exploration of primary school teaching mode under the background of artificial intelligence.
+AD  - Chengdu Univ Technol, Elect & Mech Coll, Chengdu, Peoples R ChinaAD  - China Acad Engn Phys, Sichuan Sci City Chunlei Sch, Mianyang, Sichuan, Peoples R ChinaAD  - Chengdu Univ Technol, Sch Comp & Network Secur, Chengdu, Peoples R ChinaC3  - Chengdu University of TechnologyC3  - Chinese Academy of Engineering PhysicsC3  - Chengdu University of TechnologyFU  - Education Development Research Center of Sichuan Province, China [CJF21032]; Higher Education Talent Training Quality and Teaching Reform Project of Sichuan Province, China [JG2021-742]
+FX  - This work was supported by Education Development Research Center of Sichuan Province, China (Project No.CJF21032); Higher Education Talent Training Quality and Teaching Reform Project of Sichuan Province, China(Project No. JG2021-742).
+PU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 978-1-6654-8048-2
+PY  - 2022
+SP  - 268
+EP  - 273
+DO  - 10.1109/ICIET55102.2022.9779050
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:000839122100051
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  14
+ER  -
+
+TY  - CPAPER
+AU  - Moongela, H
+AU  - Matthee, M
+AU  - Turpin, M
+AU  - van der Merwe, A
+ED  - Gerber, A
+ED  - Maritz, J
+ED  - Pillay, AW
+TI  - The Effect of Generative Artificial Intelligence on Cognitive Thinking Skills in Higher Education Institutions: A Systematic Literature Review
+T2  - ARTIFICIAL INTELLIGENCE RESEARCH, SACAIR 2024
+LA  - English
+CP  - 5th Southern African Conference for Artificial Intelligence Research
+KW  - Cognitive Thinking
+KW  - Critical Thinking
+KW  - Creative Thinking
+KW  - Reflective Thinking
+KW  - Computational Thinking
+KW  - Problem Solving
+KW  - Generative AI
+KW  - Higher Education Institutions
+AB  - Generative Artificial Intelligence (GenAI) tools have gained popularity in Higher Education Institutions (HEIs), and tools such as ChatGPT have been reported to impact students' cognitive thinking skills. This study addresses a gap in the literature regarding the effect of GenAI on the cognitive thinking skills of students and scholars in HEIs. A Systematic Literature Review (SLR) was conducted that yielded relevant research articles, on which a thematic analysis was performed. Cognitive thinking skills identified in the articles include critical thinking, creative thinking, reflective thinking, computational thinking and problem-solving. The study summarised teaching interventions reported in the various studies, which aimed to engage with and enhance cognitive thinking skills. The findings revealed positive and negative impacts of GenAI on cognitive thinking skills. The findings indicated that GenAI such as ChatGPT can help improve, boost, and develop cognitive thinking skills and enhance learning and the overall higher education experience under well-planned guidance. The study subsequently provides guidelines on how students and scholars can use GenAI to improve cognitive thinking skills in HEIs. HEIs are encouraged to create special programs to teach students how to correctly use GenAI tools like ChatGPT. It is worth noting that students need to use their knowledge, thinking skills, and good judgment to use GenAI properly.
+AD  - Univ Pretoria, Dept Informat, ZA-0001 Pretoria, South AfricaC3  - University of PretoriaPU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 1865-0929
+SN  - 1865-0937
+SN  - 978-3-031-78254-1
+SN  - 978-3-031-78255-8
+J9  - COMM COM INF SC
+PY  - 2025
+VL  - 2326
+SP  - 355
+EP  - 371
+DO  - 10.1007/978-3-031-78255-8_21
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001435925400021
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  6
+Cited Reference Count:  27
+ER  -
+
+TY  - JOUR
+AU  - Gao, HR
+AU  - Zhang, Y
+AU  - Hwang, GJ
+AU  - Zhao, SA
+AU  - Wang, Y
+AU  - Wang, K
+TI  - Delving into primary students' conceptions of artificial intelligence learning: A drawing-based epistemic network analysis
+T2  - EDUCATION AND INFORMATION TECHNOLOGIES
+LA  - English
+KW  - Primary education
+KW  - Conceptions of AI learning
+KW  - Epistemic network analysis
+KW  - Drawing analysis
+KW  - HIGH-SCHOOL-STUDENTS
+KW  - GENDER-DIFFERENCES
+KW  - SEX-DIFFERENCES
+KW  - SCIENCE
+KW  - EDUCATION
+AB  - Artificial Intelligence (AI) education in primary schools has received a great deal of attention globally, and it is thus important to investigate primary school students' perceptions and understanding of AI learning. Therefore, in this study, 673 drawings of conceptions of AI learning by third to sixth grade students were collected. Firstly, a drawing analysis approach was used to code the drawings into five categories of 25 elements. Then, the epistemic network analysis approach was used to visualize the structure of the relationships between the elements within the conceptions of AI learning. The study found that (1) primary school students generally held positive attitudes toward AI learning and understood AI learning as programming or robot programming learning; (2) higher grade students showed more constructive learning concepts; and (3) girls had significantly more positive emotions and attitudes toward AI learning than boys, but had less participation in manipulating robotic human activities than boys. The over-reliance on programming and robotics in elementary AI education, as well as gender differences in elementary AI learning need more attention from educators.
+AD  - Cent China Normal Univ, Fac Artificial Intelligence Educ, Wuhan, Peoples R ChinaAD  - Natl Taichung Univ Educ, Grad Inst Educ Informat & Measurement, Taoyuan City, TaiwanAD  - Natl Taiwan Univ Sci & Technol, Grad Inst Digital Learning & Educ, Taipei, TaiwanAD  - Yuan Ze Univ, Taoyuan City, TaiwanAD  - Wuhan Acad Educ Sci, Wuhan, Peoples R ChinaC3  - Central China Normal UniversityC3  - National Taichung University of EducationC3  - National Taiwan University of Science & TechnologyC3  - Yuan Ze UniversityFU  - National Natural Science Foundation of China [72274076]; Funding for Basic Research Operating Expenses of Central Universities 'Premium Program' [2023CXZZ092]
+FX  - This study was funded by the National Natural Science Foundation of China (Grant No. 72274076) and Funding for Basic Research Operating Expenses of Central Universities 'Premium Program' (NO. 2023CXZZ092).
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1360-2357
+SN  - 1573-7608
+J9  - EDUC INF TECHNOL
+JI  - Educ. Inf. Technol.
+DA  - DEC
+PY  - 2024
+VL  - 29
+IS  - 18
+SP  - 25457
+EP  - 25486
+DO  - 10.1007/s10639-024-12847-0
+C6  - JUN 2024
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001256961500002
+N1  - Times Cited in Web of Science Core Collection:  9
+Total Times Cited:  9
+Cited Reference Count:  116
+ER  -
+
+TY  - JOUR
+AU  - Henze, J
+AU  - Schatz, C
+AU  - Malik, S
+AU  - Bresges, A
+TI  - How Might We Raise Interest in Robotics, Coding, Artificial Intelligence, STEAM and Sustainable Development in University and On-the-Job Teacher Training?
+T2  - FRONTIERS IN EDUCATION
+LA  - English
+KW  - STEAM
+KW  - robotics
+KW  - computational thinking (CT)
+KW  - Sustainable Development Goals (SDGs)
+KW  - teacher-education
+KW  - Piaget
+KW  - Vygotski
+AB  - Schools are searching for strategies to foster 4C competencies (Creativity, Cooperation, Communication and Critical Thinking) in children. Scientific Reasoning, Critical Thinking, and the ability to debunk myths are already important competencies that can be fostered with science education. How can we approach the majority of seventh grade students in a given school to create innovative approaches for the future, and leverage their skills in science, art and (digital) technology along the path? And are the teachers ready to guide them on this path? This article focuses on the questions: how did the teachers adopt both the STEAM approach, and the use of digital tools while being supervised by researchers and student teachers and how did this change their beliefs about technology in education. As a pathway, we aimed to connect Robotics, Coding, Artificial Intelligence (AI) with the Sustainable Development Goals (SDGs) of the United Nations. To end poverty, protect the environment, and ensure that all people enjoy peace and prosperity by 2030, the SDGs are incorporated into national policies and school curricula. With this, citizens, teachers, and governments alike struggle with strategies on how these goals can be reached by 2030, facing the growing challenges in an ever increasingly complex and insecure world. It is clear that technology will take a dominant role in this development. Based on the STEAM paradigm and the 5E approach of the Biological Sciences Curriculum Study (BSCS), we have developed a pedagogical concept that encompasses both the technological aspects, AI and the SDGs. We tested this concept as part of an on-the-job teacher training project with 60 education science student teachers and 8 teachers in their classrooms, together with their 116 7th grade students and found out that STEAM-based projects with a sixth phase in addition to the 5E approach can be carried out promisingly with the help of digital creativity tools. We found that the 5E model with an additional sixth phase is well suited for bringing STEAM into the classroom.
+AD  - Univ Cologne, Inst Phys Educ, Cologne, GermanyC3  - University of CologneFU  - Federal Ministry of Education and Research [01JA1815]
+FX  - This project was part of the "Qualitaetsoffensive Lehrerbildung," a joint initiative of the Federal Government and the Laender which aims to improve the quality of teacher training. The programme was funded by the Federal Ministry of Education and Research (No. 01JA1815).
+PU  - FRONTIERS MEDIA SA
+PI  - LAUSANNE
+PA  - AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+SN  - 2504-284X
+J9  - FRONT EDUC
+JI  - Front. Educ.
+DA  - JUN 21
+PY  - 2022
+VL  - 7
+C7  - 872637
+DO  - 10.3389/feduc.2022.872637
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000879827600001
+N1  - Times Cited in Web of Science Core Collection:  15
+Total Times Cited:  19
+Cited Reference Count:  26
+ER  -
+
+TY  - JOUR
+AU  - Jiang, B
+AU  - Li, ZX
+TI  - Effect of Scratch on computational thinking skills of Chinese primary school students
+T2  - JOURNAL OF COMPUTERS IN EDUCATION
+LA  - English
+KW  - Computational thinking evaluation
+KW  - Computational thinking education
+KW  - Scratch
+KW  - Visual programming language
+AB  - This study aimed to analyze the effects of Scratch language learning on the computational thinking skills (creativity, algorithmic thinking, cooperativity, critical thinking, and problem solving) of primary school students. We conducted an experiment with 336 Chinese primary students studying in fifth grade. At the beginning of the experiment, all students were required to complete the Computational Thinking Scale (CTS) to measure their CT skills. During the 5 weeks of lesson learning, all students were taught with the same instruction strategy and curriculum. Finally, they appeared for the CTS test again. The research findings indicate that there was a significant difference in the skills of creativity, cooperativity, and critical thinking. However, in this study, Scratch learning did not cause any significant differences in the problem-solving and algorithmic thinking skills of primary school students. Moreover, in both tests, while the girls scored lower than the boys in most skills, they were at the same significance level in most cases. Finally, we suggest providing students with more meaningful programming problems to practice and encourage teachers to combine Scratch with other subjects, such as mathematics and robotic programming.
+AD  - East China Normal Univ, Shanghai Engn Res Ctr Digital Educ Equipment, Dept Educ Informat Technol, 3663 North Zhongshan Rd, Shanghai 200062, Peoples R ChinaAD  - Zhejiang Univ Technol, Coll Educ Sci & Technol, Hangzhou, Peoples R ChinaC3  - East China Normal UniversityC3  - Zhejiang University of TechnologyFU  - National Natural Science Foundation of China, Shanghai Science [61977058]; Shanghai Science Technology Innovation Action Plan [20511101600]; Fundamental Research Funds for the Central Universities [41300-20101-222696]
+FX  - This work was supported in part by the National Natural Science Foundation of China, Shanghai Science, under Grant 61977058, in part by the Shanghai Science Technology Innovation Action Plan under Grant 20511101600, and in part by the Fundamental Research Funds for the Central Universities (Grant No. 41300-20101-222696).
+PU  - SPRINGER HEIDELBERG
+PI  - HEIDELBERG
+PA  - TIERGARTENSTRASSE 17, D-69121 HEIDELBERG, GERMANY
+SN  - 2197-9987
+SN  - 2197-9995
+J9  - J COMPUT EDUC
+JI  - J. Comput. Educ.
+DA  - DEC
+PY  - 2021
+VL  - 8
+IS  - 4
+SP  - 505
+EP  - 525
+DO  - 10.1007/s40692-021-00190-z
+C6  - JUN 2021
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000663500500001
+N1  - Times Cited in Web of Science Core Collection:  48
+Total Times Cited:  59
+Cited Reference Count:  45
+ER  -
+
+TY  - JOUR
+AU  - Tu, YF
+AU  - Guo, XG
+AU  - Fang, JW
+AU  - Meng, XP
+AU  - Hwang, GJ
+TI  - Roles and impacts of generative AI agents in STEAM learning: insights from students' perceptions and learning experiences using information world mapping
+T2  - ETR&D-EDUCATIONAL TECHNOLOGY RESEARCH AND DEVELOPMENT
+LA  - English
+KW  - Critical thinking
+KW  - GenAI literacy
+KW  - Generative AI agents
+KW  - Information world mapping (IWM)
+KW  - STEAM
+KW  - ELICITATION
+KW  - EDUCATION
+AB  - The recent emergence of generative artificial intelligence (GenAI) agents has brought significant potential and challenges in education. In science, technology, engineering, arts, and mathematics (STEAM) education, it is especially vital to cultivate students' GenAI literacy and critical thinking skills. These competencies enable students to effectively apply artificial intelligence (AI) technologies in their STEAM learning. The present study proposed a GenAI agent-based STEAM learning approach and adopted the information world mapping (IWM) method to explore how a GenAI agent enhanced the engagement of 12 middle school students in a STEAM course, and their perceptions of GenAI agent-supported STEAM learning. These students fully participated in a 16-week course titled "Creative Design in STEAM Education." Participants were asked to illustrate significant individuals, items, locations, and their interconnections to delve into their perceptions of and feedback on GenAI agent-supported STEAM learning. The results showed that while middle school students' GenAI literacy improved, it did not reach a statistically significant level. In contrast, there was a significant enhancement in their critical thinking tendencies. Regarding students' perceptions of GenAI agent-supported STEAM learning, the majority acknowledged that the GenAI agent played the roles of information provider and interaction facilitator in STEAM learning activities, particularly excelling in information retrieval and learning interactions. Moreover, the GenAI agent had positive influences on students in various aspects, including learning support, task completion, tool functionality, user experience, usage confidence and attitudes, as well as perceived warmth. Overall, the GenAI agent-based STEAM learning approach effectively enhanced middle school students' technical skills and problem-solving abilities while also strengthening their teamwork, ethical awareness, and reflective capabilities, thereby demonstrating its potential for future applications in education.
+AD  - Soochow Univ, Data Sci, Taipei, TaiwanAD  - Cent China Normal Univ, Fac Artificial Intelligence Educ, Wuhan, Peoples R ChinaAD  - Wenzhou Univ, Dept Educ Technol, Chashan Univ Town, Wenzhou 325035, Zhejiang, Peoples R ChinaAD  - Natl Taichung Univ Educ, Grad Inst Educ Informat & Measurement, Taichung, TaiwanAD  - Natl Taiwan Univ Sci & Technol, Grad Inst Digital Learning & Educ, Taipei City, TaiwanAD  - Yuan Ze Univ, Taoyuan, TaiwanC3  - Soochow UniversityC3  - Central China Normal UniversityC3  - Wenzhou UniversityC3  - National Taichung University of EducationC3  - National Taiwan University of Science & TechnologyC3  - Yuan Ze UniversityPU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1042-1629
+SN  - 1556-6501
+J9  - ETR&D-EDUC TECH RES
+JI  - ETR&D-Educ. Tech. Res. Dev.
+DA  - 2025 DEC 15
+PY  - 2025
+DO  - 10.1007/s11423-025-10579-7
+C6  - DEC 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001638773200001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  79
+ER  -
+
+TY  - CPAPER
+AU  - Berson, IR
+AU  - Berson, MJ
+AU  - Luo, WW
+AU  - He, HH
+ED  - Rebolledo-Mendez, G
+ED  - Dimitrova, V
+ED  - Matsuda, N
+ED  - Santos, OC
+ED  - Wang, N
+TI  - Intelligence Augmentation in Early Childhood Education: A Multimodal Creative Inquiry Approach
+T2  - ARTIFICIAL INTELLIGENCE IN EDUCATION. POSTERS AND LATE BREAKING RESULTS, WORKSHOPS AND TUTORIALS, INDUSTRY AND INNOVATION TRACKS, PRACTITIONERS, DOCTORAL CONSORTIUM AND BLUE SKY, AIED 2023
+LA  - English
+CP  - 24th International Conference on Artificial Intelligence in Education (AIED)
+KW  - Early Childhood
+KW  - Intelligence Augmentation
+KW  - Music Exploration
+KW  - Multimodal Play
+KW  - EXPLORATION
+AB  - This paper explores the intersection of early childhood education and AI, with a focus on promoting play, imagination, and creativity. The post-digital era has made technology a constant presence in our lives, and AI has enabled new and innovative ways of interacting with technology. However, it's important to ensure that the use of AI in early childhood education aligns with the core principles of early childhood pedagogy. Intelligence augmentation (IA) can play a significant role in promoting multimodal creative inquiry among young students, supporting critical thinking, problem-solving, and creativity. Drawing from practitioner research in preschool settings, we explore the potential of an AI-powered music-making tool to promote creativity and self-expression. The human-in-the-loop approach is crucial in aligning AI integration with early childhood pedagogy, ensuring that technology is used to support, rather than replace, teachers' role in the classroom. The paper highlights the importance of maintaining a human presence in the learning process to create educational experiences that are developmentally appropriate and transformative for young children.
+AD  - Univ S Florida, Tampa, FL 33620 USAAD  - Shanghai Normal Univ, Shanghai, Peoples R ChinaC3  - State University System of FloridaC3  - University of South FloridaC3  - Shanghai Normal UniversityPU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 1865-0929
+SN  - 1865-0937
+SN  - 978-3-031-36335-1
+SN  - 978-3-031-36336-8
+J9  - COMM COM INF SC
+PY  - 2023
+VL  - 1831
+SP  - 756
+EP  - 763
+DO  - 10.1007/978-3-031-36336-8_116
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001321532000116
+N1  - Times Cited in Web of Science Core Collection:  6
+Total Times Cited:  10
+Cited Reference Count:  35
+ER  -
+
+TY  - JOUR
+AU  - Wijaya, TT
+AU  - Yu, QC
+AU  - Cao, YM
+AU  - He, YH
+AU  - Leung, FKS
+TI  - Latent Profile Analysis of AI Literacy and Trust in Mathematics Teachers and Their Relations with AI Dependency and 21st-Century Skills
+T2  - BEHAVIORAL SCIENCES
+LA  - English
+KW  - ChatGPT
+KW  - AI tools
+KW  - latent profile analysis
+KW  - dependency
+KW  - 21st-century skills
+KW  - STUDENTS
+KW  - TECHNOLOGY
+AB  - Artificial Intelligence (AI) technology, particularly generative AI, has positively impacted education by enhancing mathematics instruction with personalized learning experiences and improved data analysis. Nonetheless, variations in AI literacy, trust in AI, and dependency on these technologies among mathematics teachers can significantly influence their development of 21st-century skills such as self-confidence, problem-solving, critical thinking, creative thinking, and collaboration. This study aims to identify distinct profiles of AI literacy, trust, and dependency among mathematics teachers and examines how these profiles correlate with variations in the aforementioned skills. Using a cross-sectional research design, the study collected data from 489 mathematics teachers in China. A robust three-step latent profile analysis method was utilized to analyze the data. The research revealed five distinct profiles of AI literacy and trust among the teachers: (1) Basic AI Engagement; (2) Developing AI Literacy, Skeptical of AI; (3) Balanced AI Competence; (4) Advanced AI Integration; and (5) AI Expertise and Confidence. The study found that an increase in AI literacy and trust directly correlates with an increase in AI dependency and a decrease in skills such as self-confidence, problem-solving, critical thinking, creative thinking, and collaboration. The findings underscore the need for careful integration of AI technologies in educational settings. Excessive reliance on AI can lead to detrimental dependencies, which may hinder the development of essential 21st-century skills. The study contributes to the existing literature by providing empirical evidence on the impact of AI literacy and trust on the professional development of mathematics teachers. It also offers practical implications for educational policymakers and institutions to consider balanced approaches to AI integration, ensuring that AI enhances rather than replaces the critical thinking and problem-solving capacities of educators.
+AD  - Beijing Normal Univ, Sch Math Sci, Beijing 100088, Peoples R ChinaAD  - Natl Res Inst Math Teaching Mat, Beijing 100190, Peoples R ChinaAD  - Capital Normal Univ, Sch Math Sci, Beijing 100048, Peoples R ChinaAD  - Beijing Normal Univ, Coll Educ Future, Zhuhai 519087, Peoples R ChinaC3  - Beijing Normal UniversityC3  - Capital Normal UniversityC3  - Beijing Normal UniversityFU  - National Research Institute for Mathematics Teaching Materials;  [2023GH-ZDA-JJ-Y-04]
+FX  - This research was funded by the National Research Institute for Mathematics Teaching Materials (2023GH-ZDA-JJ-Y-04).
+PU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2076-328X
+J9  - BEHAV SCI-BASEL
+JI  - Behav. Sci.
+DA  - NOV
+PY  - 2024
+VL  - 14
+IS  - 11
+C7  - 1008
+DO  - 10.3390/bs14111008
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001363933800001
+N1  - Times Cited in Web of Science Core Collection:  38
+Total Times Cited:  42
+Cited Reference Count:  132
+ER  -
+
+TY  - CPAPER
+AU  - Ga, K
+AU  - Pinkwart, N
+AU  - Krishnaraja, S
+AU  - Paassen, B
+ED  - Rodrigo, MM
+ED  - Matsuda, N
+ED  - Cristea, AI
+ED  - Dimitrova, V
+TI  - Second Workshop on Computational Approaches to Creativity in Educational Technologies (CACE-22)
+T2  - ARTIFICIAL INTELLIGENCE IN EDUCATION: POSTERS AND LATE BREAKING RESULTS, WORKSHOPS AND TUTORIALS, INDUSTRY AND INNOVATION TRACKS, PRACTITIONERS AND DOCTORAL CONSORTIUM, PT II
+LA  - English
+CP  - 23rd International Conference on Artificial Intelligence in Education (AIED)
+KW  - Creativity
+KW  - Educational data mining
+KW  - Artificial intelligence in education
+AB  - Creativity has been shown to promote students' critical thinking, self-motivation, and mastery of skills and concepts. Despite their increasing prevalence in schools, most current technological educational environments do not promote creativity in students' interactions or support teachers' ability to detect creative thinking by students. Recent work in AI and Education has begun to bridge this gap from multiple perspectives, such as representations (computational models for describing creativity in technology-based learning environments), inference (algorithms for detecting creative outcomes from students' interactions with these environments), and visualizations (presentations for teachers in a way that aids their understanding of students' interactions and allow them to intervene with this process when deemed necessary). The workshop will provide a platform for researchers from different fields to share findings and discuss new research opportunities for combining AI and creativity in educational technologies. Importantly, we intend to invite a group of experts in creativity theory from the cognitive and psychological sciences to speak in the workshop. A first edition of the workshop in 2021 was very successful in attracting papers and audience.
+AD  - Ben Gurion Univ Negev, Beer Sheva, IsraelAD  - Univ Edinburgh, Edinburgh, Midlothian, ScotlandAD  - Humboldt Univ, Berlin, GermanyAD  - German Res Ctr Artificial Intelligence, Kaiserslautern, GermanyC3  - Ben-Gurion University of the NegevC3  - University of EdinburghC3  - Humboldt University of BerlinPU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 0302-9743
+SN  - 1611-3349
+SN  - 978-3-031-11647-6
+SN  - 978-3-031-11646-9
+J9  - LECT NOTES COMPUT SC
+PY  - 2022
+VL  - 13356
+SP  - 626
+EP  - 627
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:000877459600129
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  0
+ER  -
+
+TY  - JOUR
+AU  - Zhang, WP
+AU  - Liu, XX
+TI  - Artificial Intelligence-Generated Content Empowers College Students' Critical Thinking Skills: What, How, and Why
+T2  - EDUCATION SCIENCES
+LA  - English
+KW  - artificial intelligence-generated content
+KW  - college student
+KW  - critical thinking skills
+KW  - self-regulated learning
+KW  - intrinsic learning motivation
+AB  - Despite the increasing number of studies indicating that generative artificial intelligence is conducive to cultivating college students' critical thinking skills, research on the impact of college students' use of generative artificial intelligence on their critical thinking skills in an open learning environment is still scarce. This study aims to investigate whether the use of generative artificial intelligence by college students in an open learning environment can effectively enhance their critical thinking skills. The study is centered around the following questions: Does the use of generative artificial intelligence in an open learning environment enhance college students' critical thinking skills (what)? What is the mechanism by which the use of generative artificial intelligence affects college students' critical thinking (how)? From the perspective of self-regulated learning theory and learning motivation theory, what are the reasons for the impact of generative artificial intelligence on college students' critical thinking skills (why)? To this end, the study employs questionnaires and interviews to collect data. The questionnaire data are subjected to descriptive statistical analysis, correlation analysis, multiple stepwise regression analysis, and mediation effect analysis. Based on the analysis of interview materials and survey questionnaire data, the study reveals the impacts and mechanisms of college students' use of generative artificial intelligence tools on their critical thinking skills. The findings of the study are as follows. First, the frequency of artificial intelligence use is unrelated to critical thinking skills, but using it for reflective thinking helps to develop critical thinking skills. Second, students with strong self-regulated learning skills are more likely to use generative artificial intelligence for reflective thinking and achieve better development in critical thinking skills. Third, students with strong intrinsic learning motivation are more likely to use generative artificial intelligence for reflective thinking and achieve better development in critical thinking skills. Consequently, the article analyzes the reasons from the perspectives of self-regulated learning theory and learning motivation theory and offers insights into how to properly use generative artificial intelligence to promote the development of critical thinking skills from the perspectives of higher education institutions, college teachers, and college students.
+AD  - Hunan Univ Sci & Technol, Sch Educ, Xiangtan 411201, Peoples R ChinaC3  - Hunan University of Science & TechnologyFU  - Hunan Province Education Science "14th Five Year Plan" 2023 Education Informatization Research Base (Technology Application Direction), Provincial Key Project in Education;  [XJK23AJD052]
+FX  - This research was funded by the Hunan Province Education Science "14th Five Year Plan" 2023 Education Informatization Research Base (Technology Application Direction), Provincial Key Project in Education, grant number XJK23AJD052. The views expressed in this paper are the authors' and do not necessarily represent the views of their institutions.
+PU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2227-7102
+J9  - EDUC SCI
+JI  - Educ. Sci.
+DA  - JUL 30
+PY  - 2025
+VL  - 15
+IS  - 8
+C7  - 977
+DO  - 10.3390/educsci15080977
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001557452700001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  4
+Cited Reference Count:  34
+ER  -
+
+TY  - JOUR
+AU  - Derakhshan, A
+AU  - Taghizadeh, MS
+TI  - Does Artificial Intelligence (AI) Nurture or Hinder Language Learners' Higher- Order Thinking Skills (HOTS)? A Phenomenological Study on L2 Learners' Perspectives and Lived Experiences
+T2  - INTERNATIONAL JOURNAL OF APPLIED LINGUISTICS
+LA  - English
+KW  - Artificial intelligence (AI)
+KW  - analyzing
+KW  - creating
+KW  - evaluating
+KW  - higher-order thinking skills (HOTS)
+KW  - L2 learners
+KW  - phenomenological study
+KW  - STUDENTS
+AB  - The integration of artificial intelligence (AI) in language classrooms has sparked some debates among academics and educators regarding the potential implications of this advanced technology for learners' cognitive development. To resolve these debates, some research studies have recently probed the influences of AI technologies on students' higher-order thinking skills (HOTS), which are crucial for creativity, critical thinking, and problem-solving. However, due to the excessive reliance of previous studies on quantitative research approaches, the ways in which AI can influence students' higher-order thinking skills are still not thoroughly understood. To gain a deeper insight into the effects of AI on students' cognitive development, this phenomenological study examined the perspectives and lived experiences of second and foreign language (L2) learners regarding the role of this emerging technology in their higher-order thinking abilities. In so doing, a purposive sample of 36 L2 learners was drawn from different universities in Iran. The required data were gleaned via semi-structured interviews and narrative frames and thematically analyzed through the latest version of MAXQDA software (v. 2024). The findings of the thematic analysis indicated that AI serves as a double-edged sword, capable of both fostering and impeding the development of higher-order thinking skills in language learners. While some participants maintained that AI tools can foster language learners' HOTS, others expressed concerns that over-reliance on AI may diminish language learners' capacity to analyze and evaluate. The findings drawn from this research can greatly contribute to our knowledge of AI and its implications in language classrooms.
+AD  - Golestan Univ, Fac Humanities & Social Sci, Dept English Language & Literature, Gorgan, IranAD  - Allameh Tabatabai Univ, Fac Persian Literature & Foreign Languages, Dept English Language & Literature, Tehran, IranC3  - Golestan UniversityC3  - Allameh Tabataba'i UniversityPU  - WILEY
+PI  - HOBOKEN
+PA  - 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN  - 0802-6106
+SN  - 1473-4192
+J9  - INT J APPL LINGUIST
+JI  - Int. J. Appl. Linguist.
+DA  - 2025 JUL 28
+PY  - 2025
+DO  - 10.1111/ijal.12824
+C6  - JUL 2025
+WE  - Social Science Citation Index (SSCI)WE  - Arts &amp; Humanities Citation Index (A&amp;HCI)AN  - WOS:001538221900001
+N1  - Times Cited in Web of Science Core Collection:  49
+Total Times Cited:  50
+Cited Reference Count:  86
+ER  -
+
+TY  - JOUR
+AU  - Spector, JM
+AU  - Ma, SS
+TI  - Inquiry and critical thinking skills for the next generation: from artificial intelligence back to human intelligence
+T2  - SMART LEARNING ENVIRONMENTS
+LA  - English
+KW  - Artificial intelligence
+KW  - Critical thinking
+KW  - Developmental model
+KW  - Human intelligence
+KW  - Inquiry learning
+KW  - SELF-REGULATION
+KW  - METACOGNITION
+KW  - ACQUISITION
+AB  - Along with the increasing attention to artificial intelligence (AI), renewed emphasis or reflection on human intelligence (HI) is appearing in many places and at multiple levels. One of the foci is critical thinking. Critical thinking is one of four key 21st century skills - communication, collaboration, critical thinking and creativity. Though most people are aware of the value of critical thinking, it lacks emphasis in curricula. In this paper, we present a comprehensive definition of critical thinking that ranges from observation and inquiry to argumentation and reflection. Given a broad conception of critical thinking, a developmental approach beginning with children is suggested as a way to help develop critical thinking habits of mind. The conclusion of this analysis is that more emphasis should be placed on developing human intelligence, especially in young children and with the support of artificial intelligence. While much funding and support goes to the development of artificial intelligence, this should not happen at the expense of human intelligence. Overall, the purpose of this paper is to argue for more attention to the development of human intelligence with an emphasis on critical thinking.
+AD  - Univ North Texas Denton, Dept Learning Technol, Denton, TX 76207 USAC3  - University of North Texas SystemC3  - University of North Texas DentonFU  - NetDragon Digital Research Centre at the University of North Texas
+FX  - Initial work is being funded through the NetDragon Digital Research Centre at the University of North Texas with Author as the Principal Investigator.
+PU  - SPRINGER HEIDELBERG
+PI  - HEIDELBERG
+PA  - TIERGARTENSTRASSE 17, D-69121 HEIDELBERG, GERMANY
+SN  - 2196-7091
+J9  - SMART LEARN ENVIRON
+JI  - Smart Learn. Env.
+DA  - SEP 11
+PY  - 2019
+VL  - 6
+IS  - 1
+C7  - 8
+DO  - 10.1186/s40561-019-0088-z
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000705297300001
+N1  - Times Cited in Web of Science Core Collection:  108
+Total Times Cited:  154
+Cited Reference Count:  46
+ER  -
+
+TY  - CPAPER
+AU  - Li, HQ
+AU  - Xiao, RW
+AU  - Nieu, H
+AU  - Tseng, YJ
+AU  - Liao, GZ
+ED  - Walsh, T
+ED  - Shah, J
+ED  - Kolter, Z
+TI  - "From Unseen Needs to Classroom Solutions": Exploring AI Literacy Challenges & Opportunities with Project-Based Learning Toolkit in K-12 Education
+T2  - THIRTY-NINTH AAAI CONFERENCE ON ARTIFICIAL INTELLIGENCE, AAAI-25, VOL 39 NO 28
+LA  - English
+CP  - 39th AAAI Conference on Artificial Intelligence
+AB  - As artificial intelligence (AI) becomes increasingly central to various fields, there is a growing need to equip K-12 students with AI literacy skills that extend beyond computer science. This paper explores the integration of a Project-Based Learning (PBL) AI toolkit into diverse subject areas, aimed at helping educators teach AI concepts more effectively. Through interviews and co-design sessions with K-12 teachers, we examined their current AI literacy levels and how these teachers adapt AI tools like the AI Art Lab, AI Music Studio, and AI Chatbot into their course designs. While teachers appreciated the potential of AI tools to foster creativity and critical thinking, they also expressed concerns about the accuracy, trustworthiness, and ethical implications of AI-generated content. Our findings reveal the challenges teachers face, including limited resources, varying student and instructor skill levels, and the need for scalable, adaptable AI tools. This research contributes insights that can inform the development of AI curricula tailored to diverse educational contexts.
+AD  - NYU, New York, NY 10003 USAAD  - Carnegie Mellon Univ, Pittsburgh, PA 15213 USAAD  - Taiwan Natl Tsing Hua Univ, Hsinchu, TaiwanC3  - New York UniversityC3  - Carnegie Mellon UniversityPU  - ASSOC ADVANCEMENT ARTIFICIAL INTELLIGENCE
+PI  - PALO ALTO
+PA  - 2275 E BAYSHORE RD, STE 160, PALO ALTO, CA 94303 USA
+SN  - 2159-5399
+SN  - 2374-3468
+J9  - AAAI CONF ARTIF INTE
+PY  - 2025
+SP  - 29145
+EP  - 29152
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001477477000050
+N1  - Times Cited in Web of Science Core Collection:  5
+Total Times Cited:  5
+Cited Reference Count:  27
+ER  -
+
+TY  - CPAPER
+AU  - Ke, WY
+AU  - Du, X
+AU  - He, D
+AU  - Pan, M
+A1  - IEEE COMPUTER SOC
+TI  - Research on teaching design for AI-enabled higher-order thinking cultivation
+T2  - 2024 IEEE/WIC INTERNATIONAL CONFERENCE ON WEB INTELLIGENCE AND INTELLIGENT AGENT TECHNOLOGY, WI-IAT
+LA  - English
+CP  - 2024 International Conference on Web Intelligence and Intelligent Agent Technology-WI-IAT
+KW  - Artificial intelligence
+KW  - higher-order thinking
+KW  - instructional design
+AB  - This study investigates the integration of AI technology in fostering higher-order thinking skills, demonstrating the capacity of AI to enhance students' capabilities in critical thinking, innovation, and problem-solving through theoretical frameworks and pedagogical case studies. Based on the seventh-grade information technology course "Poetry and Painting - An Exploration of the Principles of Artificial Intelligence Technology", this paper elaborates on the four stages of AI-enabled teaching: personalized pre-study before class, interactive practice during class, precise review after class, and long-term expansion after class. The study shows that AI technology can not only provide teachers with accurate teaching support but also create personalized learning paths for students, thus effectively enhancing their higher-order thinking skills. Research shows that AI technology can not only provide teachers with precise teaching support but also create personalized learning paths for students, thereby effectively improving their higher-order thinking ability. In the future, with the continuous advancement of AI technology, its application in education will become more extensive and in-depth, bringing more opportunities for innovation and change to the education model and talent training in the new era.
+AD  - Hubei Normal Univ, Sch Comp & Informat Engn, Huangshi, Hubei, Peoples R ChinaC3  - Hubei Normal UniversityFU  - Hubei Normal University [3462]; Science and Technology Research Program of Hubei Provincial Department of Education [No.F2023018]; Key Project of Teaching Reform Research of Hubei Normal University; Hubei Provincial Natural Science Foundation of China [2023AFB981]
+FX  - This study was supported by the 2024 undergraduate education teaching reform research project of Hubei Normal University, "Construction and Practice of the First-class Course '3462' Whole-Chain Nurturing System". This research is also supported by the Science and Technology Research Program of Hubei Provincial Department of Education(No.F2023018), the Key Project of Teaching Reform Research of Hubei Normal University and the Hubei Provincial Natural Science Foundation of China (No.2023AFB981).
+PU  - IEEE COMPUTER SOC
+PI  - LOS ALAMITOS
+PA  - 10662 LOS VAQUEROS CIRCLE, PO BOX 3014, LOS ALAMITOS, CA 90720-1264 USA
+SN  - 979-8-3315-0495-3
+SN  - 979-8-3315-0494-6
+PY  - 2024
+SP  - 766
+EP  - 770
+DO  - 10.1109/WI-IAT62293.2024.00125
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001517268400117
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  10
+ER  -
+
+TY  - CPAPER
+AU  - Dehbozorgi, N
+AU  - Nezafati, M
+AU  - Roopaei, M
+A1  - IEEE
+TI  - Integrating Computational Thinking Into the Curricula to Bridge the Skill Gap in Engineering Education
+T2  - 2024 IEEE FRONTIERS IN EDUCATION CONFERENCE, FIE
+LA  - English
+CP  - 2024 Frontiers in Education Conference
+KW  - Computational Thinking
+KW  - Software Engineering
+KW  - Engineering Education
+AB  - This work-in-progress research-to-practice paper presents an intervention on integrating computational thinking modules into a software engineering course. The national consensus on the significance of computational thinking has prompted the expansion of related educational initiatives over the past decade. Since the definition of computational thinking by Wing in 2006, this concept has gained significant attention within the educational community. Particularly this surge of interest has led to extensive research into its conceptual foundations and subsequent integration into educational curricula since 2013. National initiatives have since emerged to incorporate computational thinking into the educational system. Furthermore, as artificial intelligence and computing systems become increasingly integrated into daily life, there is a growing demand from industries for a workforce and graduates adept at critical thinking and problem-solving. Aligned with this national movement, our study presents a two-year institutional initiative, aimed at integrating computational thinking into the software engineering program. The software engineering discipline extensively involves design thinking and problem-solving skills. However, we noticed that these higher-level skills are not imparted early in the program to teach students this method of thinking and approaching problems. To bridge this skill gap, we developed a set of computational thinking modules and integrated them into a gateway course in the software engineering program. Over two years, we implemented this intervention in an introductory-level course and evaluated its impact on students' computational thinking skills by analyzing their responses to a standard Computational Thinking Assessment survey. The results showed significant improvement in most components. These early findings underscore the effectiveness of integrating these computational thinking modules into the gateway courses, regardless of the specific course topic. A notable feature of these modules is their adaptability to diverse engineering courses, suggesting broader applicability across disciplines. Moving forward, our research aims to expand the integration of the computational thinking modules into various courses in other institutes across the nation and analyze their impact on student performance.
+AD  - Kennesaw State Univ, Dept Software Engn, Kennesaw, GA 30144 USAAD  - Georgia Inst Technol, Dept Biomed Engn, Atlanta, GA 30332 USAAD  - Univ Wisconsin, Dept Elect & Comp Engn, Platteville, WI USAC3  - University System of GeorgiaC3  - Kennesaw State UniversityC3  - University System of GeorgiaC3  - Georgia Institute of TechnologyC3  - University of Wisconsin SystemFU  - Kennesaw State University; Department of Software Engineering
+FX  - This intervention was applied in the College of Computing and Software Engineering at Kennesaw State University. We would like to express our gratitude to the FYE Program Director and the faculty members who taught the Introduction to Computing, Programming and Problem Solving I and II courses. Without their support and collaboration in implementing the CT modules and data collection, this research would have not been possible. We also extend our thanks to the Kennesaw State University and the Department of Software Engineering for providing the funding necessary to conduct this intervention. Their commitment to enhancing student success made this research possible and underscores the institution's dedication to educational excellence.
+PU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 0190-5848
+SN  - 979-8-3503-6306-7
+SN  - 979-8-3503-5150-7
+J9  - PROC FRONT EDUC CONF
+PY  - 2024
+DO  - 10.1109/FIE61694.2024.10892914
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001447128100081
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  16
+ER  -
+
+TY  - JOUR
+AU  - Pont-Niclòs, I
+AU  - Echegoyen-Sanz, Y
+AU  - Orozco-Gómez, P
+AU  - Martín-Expeleta, A
+TI  - Creativity and artificial intelligence: A study with prospective teachers
+T2  - DIGITAL EDUCATION REVIEW
+LA  - English
+KW  - creativity
+KW  - artificial intelligence
+KW  - prospective teachers
+KW  - storytelling
+KW  - TECHNOLOGY
+KW  - BELIEFS
+KW  - SUPPORT
+KW  - MODEL
+KW  - BIG
+AB  - Artificial Intelligence (AI) brings enormous opportunities into learning, teaching, and assessment processes. Among them, it is convenient to explore its ability to channel students' creativity, which is described as a basic competence in the training of people with both the OECD and the recent Spanish LOMLOE law pointing to the need to foster it in educational settings. In this context, the objective of this research is to explore the creative potential of prospective elementary school teachers related to storytelling, via a project including the rational use of AI generative tools. A combination of qualitative and quantitative instruments was used to get insight on the implications of those AI tools in the creative process and to gain understanding on the concerns of prospective teachers about AI at both their training and future teaching practice. The results show the potential of AI from an educational point of view, specially in self-assessment and co-evaluation processes, since it allows confronting not only the result of the creative task, but also the process itself by reflecting on the asked questions. Finally, the importance of continuing research on the ability to ask questions (a creative skill in itself) in the new context of AI is discussed.
+AD  - Univ Valencia, Valencia, SpainC3  - University of ValenciaFU  - MCIN/AEI-ERDF [PID2021-124333NB-I00]; Generalitat Valenciana [CIAICO/2022/228]
+FX  - Grant PID2021-124333NB-I00 funded by MCIN/AEI/10.13039/501100011033 and by ERDF A way of making Europe. The authors also acknowledge the support of Generalitat Valenciana through project CIAICO/2022/228 (Conselleria de Innovacion, Universidades y Empleo) .
+PU  - UNIV BARCELONA, RES GROUP EDUC & VIRTUAL LEARNING, DIGITAL EDUC OBSERVATORY
+PI  - BARCELONA
+PA  - PASSEIG DE LA VALL D HEBRON, 171, BARCELONA, 08035, SPAIN
+SN  - 2013-9144
+J9  - DIGIT EDUC REV
+JI  - Digit. Educ. Rev.
+DA  - JUN
+PY  - 2024
+IS  - 45
+SP  - 91
+EP  - 97
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001270470900012
+N1  - Times Cited in Web of Science Core Collection:  11
+Total Times Cited:  13
+Cited Reference Count:  55
+ER  -
+
+TY  - JOUR
+AU  - Gao, Y
+AU  - Wang, XC
+TI  - The development and validation of the artificial intelligence literacy scale for middle school English teachers
+T2  - LANGUAGE TEACHING RESEARCH
+LA  - English
+KW  - AI literacy
+KW  - Chinese context
+KW  - middle school English teachers
+KW  - scale development and validation
+KW  - FIT INDEXES
+AB  - As artificial intelligence (AI) becomes increasingly embedded in education, AI literacy has emerged as a critical competency for teachers across disciplines. However, existing research and assessment tools largely focus on STEM (science, technology, engineering and mathematics) fields, with limited attention given to AI literacy within language education. To address this gap, the present study aimed to develop and validate an AI literacy scale specifically designed for middle school English teachers in China. The scale is based on a four-dimensional framework comprising Awareness, Use, Evaluation, and Ethics. Using sequential design, item analysis and exploratory factor analysis were conducted with a sample of 700 teachers, followed by confirmatory factor analysis with an independent sample of 823 teachers, resulting in a final instrument comprising 24 items across four dimensions. The final instrument is structured around four dimensions: awareness, use, evaluation, and ethics. In addition, the scale demonstrated strong psychometric properties, including satisfactory reliability, construct validity, and criterion-related validity. Furthermore, measurement invariance was established across gender, age, and educational level, indicating the robustness of the scale across key demographic groups. The study offers a validated, context-specific tool to inform professional development and educational policy, enhancing teachers' preparedness for AI-integrated instruction.
+AD  - Xi An Jiao Tong Univ, Xian, Peoples R ChinaC3  - Xi'an Jiaotong UniversityFU  - National Social Science Fund Project of China "Chinese College Foreign Language Teachers [23XYY005]
+FX  - The authors disclosed receipt of the following financial support for the research, authorship, and/or publication of this article: The research was supported by the National Social Science Fund Project of China "Chinese College Foreign Language Teachers' Beliefs and Practices of Value-Based Instruction" (23XYY005).
+PU  - SAGE PUBLICATIONS LTD
+PI  - LONDON
+PA  - 1 OLIVERS YARD, 55 CITY ROAD, LONDON EC1Y 1SP, ENGLAND
+SN  - 1362-1688
+SN  - 1477-0954
+J9  - LANG TEACH RES
+JI  - Lang. Teach Res.
+DA  - 2026 FEB 23
+PY  - 2026
+DO  - 10.1177/13621688261416208
+C6  - FEB 2026
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001697841500001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  65
+ER  -
+
+TY  - JOUR
+AU  - Fakaruddin, FJ
+AU  - Shahali, EHM
+AU  - Saat, RM
+TI  - Creative thinking patterns in primary school students' hands-on science activities involving robotic as learning tools
+T2  - ASIA PACIFIC EDUCATION REVIEW
+LA  - English
+KW  - Creative thinking
+KW  - Imagination
+KW  - Reasoning
+KW  - Robotics activities
+KW  - Primary school students
+KW  - DIVERGENT THINKING
+KW  - TECHNOLOGY
+KW  - CLASSROOM
+KW  - IMAGINATION
+KW  - LITERACY
+KW  - SKILLS
+KW  - MODEL
+AB  - Hands-on activities in science learning are beneficial in enhancing creative thinking in students. However, scant studies have probed the nature of creative thinking developed by hands-on activities, particularly among primary school students and further investigation is thus mandated. Therefore, this study aims to explore the creative thinking patterns observed in primary school students when they perform hands-on activities in science learning involving robotics as learning tools. This qualitative study was conducted with six fifth-grade primary school students aged eleven years. The thematic analysis technique was employed to analyze the data and discover the patterns of creative thinking in the students. The data analysis yielded findings that revealed two processes representing the creative thinking patterns noted in students: idea stimulation and idea generation. Engaging in robotics activities stimulates cognition in students relating to the utilization of information obtained from varied resources such as their learning environments, past experiences, multimedia, and peers. Students then mentally process the obtained information to generate ideas. Their thinking process entails students using their imagination and reasoning to transform the available information into original ideas. Accordingly, the study's findings augment the extant knowledge regarding the nature of creative thinking in students as they engage in hands-on robotics activities. Practitioners could use this enhanced understanding to scaffold the experiences and imaginations of their students and cater to their creative ideas during the teaching and learning process. Besides, the diversity of student resources and imagination denote an important element that can be utilized during the learning process. Practitioners could also enrich creative thinking in students by incorporating imagination and reasoning supported by tangible tools such as robotics.
+AD  - Univ Malaya, Fac Educ, Kuala Lumpur, MalaysiaC3  - Universiti MalayaPU  - SPRINGER
+PI  - DORDRECHT
+PA  - VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN  - 1598-1037
+SN  - 1876-407X
+J9  - ASIA PAC EDUC REV
+JI  - Asia Pac. Educ. Rev.
+DA  - MAR
+PY  - 2024
+VL  - 25
+IS  - 1
+SP  - 171
+EP  - 186
+C7  - s12564-023-09825-5
+DO  - 10.1007/s12564-023-09825-5
+C6  - FEB 2023
+WE  - Social Science Citation Index (SSCI)AN  - WOS:000930452300001
+N1  - Times Cited in Web of Science Core Collection:  18
+Total Times Cited:  19
+Cited Reference Count:  95
+ER  -
+
+TY  - CPAPER
+AU  - Olari, V
+AU  - Romeike, R
+ED  - ACM
+TI  - Teaching Data Concepts and Practices in Secondary School Education on Artificial Intelligence: Approaches, Mechanisms, and Emerging Local Theories
+T2  - PROCEEDINGS OF 25TH INTERNATIONAL CONFERENCE ON COMPUTING EDUCATION RESEARCH, KOLI CALLING 2025
+LA  - English
+CP  - 25th Koli Calling International Conference on Computing Education Research-Koli Calling
+KW  - Data Education
+KW  - AI education
+KW  - K-12
+KW  - Conjecture Mapping
+KW  - STUDENTS
+AB  - Data-related concepts and practices have been proposed to be a fundamental component of artificial intelligence (AI) school education. However, proposing concepts and practices is not enough. To enable teachers to introduce data concepts and practices in schools, it is necessary to understand the mechanisms that effectively support the learning of these under real school conditions. To this end, we designed and conducted a three-iteration design-based research study in collaboration with computer science and mathematics teachers, school students, and domain experts. In this paper, we present the results of the research process: the developed teaching approaches and the identified mechanisms that support learning of data concepts and practices following a conjecture-mapping approach. Based on the results, we explicate theoretically and empirically sound local instructional theories for teaching data concepts and practices in secondary school education on AI.
+AD  - Free Univ Berlin, Berlin, GermanyC3  - Free University of BerlinPU  - ASSOC COMPUTING MACHINERY
+PI  - NEW YORK
+PA  - 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+SN  - 979-8-4007-1599-0
+PY  - 2025
+C7  - 35
+DO  - 10.1145/3769994.3770021
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001680177600035
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  55
+ER  -
+
+TY  - JOUR
+AU  - Shamir, G
+AU  - Levin, I
+TI  - Cultivating machine learning-related computational thinking in elementary school
+T2  - THINKING SKILLS AND CREATIVITY
+LA  - English
+KW  - Predictive AI
+KW  - Computational thinking
+KW  - Constructionism
+KW  - Machine learning
+KW  - SELF-EFFICACY
+AB  - There is a growing understanding that Artificial Intelligence education should begin in elementary grades. This necessitates a shift in the perception of what Computational Thinking entails, moving beyond the traditional algorithmic approach to include the data-driven principles fundamental to Machine Learning. This study explores how student activities involving the construction of Predictive Artificial Intelligence systems can be effectively integrated into elementary education, specifically focusing on teaching students to build Machine Learning systems and cultivating Machine Learning-related Computational Thinking. This study used a design-based research methodology with 209 students aged 11-12. The unique year-long, in-school, teacher-led course was based on the constructionist approach. It implements the "Artificial Intelligence for K-12 '' framework, which aims to systematically incorporate Artificial Intelligence education into the K-12 curriculum, treating it as a unique and essential part of school subjects. This approach focused on actively engaging students in constructing Predictive Artificial Intelligence systems. The results indicate that students demonstrated a notable ability to create Machine Learning systems. They also showed substantial, statistically significant improvement in their understanding of Machine Learning-related Computational Concepts and a high level of ability in using Machine Learning-related Computational Practices. These outcomes, coupled with increased engagement, motivation, and self-efficacy, highlight the value and practicality of introducing Machine Learning concepts early in the educational journey and demonstrate a practical method for implementing the "Artificial Intelligence for K-12" framework in elementary school settings.
+AD  - Holon Inst Technol, Holon, IsraelPU  - ELSEVIER SCI LTD
+PI  - London
+PA  - 125 London Wall, London, ENGLAND
+SN  - 1871-1871
+SN  - 1878-0423
+J9  - THINK SKILLS CREAT
+JI  - Think. Skills Creat.
+DA  - SEP
+PY  - 2026
+VL  - 61
+C7  - 102177
+DO  - 10.1016/j.tsc.2026.102177
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001712888500001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  47
+ER  -
+
+TY  - CPAPER
+AU  - Kong, SC
+AU  - Ogata, H
+AU  - Shih, JL
+AU  - Biswas, G
+ED  - Rodrigo, MMT
+ED  - Iyer, S
+ED  - Mitrovic, A
+TI  - The Role of Artificial Intelligence in STEM Education
+T2  - 29TH INTERNATIONAL CONFERENCE ON COMPUTERS IN EDUCATION (ICCE 2021), VOL II
+LA  - English
+CP  - 29th International Conference on Computers in Education (ICCE)
+KW  - Artificial intelligence
+KW  - STEM education
+KW  - role
+KW  - curriculum
+KW  - digital era
+KW  - international perspective
+AB  - STEM education is a recent focus in curriculum design across different educational levels. Artificial intelligence (AI) is a growing attention in different educational sectors in the digital era. STEM education targets at cultivating students' creative mindset and cross-disciplinary ability to create artifacts that solve problems of humankind and serve human needs. AI targets at solving problems together with computers for automating parts of the problem-solving processes in a manner comparable with humans' processes. This panel will provide a platform for sharing an international perspective with panelists from different countries about the role of AI in STEM education. The discussion will focus on three directions: (1) the role of STEM activities in promoting students to effectively develop AI literacy; (2) the role of AI elements in promoting students to develop STEM knowledge with fun; and (3) the synergy between AI elements and STEM activities for closely linking up students' school learning with daily life, especially through applying AI literacy in the design of STEM artifacts.
+AD  - Educ Univ Hong Kong, Hong Kong, Peoples R ChinaAD  - Kyoto Univ, Kyoto, JapanAD  - Natl Cent Univ, Taoyuan, TaiwanAD  - Vanderbilt Univ, 221 Kirkland Hall, Nashville, TN 37235 USAC3  - Education University of Hong Kong (EdUHK)C3  - Kyoto UniversityC3  - National Central UniversityC3  - Vanderbilt UniversityPU  - ASIA PACIFIC SOC COMPUTERS IN EDUCATION
+PI  - TAOYUAN CITY
+PA  - NO 300, JUNGDA RD, JHONGLI DISTRICT, TAOYUAN CITY, 320, TAIWAN
+SN  - 978-986-97214-8-6
+PY  - 2021
+SP  - 774
+EP  - 776
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:000773079500119
+N1  - Times Cited in Web of Science Core Collection:  6
+Total Times Cited:  8
+Cited Reference Count:  9
+ER  -
+
+TY  - JOUR
+AU  - Leitner, M
+AU  - Greenwald, E
+AU  - Wang, N
+AU  - Montgomery, R
+AU  - Merchant, C
+TI  - Designing Game-Based Learning for High School Artificial Intelligence Education
+T2  - INTERNATIONAL JOURNAL OF ARTIFICIAL INTELLIGENCE IN EDUCATION
+LA  - English
+KW  - Artificial intelligence
+KW  - K-12 education
+KW  - Game-based learning
+KW  - COMPREHENSION
+AB  - Artificial Intelligence (AI) permeates every aspect of our daily lives and is no longer a subject reserved for a select few in higher education but is essential knowledge that our youth need for the future. Much is unknown about the level of AI knowledge that is age and developmentally appropriate for high school, let alone about how to teach AI to even younger learners. In this theoretical paper, we discuss the design of a game-based learning environment for high school AI education, drawing upon insights gained from a prior cognitive interview study at a STEM focused private high school. We argue that game-based learning is an excellent fit for AI education due to the commonality of problem solving in both game playing and AI.
+AD  - Univ So Calif Los Angeles, Inst Creat Technol, Los Angeles, CA USAAD  - Univ Calif Berkeley, Berkeley, CA 94720 USAC3  - University of Southern CaliforniaC3  - University of California SystemC3  - University of California BerkeleyFU  - National Science Foundation [1842385]
+FX  - AcknowledgementsThis research was supported by the National Science Foundation under Grant 1842385. Any opinions, findings, and conclusions expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1560-4292
+SN  - 1560-4306
+J9  - INT J ARTIF INTELL E
+JI  - Int. J. Artif. Intell. Educ.
+DA  - JUN
+PY  - 2023
+VL  - 33
+IS  - 2
+SP  - 384
+EP  - 398
+DO  - 10.1007/s40593-022-00327-w
+C6  - APR 2023
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000965501800001
+N1  - Times Cited in Web of Science Core Collection:  14
+Total Times Cited:  18
+Cited Reference Count:  31
+ER  -
+
+TY  - JOUR
+AU  - Jang, J
+AU  - Jeon, J
+AU  - Jung, SK
+TI  - Development of STEM-Based AI Education Program for Sustainable Improvement of Elementary Learners
+T2  - SUSTAINABILITY
+LA  - English
+KW  - elementary school
+KW  - STEM
+KW  - artificial intelligence education
+KW  - ARTIFICIAL-INTELLIGENCE
+AB  - Recent years have seen tremendous technology and research development in the field of artificial intelligence (AI). Initiatives are being made to build or employ AI in various domains of society. The field of education is experiencing the same trend. Being able to solve various issues by utilizing AI and varied learning materials is a crucial fundamental skill for students of all ages. The purpose of this study is to (1) develop STEM-based artificial intelligence education for K-6 grade students and (2) measure the effectiveness of the developed program in terms of creative problem-solving ability, AI literacy, and attitude toward AI. Experimental studies show an improvement in the average score and that all three elements are statistically significant. Additionally, it is established that the view of the study's program and AI is good as a result of the emotional analysis of the comments freely expressed by the students. This study reflects on the need for establishing effective and various AI educational programs.
+AD  - Kyungpook Natl Univ, Sch Comp Sci & Engn, Daegu 41566, South KoreaC3  - Kyungpook National University (KNU)FU  - BK21 FOUR project (AI-driven Convergence Software Education Research Program) - Ministry of Education, School of Computer Science and Engineering, Kyungpook National University, Korea [4199990214394]
+FX  - This study was supported by the BK21 FOUR project (AI-driven Convergence Software Education Research Program) funded by the Ministry of Education, School of Computer Science and Engineering, Kyungpook National University, Korea (4199990214394).
+PU  - MDPI
+PI  - BASEL
+PA  - ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+SN  - 2071-1050
+J9  - SUSTAINABILITY-BASEL
+JI  - Sustainability
+DA  - NOV
+PY  - 2022
+VL  - 14
+IS  - 22
+C7  - 15178
+DO  - 10.3390/su142215178
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:000887613500001
+N1  - Times Cited in Web of Science Core Collection:  20
+Total Times Cited:  25
+Cited Reference Count:  40
+ER  -
+
+TY  - CPAPER
+AU  - Lee, S
+AU  - Mott, B
+AU  - Ottenbreit-Leftwich, A
+AU  - Scribner, A
+AU  - Taylor, S
+AU  - Park, K
+AU  - Rowe, J
+AU  - Glazewski, K
+AU  - Hmelo-Silver, CE
+AU  - Lester, J
+A1  - Assoc Advancement Artificial Intelligence
+TI  - AI-Infused Collaborative Inquiry in Upper Elementary School: A Game-Based Learning Approach
+T2  - THIRTY-FIFTH AAAI CONFERENCE ON ARTIFICIAL INTELLIGENCE, THIRTY-THIRD CONFERENCE ON INNOVATIVE APPLICATIONS OF ARTIFICIAL INTELLIGENCE AND THE ELEVENTH SYMPOSIUM ON EDUCATIONAL ADVANCES IN ARTIFICIAL INTELLIGENCE
+LA  - English
+CP  - 35th AAAI Conference on Artificial Intelligence / 33rd Conference on Innovative Applications of Artificial Intelligence / 11th Symposium on Educational Advances in Artificial Intelligence
+KW  - K-12
+KW  - METAANALYSIS
+AB  - Artificial intelligence has emerged as a technology that is profoundly reshaping society and enabling rapid improvements in science, engineering, and mathematics, as well as information technology itself This has generated increased demand for fostering an AI-literate populace as well as a growing recognition of the importance of promoting K-12 students' awareness and interest in AI. Although efforts are beginning to incorporate AI learning within K-12 education, there is little research exploring how to introduce students to AI and how to support teachers to integrate AI learning experiences in their classrooms. This is especially true at the elementary school level. A particularly promising approach for providing effective and engaging AI learning experiences for elementary students is game-based learning. In this paper, we explore how to introduce AI-infused collaborative inquiry learning into upper elementary school (student ages 8 to 11) using game-based learning. To ground the work in the realities of elementary school classrooms, we present insights from interviews with elementary school teachers to understand how best to support them in integrating AI into their classrooms. We then present the design of PRimARvAI, a game-based learning environment that supports rich problem-based learning activities within upper elementary classrooms centered on AI applied toward solving life-science problems. Finally, we discuss some of the challenges we face in bringing AI -infused collaborative inquiry learning to upper elementary students.
+AD  - North Carolina State Univ, Dept Comp Sci, Raleigh, NC 27695 USAAD  - Indiana Univ, Sch Educ, Bloomington, IN 47405 USAC3  - North Carolina State UniversityC3  - Indiana University SystemC3  - Indiana University BloomingtonFU  - National Science Foundation (NSF) [DRL-1934128, DRL-1934153]
+FX  - This research was supported by National Science Foundation (NSF) Grants DRL-1934128 and DRL-1934153. Any opinions, findings, and conclusions expressed in this material are those of the authors and do not necessarily reflect the views of the NSF.
+PU  - ASSOC ADVANCEMENT ARTIFICIAL INTELLIGENCE
+PI  - PALO ALTO
+PA  - 2275 E BAYSHORE RD, STE 160, PALO ALTO, CA 94303 USA
+SN  - 2159-5399
+SN  - 2374-3468
+SN  - 978-1-57735-866-4
+J9  - AAAI CONF ARTIF INTE
+PY  - 2021
+VL  - 35
+SP  - 15591
+EP  - 15599
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:000681269807037
+N1  - Times Cited in Web of Science Core Collection:  33
+Total Times Cited:  40
+Cited Reference Count:  60
+ER  -
+
+TY  - JOUR
+AU  - Park, J
+AU  - Teo, TW
+AU  - Teo, A
+AU  - Chang, J
+AU  - Huang, JS
+AU  - Koo, S
+TI  - Integrating artificial intelligence into science lessons: teachers' experiences and views
+T2  - INTERNATIONAL JOURNAL OF STEM EDUCATION
+LA  - English
+KW  - Artificial intelligence (AI)
+KW  - Teacher perception
+KW  - AI-integrated lessons
+KW  - Science lessons
+KW  - AI
+KW  - CURRICULUM
+AB  - BackgroundIn the midst of digital transformation, schools are transforming their classrooms as they prepare students for a world increasingly automated by new technologies, including artificial intelligence (AI). During curricular implementation, it has not made sense to teachers to teach AI as a stand-alone subject as it is not a traditional discipline in schools. As such, subject matter teachers may need to take on the responsibility of integrating AI content into discipline-based lessons to help students make connections and see its relevance rather than present AI as separate content. This paper reports on a study that piloted a new lesson package in science classrooms to introduce students to the idea of AI. Specifically, the AI-integrated science lesson package, designed by the research team, provided an extended activity that used the same context as an existing lesson activity. Three science teachers from different schools piloted the lesson package with small groups of students and provided feedback on the materials and implementation.FindingsThe findings revealed the teachers' perceptions of integrating AI into science lessons in terms of the connection between AI and science, challenges when implementing the AI lesson package and recommendations on improvements. First, the teachers perceived that AI and science have similarities in developing accurate models with quality data and using simplified reasoning, while they thought that AI and science play complementary roles when solving scientific problems. Second, the teachers thought that the biggest challenge in implementing the lesson package was a lack of confidence in content mastery, while the package would be challenging to get buy-in from teachers regarding curriculum adaptation and targeting the appropriate audience. Considering these challenges, they recommended that comprehensive AI resources be provided to teachers, while this package can be employed for science enrichment programs after-school.ConclusionsThe study has implications for curriculum writers who design lesson packages that introduce AI in science classrooms and for science teachers who wish to contribute to the development of AI literacy for teachers and the extension of the range of school science and STEM to students.
+AD  - Nanyang Technol Univ, Natl Inst Educ, 1 Nanyang Walk, Singapore 637616, SingaporeAD  - Assumption English Sch, 622 Upper Bukit Timah Rd, Singapore 678116, SingaporeAD  - AI Singapore, 3 Res Link,02-05 Innovat 4-0, Singapore 117602, SingaporeC3  - Nanyang Technological UniversityC3  - National Institute of Education (NIE) SingaporeFU  - Education Research Funding Programme, National Institute of Education (NIE), Nanyang Technological University, Singapore [PG 13/21 PJH]
+FX  - This paper refers to data from the research project 'Drafting Artificial Intelligence (AI) literacy curriculum materials with STEM education' [PG 13/21 PJH], funded by the Education Research Funding Programme, National Institute of Education (NIE), Nanyang Technological University, Singapore. The views presented in this paper are those of the authors and not the institution.
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 2196-7822
+J9  - INT J STEM EDUC
+JI  - Int. J. STEM Educ.
+DA  - OCT 20
+PY  - 2023
+VL  - 10
+IS  - 1
+C7  - 61
+DO  - 10.1186/s40594-023-00454-3
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:001087941100001
+N1  - Times Cited in Web of Science Core Collection:  65
+Total Times Cited:  82
+Cited Reference Count:  66
+ER  -
+
+TY  - JOUR
+AU  - Hu, XY
+AU  - Liu, Y
+AU  - Huang, J
+AU  - Mu, S
+TI  - The Effects of Different Patterns of Group Collaborative Learning on Fourth-Grade Students' Creative Thinking in a Digital Artificial Intelligence Course
+T2  - SUSTAINABILITY
+LA  - English
+KW  - group collaborative learning
+KW  - assigned leadership role
+KW  - consensus building
+KW  - creative thinking
+KW  - fourth-grade students
+KW  - artificial intelligence course
+KW  - digital education
+KW  - DIVERGENT THINKING
+KW  - TORRANCE TESTS
+KW  - MODEL
+KW  - LEADERSHIP
+KW  - UNIVERSITY
+KW  - KNOWLEDGE
+KW  - SUPPORT
+AB  - Digital technology plays a unique role in the cultivation of students' creative thinking, which helps them solve poorly structured problems with effective and original solutions. This study applied collaborative learning in a digital-technology-supported artificial intelligence (AI) course and aimed to explore the impact of collaborative learning on fourth-grade students' creative thinking. According to whether a leadership role was assigned by a teacher and a final consensus was built in the group, four patterns of collaborative learning were designed for comparison in order to determine which pattern was more effective for the promotion of students' creative thinking. In total, 37 fourth-grade students taking part in the study were divided into four groups, and each group adapted one of four patterns of collaborative learning. The Torrance Creative Thinking Test (TTCT-Figure) was used to test the pre- and post-creative thinking of the four groups of students. A paired-sample t-test was used to analyze the pre- and post-tests of students' creative thinking to verify whether all four patterns of collaborative learning could improve the students' creative thinking. One-way ANOVA was used to analyze the post-test results of the four groups' creative thinking to determine the differences in the creative thinking of the four groups of students. The results indicated that the patterns of collaborative learning used by G1, G3, and G4 were effective in improving students' creative thinking, but the pattern for G2 was not. Moreover, there were significant differences in the cultivation of students' creative thinking via AI courses among these four patterns of collaborative learning. The G4 students, who had an assigned leadership role and consensus building, showed the greatest improvement in creative thinking. In particular, without an assigned leadership role and consensus building, students' flexibility of creative thinking would be improved to a greater extent. Teachers can adapt the findings of this study in order to consciously train team leaders in the collaborative learning process and guide them to reach a consensus to achieve the goal of fostering creative thinking in digital-technology-supported courses. To be specific, teachers should let students participate in group collaborative learning in a free way to cultivate their flexibility.
+AD  - South China Normal Univ, Sch Informat Technol Educ, Guangzhou 510631, Peoples R ChinaAD  - South China Normal Univ, Inst Artificial Intelligence Educ, Guangzhou 510631, Peoples R ChinaAD  - Nanjing Normal Univ, Sch Educ Sci, Nanjing 210097, Peoples R ChinaC3  - South China Normal UniversityC3  - South China Normal UniversityC3  - Nanjing Normal UniversityFU  - theNational Social Science Foundation ofChina [BCA220206]
+FX  - This researchwas funded by theNational Social Science Foundation ofChina (No. BCA220206).
+PU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2071-1050
+J9  - SUSTAINABILITY-BASEL
+JI  - Sustainability
+DA  - OCT
+PY  - 2022
+VL  - 14
+IS  - 19
+C7  - 12674
+DO  - 10.3390/su141912674
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:000867303100001
+N1  - Times Cited in Web of Science Core Collection:  7
+Total Times Cited:  11
+Cited Reference Count:  96
+ER  -
+
+TY  - JOUR
+AU  - Daker, RJ
+AU  - Cortes, RA
+AU  - Lyons, IM
+AU  - Green, AE
+TI  - Creativity Anxiety: Evidence for Anxiety That Is Specific to Creative Thinking, From STEM to the Arts
+T2  - JOURNAL OF EXPERIMENTAL PSYCHOLOGY-GENERAL
+LA  - English
+KW  - creativity
+KW  - anxiety
+KW  - creativity anxiety
+KW  - individual differences
+KW  - attitudes
+KW  - SELF
+KW  - ACHIEVEMENT
+KW  - UNCERTAINTY
+KW  - DIVERGENT
+KW  - AMBIGUITY
+KW  - PEOPLE
+AB  - Creative thinking drives progress not only in the arts but also, and perhaps especially, in the fields of science, technology, engineering, and mathematics, and it is expected to become even more valuable than technical skill as artificial intelligence outpaces human cognition. Fostering creative thinkers has become a primary focus of educators. Educationally relevant anxieties, like math anxiety, have been shown to substantially impact specific forms of achievement and engagement, both in school and in career pursuits. Identifying these anxieties has led to promising interventions to enable affected individuals to reach their potential. Somewhat surprisingly, however, the possibility of anxiety specific to creative thinking is, to our knowledge, unexplored. In this article, across multiple samples, we tested the viability of creativity anxiety as a construct. We first created a new measure, the Creativity Anxiety Scale (CAS), demonstrating validity, internal reliability, and specificity. Applying the CAS revealed that creativity-specific anxiety predicted individual differences in creative achievement and attitudes toward creativity over and above effects of general anxiety. Moreover, across diverse content domains, from science to arts, anxiety was greater for situations that required creativity than similar situations that did not. Notably, this effect was especially pronounced in women. These findings suggest that creativity anxiety may have wide-reaching impacts and distinguish creativity anxiety from anxiety about noncreative aspects of performance. Establishing creativity anxiety as a novel construct, and the CAS as a valid measurement instrument, opens a new avenue of research that promises to deepen basic understanding of creative cognition and inform development of interventions to enable greater achievement of creative potential.
+AD  - Georgetown Univ, Dept Psychol, White Gravenor Hall 302D, Washington, DC 20009 USAC3  - Georgetown UniversityFU  - National Science Foundation [DRL-1420481]; Georgetown University
+FX  - This research was supported by a Grant to Adam E. Green from the National Science Foundation (DRL-1420481). Robert A. Cortes was additionally supported by a National Science Foundation Graduate Research Fellowship and the Patrick Healy Graduate Fellowship from Georgetown University.
+PU  - AMER PSYCHOLOGICAL ASSOC
+PI  - WASHINGTON
+PA  - 750 FIRST ST NE, WASHINGTON, DC 20002-4242 USA
+SN  - 0096-3445
+SN  - 1939-2222
+J9  - J EXP PSYCHOL GEN
+JI  - J. Exp. Psychol.-Gen.
+DA  - JAN
+PY  - 2020
+VL  - 149
+IS  - 1
+SP  - 42
+EP  - 57
+DO  - 10.1037/xge0000630
+WE  - Social Science Citation Index (SSCI)AN  - WOS:000503451800003
+N1  - Times Cited in Web of Science Core Collection:  56
+Total Times Cited:  80
+Cited Reference Count:  52
+ER  -
+
+TY  - JOUR
+AU  - Tedre, M
+AU  - Toivonen, T
+AU  - Kahila, J
+AU  - Vartiainen, H
+AU  - Valtonen, T
+AU  - Jormanainen, I
+AU  - Pears, A
+TI  - Teaching Machine Learning in K-12 Classroom: Pedagogical and Technological Trajectories for Artificial Intelligence Education
+T2  - IEEE ACCESS
+LA  - English
+KW  - Education
+KW  - Machine learning
+KW  - Programming profession
+KW  - Automation
+KW  - Task analysis
+KW  - Terminology
+KW  - Technological innovation
+KW  - Machine learning
+KW  - artificial intelligence
+KW  - K-12
+KW  - school
+KW  - computing education
+KW  - computational thinking
+KW  - pedagogy
+KW  - COMPUTATIONAL THINKING
+KW  - COMPUTING EDUCATION
+KW  - CHILD
+KW  - ROBOTICS
+KW  - AI
+AB  - Over the past decades, numerous practical applications of machine learning techniques have shown the potential of AI-driven and data-driven approaches in a large number of computing fields. Machine learning is increasingly included in computing curricula in higher education, and a quickly growing number of initiatives are expanding it in K-12 computing education, too. As machine learning enters K-12 computing education, understanding how intuition and agency in the context of such systems is developed becomes a key research area. But as schools and teachers are already struggling with integrating traditional computational thinking and traditional artificial intelligence into school curricula, understanding the challenges behind teaching machine learning in K-12 is an even more daunting challenge for computing education research. Despite the central position of machine learning and AI in the field of modern computing, the computing education research body of literature contains remarkably few studies of how people learn to train, test, improve, and deploy machine learning systems. This is especially true of the K-12 curriculum space. This article charts the emerging trajectories in educational practice, theory, and technology related to teaching machine learning in K-12 education. The article situates the existing work in the context of computing education in general, and describes some differences that K-12 computing educators should take into account when facing this challenge. The article focuses on key aspects of the paradigm shift that will be required in order to successfully integrate machine learning into the broader K-12 computing curricula. A crucial step is abandoning the belief that rule-based "traditional" programming is a central aspect and building block in developing next generation computational thinking.
+AD  - Univ Eastern Finland, Sch Comp, Joensuu 80101, FinlandAD  - Univ Eastern Finland, Sch Appl Educ Sci & Teacher Educ, Joensuu 80101, FinlandAD  - KTH Royal Inst Technol, Sch Ind Engn & Management, S-11428 Stockholm, SwedenC3  - University of Eastern FinlandC3  - University of Eastern FinlandC3  - Royal Institute of TechnologyFU  - January Collective
+FX  - This work was supported in part by January Collective.
+PU  - IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI  - PISCATAWAY
+PA  - 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN  - 2169-3536
+J9  - IEEE ACCESS
+JI  - IEEE Access
+PY  - 2021
+VL  - 9
+SP  - 110558
+EP  - 110572
+DO  - 10.1109/ACCESS.2021.3097962
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:000684684400001
+N1  - Times Cited in Web of Science Core Collection:  134
+Total Times Cited:  171
+Cited Reference Count:  126
+ER  -
+
+TY  - JOUR
+AU  - Chiu, TKF
+AU  - Chai, CS
+TI  - Sustainable Curriculum Planning for Artificial Intelligence Education: A Self-determination Theory Perspective
+T2  - SUSTAINABILITY
+LA  - English
+KW  - artificial intelligence education
+KW  - curriculum planning
+KW  - curriculum design
+KW  - teacher education
+KW  - self-determination theory
+KW  - teacher belief
+KW  - K-12 education
+KW  - MOTIVATION
+AB  - The teaching of artificial intelligence (AI) topics in school curricula is an important global strategic initiative in educating the next generation. As AI technologies are new to K-12 schools, there is a lack of studies that inform schools' teachers about AI curriculum design. How to prepare and engage teachers, and which approaches are suitable for planning the curriculum for sustainable development, are unclear. Therefore, this case study aimed to explore the views of teachers with and without AI teaching experience on key considerations for the preparation, implementation and continuous refinement of a formal AI curriculum for K-12 schools. It drew on the self-determination theory (SDT) and four basic curriculum planning approaches-content, product, process and praxis-as theoretical frameworks to explain the research problems and findings. We conducted semi-structured interviews with 24 teachers-twelve with and twelve without experience in teaching AI-and used thematic analysis to analyze the interview data. Our findings revealed that genuine curriculum creation should encompass all four forms of curriculum design approach that are coordinated by teachers' self-determination to be orchestrators of student learning experiences. This study also proposed a curriculum development cycle for teachers and curriculum officers.
+AD  - Chinese Univ Hong Kong, Fac Educ, Dept Curriculum & Instruct, Hong Kong, Peoples R ChinaC3  - Chinese University of Hong KongPU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2071-1050
+J9  - SUSTAINABILITY-BASEL
+JI  - Sustainability
+DA  - JUL
+PY  - 2020
+VL  - 12
+IS  - 14
+C7  - 5568
+DO  - 10.3390/su12145568
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:000554202100001
+N1  - Times Cited in Web of Science Core Collection:  208
+Total Times Cited:  285
+Cited Reference Count:  36
+ER  -
+
+TY  - JOUR
+AU  - Yusuf, AR
+AU  - Marji
+AU  - Sutadji, E
+AU  - Sugandi, M
+TI  - Integration of STEM Project-Based Learning into 21st Century Learning and Innovation Skills (4Cs) in Vocational Education Using SEM Model Analysis
+T2  - HACETTEPE UNIVERSITESI EGITIM FAKULTESI DERGISI-HACETTEPE UNIVERSITY JOURNAL OF EDUCATION
+LA  - English
+KW  - Project based learning
+KW  - STEM
+KW  - 21st century learning and innovation skills (4Cs)
+KW  - DESIGN
+KW  - ENVIRONMENTS
+KW  - STUDENTS
+AB  - Students in the twenty-first century must demonstrate competence and competitiveness, but the current issue is a lack of creativity or creative and innovative problem-solving skills. The integration of project based learning (PjBL) with Science, Technology, Engineering, and Mathematics (STEM) is the solution to this problem. The purpose of this study was to ascertain the relationships between the variables affecting STEM Project Based Learning and to investigate 21st Century Learning and Innovation Skills including critical thinking or problem solving, creativity, collaboration and communication (4Cs). The research method used was quantitative. The subjects of this study were vocational high school students majoring in software engineering with a population of 1043 people and a sample of 283 students. Data was collected by distributing questionnaires to everyone. The questionnaire is structured as a semi-open questionnaire, with the exception of questions/statements about the respondent's name. There are four possible responses to each closed question/statement object: Rate 4 if it's very good and 1 if it's very bad. The quantitative analysis employed the Structural Equation Model (SEM) technique to analyze responses to a semi questionnaire submitted via Google Form. The study's findings indicated that while there was a correlation between STEM Project Based Learning and 4Cs competencies, communication skills were less effective in STEM Project Based Learning learning due to a variety of influencing factors. To improve students' communication skills, the author recommends that the school provide increased motivation to ensure that communication skills are acquired properly.
+AD  - Univ Negeri Malang, Fac Engn, Dept Vocat Educ, Malang, IndonesiaC3  - Universitas Negeri MalangFU  - Universitas Negeri Malang
+FX  - The author would like to thank the second, third, fourth authors, and the Universitas Negeri Malang. The authors also acknowledge the journal staff at Hacettepe University.
+PU  - HACETTEPE UNIV
+PI  - ANKARA
+PA  - HACETTEPE UNIV, ANKARA, 6532, Turkiye
+SN  - 2536-4758
+J9  - HACET UNIV EGIT FAK
+JI  - Hacet. Univ. Egit. Fak. Derg.
+DA  - OCT
+PY  - 2023
+VL  - 38
+IS  - 4
+SP  - 454
+EP  - 469
+DO  - 10.16986/HUJE.2023.499
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001088999600001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  8
+Cited Reference Count:  73
+ER  -
+
+TY  - JOUR
+AU  - Kabadayi, GS
+AU  - Sonmez, D
+TI  - The Effects of a Robotics Program on Preschool-Students' Creative Thinking Skills
+T2  - HACETTEPE UNIVERSITESI EGITIM FAKULTESI DERGISI-HACETTEPE UNIVERSITY JOURNAL OF EDUCATION
+LA  - English
+KW  - STEM education
+KW  - educational robotics
+KW  - early childhood education
+KW  - creative thinking skills
+KW  - algorithmic thinking skills
+KW  - COMPUTATIONAL THINKING
+KW  - 21ST-CENTURY SKILLS
+KW  - STEM EDUCATION
+AB  - Robotics education is considered a valuable tool for the development of cognitive and interpersonal skills. It is highly valued as a part of STEM education as it allows a collaborative learning environment that supports skills such as creativity, critical thinking, algorithmic thinking and problem solving. Considering the value of robotics education, a robotics program was developed using the STEM framework. This study investigates the effects of this STEM-based educational robotics program on preschool students' creative thinking skills. A mixed design approach was utilized for the study. The Torrance Creative Thinking Test was used before and after the program as well as one-on-one semi-structured interviews to investigate students' creative thinking. Results of the study suggest that the participants' creative thinking general scores and fluency subscale scores increased significantly. In addition, it has been observed that students were able to establish relationships between concepts during the program and reflected algorithmic thinking skills in their designs.
+AD  - Hacettepe Univ, Inst Educ Sci, Ankara, TurkiyeAD  - Hacettepe Univ, Fac Educ, Dept Math & Sci Educ, Div Sci Educ, Ankara, TurkiyeC3  - Hacettepe UniversityC3  - Hacettepe UniversityPU  - HACETTEPE UNIV
+PI  - ANKARA
+PA  - HACETTEPE UNIV, ANKARA, 6532, Turkiye
+SN  - 2536-4758
+J9  - HACET UNIV EGIT FAK
+JI  - Hacet. Univ. Egit. Fak. Derg.
+DA  - JUL
+PY  - 2024
+VL  - 39
+IS  - 3
+SP  - 260
+EP  - 270
+DO  - 10.16986/HUJE.2024.522
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001279749900001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  49
+ER  -
+
+TY  - CPAPER
+AU  - Atanasova, G
+ED  - Chova, LG
+ED  - Martinez, AL
+ED  - Torres, IC
+TI  - STUDENTS' CRITICAL THINKING SKILLS IMPROVEMENT VIA ALGORITHMIC PROBLEMS SOLVING
+T2  - EDULEARN19: 11TH INTERNATIONAL CONFERENCE ON EDUCATION AND NEW LEARNING TECHNOLOGIES
+LA  - English
+CP  - 11th International Conference on Education and New Learning Technologies (EDULEARN)
+KW  - Computer Science Education
+KW  - Critical Thinking
+KW  - Algorithms
+KW  - Learning Sequence
+KW  - Problem-Solving Skills
+AB  - The modern society requires creative thinking personalities with adequate thinking in rapidly changing conditions. Due to the rapid evolutionary nature of computer science, lifelong learning becomes even more important. Equipping students with critical and creative thinking skills is very important for computer science area and can make learning more effective. Both critical and creative thinking skills can be taught by offering explicit courses on such topics or by development important skills as part of the content of various courses in computer science or computer engineering programs. Teaching critical skills along with course content may be more appropriate than transferring the subject knowledge. Some topics may provide a very natural way to teach critical thinking skills.
+   Many strategic educational programs conclude that It is important to give a high priority in any educational system to the Improving the quality of students' thinking. The aim of the entire Computer science and engineering degree program is to teach the involved students to think critically. Every course in computer science field demands students to clarify their thoughts sufficiently so that those thoughts to be expressed in a form that a computer can carry them out. The various programming courses comprehend different algorithms knowledge and mental model making abilities. In this paper, we describe our efforts through algorithmic problems solving on a topic from an introductory course in a typical computer science graduate program to infuse critical thinking skills into the course contents. The critical thinking analysis led us to propose a set of algorithm problems corresponding to the relevant element of the critical thinking structure. With this paper, we introduce some algorithmic tasks so that force the students in computer sciences to broaden their critical thinking skills and mental model making abilities.
+AD  - Univ Ruse, Ruse, BulgariaC3  - University of RusePU  - IATED-INT ASSOC TECHNOLOGY EDUCATION & DEVELOPMENT
+PI  - VALENICA
+PA  - LAURI VOLPI 6, VALENICA, BURJASSOT 46100, SPAIN
+SN  - 2340-1117
+SN  - 978-84-09-12031-4
+J9  - EDULEARN PROC
+PY  - 2019
+SP  - 8333
+EP  - 8340
+WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:000553304902139
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  13
+ER  -
+
+TY  - CPAPER
+AU  - Cesaro, L
+AU  - Menegatti, E
+ED  - Marengo, E
+ED  - Striani, M
+ED  - Ponticorvo, M
+TI  - Empowering teachers to bring AI into STEM Education
+T2  - PROCEEDINGS OF THE 2ND INTERNATIONAL WORKSHOP ON EDUCATION FOR ARTIFICIAL INTELLIGENCE, EDU4AI 2025
+LA  - English
+CP  - 2nd International Workshop on Education for Artificial Intelligence
+KW  - AI Literacy
+KW  - STEM Education
+KW  - Teacher Professional Development
+KW  - Generative AI Tools
+AB  - The integration of Artificial Intelligence (AI) in secondary STEM education remains fragmented and limited, largely due to educators' lack of both conceptual AI understanding and relevant pedagogical tools. The European Erasmus+ project AI2Schools aims to address this gap by proposing a structured, transnational strategy for teachers' professional development focused on embedding critical AI literacy across STEM curricula. The training adopts a blended, design-based approach, enhancing conceptual understanding of core AI mechanisms alongside ethical and pedagogical reflection. AI2Schools offers a scalable and pedagogically grounded model for fostering sustained, inclusive innovation in STEM teaching and learning. This paper outlines the structure of the project and illustrates how its vision is implemented in the classroom through a learning scenario. In the presented scenario, teachers guide the students to use AI tools to co-create a podcast that explains scientist's life, discoveries, and impact, while critically reflecting on the accuracy, bias, and ethical implications of AI-generated narratives.
+AD  - Dept Informat Engn, Via Gradenigo 6-A, I-35131 Padua, ItalyPU  - CEUR-WS
+PI  - Skovde
+PA  - c/o Manfred Jeusfeld, University of Skovde, School of Informatics (IIT), Box 408, Skovde, SWEDEN
+SN  - 1613-0073
+J9  - CEUR WORKSHOP PROCEE
+PY  - 2025
+VL  - 4114
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001661575300011
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  20
+ER  -
+
+TY  - JOUR
+AU  - Zhang, XL
+AU  - Zhang, WL
+TI  - Fostering Creative Instructional Design: Unpacking the Role of Metacognitive Scaffolding in an AI Pedagogical Agent for Pre-Service Preschool Teachers-A Moderated Mediation Model
+T2  - EDUCATION SCIENCES
+LA  - English
+KW  - metacognitive scaffolding
+KW  - creative instructional design
+KW  - AI pedagogical agent
+KW  - pre-service preschool teachers
+KW  - creative thinking
+KW  - AI dependency
+AB  - Despite advances in AI pedagogical agents, research on developing creative instructional design remains limited, and how they affect pre-service teachers' creative thinking-especially with metacognitive scaffolding-is unclear. Based on metacognitive and creativity investment theories, this study examines how such scaffolding in an AI agent fosters creative instructional design among pre-service preschool teachers, and whether critical thinking mediates this relationship moderated by AI dependency. A quasi-experimental design was used with 120 pre-service preschool teachers, who were assigned to the experimental group or the control group. Data on metacognitive awareness, AI dependency, critical thinking, and creative thinking were gathered through valid measuring instruments, and innovative curricula were evaluated by experts. The results show that the experimental group achieved much better scores on creative instructional design ideas after the test than the control group. The moderated mediation analysis revealed a critical thinking-mediated pathway that was moderated by AI dependency. In conclusion, AI pedagogical agents with metacognitive scaffolding (MAS-based) improved critical thinking and promoted deeper, more independent creative thinking, thus improving creative instructional design, through a pathway that is moderated by the degree of AI dependency. This study offers valuable theoretical and practical insights to cultivate creative teaching skills.
+AD  - Shaanxi Normal Univ, Fac Educ, Xian 710062, Peoples R ChinaAD  - Xian High Tech Zone Expt Primary Sch, Xian 710065, Peoples R ChinaC3  - Shaanxi Normal UniversityFU  - Shaanxi Province 14th Five-Year Plan Education Science Project [SGH24Y0213]; Major Project Commissioned by the Teaching Materials Research Institute [JCSZD2024KCZX007]; Shaanxi Provincial Department of Education, China [2023JSZ012]
+FX  - This research was funded by Shaanxi Province 14th Five-Year Plan Education Science Project "Practical Exploration of Project-Based Curriculum Based on Children's Engineering Academy and Children's Science Academy", grant number SGH24Y0213. This research was also supported by the Major Project Commissioned by the Teaching Materials Research Institute: 'A Prospective Study on Artificial Intelligence Empowering Curriculum and Teaching Material Development' (Project No.: JCSZD2024KCZX007). In addition, the project is supported by another project. Funding Agency: Shaanxi Provincial Department of Education, China; Program Name: Teacher Development Research Plan Special Project (Key Project); Project Title: Research on the Difficulties and Solutions of Artificial Intelligence Precision Assistance for Rural Teachers in Western China; Grant Number: 2023JSZ012; Project Principal Investigator: Wenlan Zhang (Corresponding Author).
+PU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2227-7102
+J9  - EDUC SCI
+JI  - Educ. Sci.
+DA  - JAN 22
+PY  - 2026
+VL  - 16
+IS  - 1
+C7  - 172
+DO  - 10.3390/educsci16010172
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001670245800001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  23
+ER  -
+
+TY  - CPAPER
+AU  - Burgsteiner, H
+AU  - Kandlhofer, M
+AU  - Steinbauer, G
+A1  - AAAI
+TI  - IRobot: Teaching the Basics of Artificial Intelligence in High Schools
+T2  - THIRTIETH AAAI CONFERENCE ON ARTIFICIAL INTELLIGENCE
+LA  - English
+CP  - 30th Association-for-the-Advancement-of-Artificial-Intelligence (AAAI) Conference on Artificial Intelligence
+AB  - Profound knowledge about Artificial Intelligence (AI) will become increasingly important for careers in science and engineering. Therefore an innovative educational project teaching fundamental concepts of AI at high school level will be presented in this paper. We developed an AI-course covering major topics (problem solving, search, planning, graphs, data structures, automata, agent systems, machine learning) which comprises both theoretical and hands-on components. A pilot project was conducted and empirically evaluated. Results of the evaluation show that the participating pupils have become familiar with those concepts and the various topics addressed. Results and lessons learned from this project form the basis for further projects in different schools which intend to integrate AI in future secondary science education.
+AD  - Graz Univ Appl Sci, Inst eHllh, Eggenberger Allee 11, A-8020 Graz, AustriaAD  - Graz Univ Technol, Inst Software Technol, Inffeldgasse 16b-2, A-8010 Graz, AustriaC3  - Graz University of TechnologyPU  - ASSOC ADVANCEMENT ARTIFICIAL INTELLIGENCE
+PI  - PALO ALTO
+PA  - 2275 E BAYSHORE RD, STE 160, PALO ALTO, CA 94303 USA
+SN  - 2159-5399
+SN  - 2374-3468
+J9  - AAAI CONF ARTIF INTE
+PY  - 2016
+SP  - 4126
+EP  - 4127
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:000485474204026
+N1  - Times Cited in Web of Science Core Collection:  105
+Total Times Cited:  125
+Cited Reference Count:  13
+ER  -
+
+TY  - CPAPER
+AU  - Karupaiah, T
+AU  - Saleh, S
+A1  - IEEE
+TI  - Developing Young Engineers Through Design Thinking in Primary Science Education
+T2  - 2025 10TH INTERNATIONAL STEM EDUCATION CONFERENCE, ISTEM-ED
+LA  - English
+CP  - 10th International STEM Education Conference-iSTEM-Ed
+KW  - Design Thinking
+KW  - Young Engineers
+KW  - Critical thinking
+KW  - Creative thinking
+KW  - Problem-solving
+AB  - Primary school students need critical and creative thinking skills for problem-solving. To enhance these skills, the design thinking approach is useful in science education for innovation, which is part of STEM. This paper aims to explore the contribution of the design thinking approach in enhancing critical and creative thinking in primary science education to nurture young engineers. The study used a qualitative research design. Purposive sampling was used to select 30 students from a primary school in Kinta Utara District. Science teachers were briefed on design thinking principles, and students were then introduced to real-world problem scenarios. Students were given 30 days to work on innovation projects, supported by parents and science teachers. Students used the design thinking process to develop their innovations to solve real-life problems, such as building solar-powered fish tank pumps, a cattle movement monitoring system, an automatic trash bin, a windmill power generator and a rainwater harvester. Data were collected using an observation protocol, structured open-ended questions, and students' logbooks and analyzed using inductive thematic analysis. Three major themes were identified: (1) Personal Connection and Empathy, (2) Idea Generation and Creativity, and (3) Scientific Reasoning and Innovation. The findings of this study highlight that design thinking has enhanced critical and creative thinking skills among primary school students, especially in science education while fostering the engineering mindset, a key for becoming future engineers.
+AD  - Univ Sains Malaysia, Sch Educ Studies, Gelugor, Penang, MalaysiaC3  - Universiti Sains MalaysiaPU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 979-8-3315-4277-1
+SN  - 979-8-3315-4276-4
+PY  - 2025
+C7  - P06729
+DO  - 10.1109/iSTEM-Ed65612.2025.11129435
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001597072200111
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  15
+ER  -
+
+TY  - JOUR
+AU  - Zhan, XH
+AU  - Sun, DE
+AU  - Song, R
+AU  - Yang, YQ
+AU  - Zhan, Y
+TI  - Empowering students'engineering thinking: An empirical study of integrating engineering into science class at junior secondary schools
+T2  - THINKING SKILLS AND CREATIVITY
+LA  - English
+KW  - Engineering thinking
+KW  - STEM education
+KW  - Engineering integrated science (EIS)
+KW  - Junior secondary schools
+KW  - DESIGN
+KW  - PERCEPTIONS
+KW  - CREATIVITY
+KW  - CURRICULA
+KW  - IMPACT
+KW  - SKILLS
+AB  - Background, the context, and purpose of the study: With the prosperity of STEM education, engineering thinking has emerged as a crucial component of engineering education. However, current STEM educational practices do not totally promote engineering thinking among students at junior secondary schools. This paper presents a study that investigates the effects of teaching innovation, specifically the Engineering Integrated Science (EIS) curriculum, which integrates engineering design into science classes. The study aims to explore the impact of this curriculum on the development of junior secondary school students' engineering thinking skills, including systems thinking, critical thinking, and creative thinking.Results, the main findings: This study employed a quasi-experimental design with 286 junior secondary school students, split equally between experimental and control groups, to investigate the impact of integrating engineering design into science classes on students' engineering thinking. Mixed methods, including pre-posttests and interviews, were used to collect data and evaluate the effectiveness of the EIS curriculum, while also exploring influential factors such as academic achievement levels and gender. The results revealed that the EIS curriculum brought about significant differences in engineering thinking between the experimental group and the control group; the experimental group performed better in the development of systems thinking, critical thinking and creative thinking. Further findings suggested students' achievement levels and gender difference affected their performance in engineering thinking, for example, students with low achievement levels were comparatively weak at creative thinking; male and female students demonstrated similar levels of engineering thinking, with males showing better performance in creative thinking.Conclusions, brief summary, and potential implications: This study employed mixed research methods to analyze and compare the development of students' engineering thinking before and after the implementation of a self-developed EIS curriculum. Overall, the results showed that the implementation of the EIS curriculum could improve students' engineering thinking significantly, and expose the impact of this curriculum on students' systems thinking, critical thinking, and creative thinking. The findings will contribute to the research of thinking skills in engineering oriented STEM education and inform the design and implementation of engineering-oriented STEM education.
+AD  - East China Normal Univ, Teacher Coll, Shanghai, Peoples R ChinaAD  - Educ Univ Hong Kong, Dept Math & Informat Technol, Hong Kong, Peoples R ChinaAD  - Shanghai Beijiao High Sch, Shanghai, Peoples R ChinaAD  - Cent China Normal Univ, Fac Artificial Intelligence Educ, Wuhan, Peoples R ChinaAD  - Educ Univ Hong Kong, Dept Curriculum & Instruct, Hong Kong, Peoples R ChinaAD  - Educ Univ Hong Kong, Dept Math & Informat Technol, Tai Po, D4-1F-15,10 Lo Ping Rd, Hong Kong, Peoples R ChinaC3  - East China Normal UniversityC3  - Education University of Hong Kong (EdUHK)C3  - Central China Normal UniversityC3  - Education University of Hong Kong (EdUHK)C3  - Education University of Hong Kong (EdUHK)PU  - ELSEVIER SCI LTD
+PI  - London
+PA  - 125 London Wall, London, ENGLAND
+SN  - 1871-1871
+SN  - 1878-0423
+J9  - THINK SKILLS CREAT
+JI  - Think. Skills Creat.
+DA  - SEP
+PY  - 2023
+VL  - 49
+C7  - 101364
+DO  - 10.1016/j.tsc.2023.101364
+C6  - JUL 2023
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001033963100001
+N1  - Times Cited in Web of Science Core Collection:  10
+Total Times Cited:  12
+Cited Reference Count:  78
+ER  -
+
+TY  - JOUR
+AU  - Tsutsumi, K
+AU  - Amakawa, Y
+AU  - Yata, C
+TI  - Learning AI through the creation of digital toys in Japanese junior high school technology education: lesson design and evaluation using the computational empowerment theory
+T2  - ASIA PACIFIC JOURNAL OF EDUCATION
+LA  - English
+KW  - Artificial Intelligence
+KW  - technology education in Japan
+KW  - junior high school
+KW  - kindergartener
+KW  - computational empowerment
+AB  - This study provides a case example of designing subject-based curricula that integrate artificial intelligence (AI) learning into school education, addressing global educational trends. We examined the necessity of AI learning in Japanese schools based on computational empowerment (CE), a concept extending computational thinking (CT). While CT primarily focuses on efficient and rational problem-solving, CE broadens this scope to emphasize critical assessments of technology's social impact and learners' self-determined engagement with technology and digitality. The instructional plan adopted a process-oriented CE approach where 72 junior high school students created digital toys to support kindergarteners' play. A qualitative analysis supported by descriptive statistics of 66 valid responses (92% response rate) revealed that the majority of students demonstrated self-determined engagement (53 after prototyping, 47 after completion). Additionally, many students recognized the importance of creating AI models that account for the real-world usage environment. Aligning with the 2017 Japanese Courses of Study's aim of fostering the qualities and abilities required of children through collaboration and shared understanding with society, this study exemplifies technology education that utilizes local resources to solve societal problems collaboratively using AI. We recommend actively incorporating practical AI learning into junior high school education to create new learning opportunities for students.
+AD  - Yamaguchi Univ, Fac Educ, 1677-1 Yoshida, Yamaguchi 7538511, JapanAD  - Nodagakuen Junior & Senior High Sch, Yamaguchi, JapanAD  - Hiroshima Univ, Grad Sch Humanities & Social Sci, Hiroshima, JapanC3  - Yamaguchi UniversityC3  - Hiroshima UniversityFU  - Japan Society for the Promotion of Science [JP 21K02438]
+FX  - This work was supported by the Japan Society for the Promotion of Science, KAKENHI under Grant number [JP 21K02438].
+PU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 0218-8791
+SN  - 1742-6855
+J9  - ASIA PAC J EDUC
+JI  - Asia Pac. J. Educ.
+DA  - 2026 JAN 25
+PY  - 2026
+DO  - 10.1080/02188791.2026.2619058
+C6  - JAN 2026
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001668583100001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  52
+ER  -
+
+TY  - JOUR
+AU  - Yang, Y
+AU  - Guo, XJ
+AU  - Xing, ZZ
+TI  - Teacher-student interaction in an intelligent education environment: the impact of teachers' discourse on students' depth of thinking in information technology courses
+T2  - INTERACTIVE LEARNING ENVIRONMENTS
+LA  - English
+KW  - Teacher discourse
+KW  - student thinking development
+KW  - intelligent education
+KW  - teacher-student interaction
+KW  - sustainable development
+KW  - SYSTEMS
+AB  - The emergence of generative artificial intelligence has sparked global reflection on the essence of education in the context of intelligent environments. The United Nations Educational, Scientific and Cultural Organization emphasizes the concept of "people-oriented" intelligent education in the framework of teacher and student artificial intelligence capabilities, focusing on the uniqueness and preciousness of human individuals. This study takes the "15 National High School Information Technology Quality Courses" as an example, and uses lag sequence analysis and content analysis to explore the behavioral sequence influence and internal influence mechanism between teacher discourse and student thinking development in the classroom. Research has found that teacher discourse in junior high school information technology classrooms highlights student centeredness and knowledge orientation; There is a significant relationship between teacher discourse and student thinking development; The behavior sequence of teacher discourse on students' thinking development presents complexity and dynamism. Based on the research findings, this study proposes various teaching methods such as blended learning, enriching classroom interactive content and methods, and deeply integrating intelligent technology and information technology course content to implement students' higher-order thinking abilities, promote efficient teacher-student interaction activities in an intelligent education environment, and achieve sustainable development of intelligent education.
+AD  - Shaanxi Univ Sci & Technol, Sch Culture & Educ, Xian, Peoples R ChinaAD  - Kunming Med Univ, Sch Rehabil, Kunming, Peoples R ChinaAD  - Shanxi Prov Peoples Hosp, Shanxi Key Lab Brain Dis Control, Taiyuan, Peoples R ChinaAD  - South China Univ Technol, Sch Mech & Automot Engn, Guangzhou, Peoples R ChinaC3  - Shaanxi University of Science & TechnologyC3  - Kunming Medical UniversityC3  - Shanxi People's HospitalC3  - South China University of TechnologyFU  - Open Project of Shanxi Key Laboratory of Brain Disease Control [BDC202304]; Yunnan Fundamental Research Projects [202401AU070071]; Scientific Research Fund of the Yunnan Provincial Department of Education [2024J0337]; Kunming Medical University Talent Introduction Research Special Project [2404]; Research Project on Innovation and Entrepreneurship Education for College Students at Kunming Medical University [CXCY202409]
+FX  - This study was supported by the Open Project of Shanxi Key Laboratory of Brain Disease Control (grant number BDC202304), the Yunnan Fundamental Research Projects (grant number 202401AU070071), the Scientific Research Fund of the Yunnan Provincial Department of Education (grant number 2024J0337) the Kunming Medical University Talent Introduction Research Special Project (grant number 2404), the Research Project on Innovation and Entrepreneurship Education for College Students at Kunming Medical University (grant number CXCY202409).
+PU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 1049-4820
+SN  - 1744-5191
+J9  - INTERACT LEARN ENVIR
+JI  - Interact. Learn. Environ.
+DA  - AUG 9
+PY  - 2025
+VL  - 33
+IS  - 7
+SP  - 4588
+EP  - 4606
+DO  - 10.1080/10494820.2025.2468977
+C6  - FEB 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001435661400001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  61
+ER  -
+
+TY  - JOUR
+AU  - Zhang, YJ
+AU  - Tian, H
+AU  - Lu, JJ
+TI  - The relationship between higher-order thinking and problem-solving skills development among pre-service teachers using generative AI: an analysis based on moderated mediation
+T2  - BMC PSYCHOLOGY
+LA  - English
+KW  - Pre-service teachers
+KW  - Generative artificial intelligence (GAI)
+KW  - Problem-solving abilities
+KW  - Creative thinking
+KW  - Critical thinking
+KW  - Metacognition
+KW  - CREATIVE-THINKING
+KW  - EFFICACY SCALE
+AB  - BackgroundArtificial intelligence (AI), as a smart and connected technology, has significantly expanded the educational landscape.As more educators and learners begin to rely on GAI to assist with tasks such as instructional design and information generation, its potential to support problem-solving has gained increasing attention. However, the extent to which GAI contributes to the development of higher-order thinking skills-such as creative thinking, critical thinking, and metacognitive awareness-and how these thinking processes interact to influence problem-solving ability remains underexplored. A more comprehensive understanding of this relationship is needed to guide the effective integration of GAI in educational practice.MethodsThe study encompassed 473 pre-service teachers from three distinct higher education institutions, with specialties in science, computer science, and mathematics, and included a four-week generative AI-supported instructional design training program. And a semistructured interview comprising open-ended questions was administered to 50 pre-service teachers within the experimental group to present their views on generative AI-assisted teaching. Assessments were conducted before and after this program using a higher-order thinking skills survey. The relationship between thinking and problem-solving ability development of pre-service teachers using generative artificial intelligence was analyzed with a moderated model.ResultsThe study encompassed 473 pre-service teachers from three distinct higher education institutions, with specialties in science, computer science, and mathematics, and included a four-week generative AI-supported instructional design training program. And a semistructured interview comprising open-ended questions was administered to 50 pre-service teachers within the experimental group to present their views on generative AI-assisted teaching. Assessments were conducted before and after this program using a higher-order thinking skills survey. The relationship between thinking and problem-solving ability development of pre-service teachers using generative artificial intelligence was analyzed with a moderated model.ConclusionsThis study confirms that training pre-service teachers using generative AI to foster creative thinking can elevate their critical thinking, thereby impacting their problem-solving abilities. Moreover, metacognitive thinking amplifies the impact of creative thinking on critical thinking, resulting in a moderated mediation effect.
+AD  - Hebei Petr Univ Technol, Chengde, Peoples R ChinaAD  - ChengDe Coll Appl Technol, Chengde, Peoples R ChinaAD  - Hangzhou Normal Univ, Hangzhou, Peoples R ChinaC3  - Hebei Petroleum University of TechnologyC3  - Hangzhou Normal UniversityFU  - Yinjie Zhang
+FX  - Not applicable.
+PU  - SPRINGERNATURE
+PI  - LONDON
+PA  - CAMPUS, 4 CRINAN ST, LONDON, N1 9XW, ENGLAND
+SN  - 2050-7283
+J9  - BMC PSYCHOL
+JI  - BMC Psychol.
+DA  - SEP 30
+PY  - 2025
+VL  - 13
+IS  - 1
+C7  - 1094
+DO  - 10.1186/s40359-025-03404-6
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001585949700002
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  1
+Cited Reference Count:  58
+ER  -
+
+TY  - JOUR
+AU  - Lin, XF
+AU  - Zhou, Y
+AU  - Shen, WP
+AU  - Luo, GY
+AU  - Xian, XQ
+AU  - Pang, B
+TI  - Modeling the structural relationships among Chinese secondary school students' computational thinking efficacy in learning AI, AI literacy, and approaches to learning AI
+T2  - EDUCATION AND INFORMATION TECHNOLOGIES
+LA  - English
+KW  - Computational thinking
+KW  - Efficacy
+KW  - AI literacy
+KW  - Approaches to learning AI
+KW  - Structural equation modeling
+KW  - SELF-EFFICACY
+KW  - COLLEGE-STUDENTS
+KW  - CONCEPTIONS
+KW  - UNIVERSITY
+KW  - SCIENCE
+AB  - K-12 artificial intelligence (AI) education requires cultivating students' computational thinking in the school curriculum so as to transfer their computational thinking to diverse problems and authentic contexts. However, students may be limited by traditional computational thinking development activities because they may have a lower degree of computational thinking efficacy for persistent learning of AI when encountering difficulties (computational thinking efficacy in learning AI). Accordingly, this study aimed to explore the relationships among Chinese secondary school students' computational thinking efficacy in learning AI, their AI literacy, and approaches to learning AI. Structural equation modeling was adopted to examine the mediation effect. Data were gathered from 509 Chinese secondary school students, and the confirmatory factor analyses showed that the measures had high reliability and validity. The results revealed that AI literacy was positively related to students' computational thinking efficacy in learning AI, which was mediated by more sophisticated approaches to learning AI, contributing to the current understanding of learning AI. It is crucial to focus on students' AI literacy and deep approaches (e.g., engaging in authentic AI contexts with systematic learning activities for in-depth understanding of AI knowledge) rather than surface approaches (e.g., memorizing AI knowledge) to develop their high-level computational thinking efficacy in learning AI. Implications for designing the AI curriculum are discussed.
+AD  - South China Normal Univ, Guangdong Prov Inst Elementary Educ & Informat Tec, GuangDong Engn Technol Res Ctr Smart Learning, Sch Educ Informat Technol, Off 214,55 Zhongshan Dadao Xi, Guangzhou 510631, Peoples R ChinaAD  - Foshan Shunde Dist Fengxiang Primary Sch, Foshan, Peoples R ChinaAD  - South China Normal Univ, Sch Educ Informat Technol, Guangzhou, Peoples R ChinaAD  - XuanCheng Vocat & Tech Coll, Xuancheng, Peoples R ChinaC3  - South China Normal UniversityC3  - South China Normal UniversityFU  - National Natural Science Foundation of China [62007010]; Key program of National Natural Science Foundation of China [62237001]; National Key Ramp;D Program of China [2022YFC3303605]; Science and Technology Projects in Guangzhou [202102021217]; Guangzhou Youths' Participation in Rural Revitalization Research; Teaching Quality Project of South China Normal University [177]; Special Funds of Climbing Program regarding the Cultivation of Guangdong College Students' Scientific and Technological Innovation [pdjh2023a0139]
+FX  - This research was funded by the National Natural Science Foundation of China [grant number 62007010]; the Key program of National Natural Science Foundation of China [grant number 62237001]; the National Key R&D Program of China [grant number 2022YFC3303605]; the Science and Technology Projects in Guangzhou [grant number 202102021217]; Guangzhou Youths' Participation in Rural Revitalization Research: The I-SEED "Internet Plus" Cloud Public Welfare to Empower Rural Education Revitalization; Teaching Quality Project of South China Normal University: A Study on Teacher Professional Development for Teaching Artificial Intelligence Courses Based on TPACK [grant number 177]; the Special Funds of Climbing Program regarding the Cultivation of Guangdong College Students' Scientific and Technological Innovation [grant number pdjh2023a0139]. The authors express their gratitude to the anonymous reviewers and editors for their helpful comments about this paper. The authors would like to express our gratitude to Professor Chai Ching Sing from the Chinese University of Hong Kong for his assistance. His professional knowledge enabled us to improve our research. We also want to express their gratitude to Wenyi Li for her helpful review of this paper.
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1360-2357
+SN  - 1573-7608
+J9  - EDUC INF TECHNOL
+JI  - Educ. Inf. Technol.
+DA  - APR
+PY  - 2024
+VL  - 29
+IS  - 5
+SP  - 6189
+EP  - 6215
+DO  - 10.1007/s10639-023-12029-4
+C6  - JUL 2023
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001039406700001
+N1  - Times Cited in Web of Science Core Collection:  24
+Total Times Cited:  29
+Cited Reference Count:  66
+ER  -
+
+TY  - CPAPER
+AU  - Moreno-León, J
+AU  - Vasco-González, M
+AU  - Román-González, M
+AU  - Robles, G
+ED  - Sentance, S
+ED  - Michaeli, T
+ED  - Bergner, N
+TI  - Investigating the Impact of Programming Activities on Computational Thinking and AI Literacy in Spanish Schools
+T2  - PROCEEDINGS OF THE 19TH WIPSCE CONFERENCE IN PRIMARY AND SECONDARY COMPUTING EDUCATION RESEARCH, WIPSCE 2024
+LA  - English
+CP  - 19th WiPSCE Conference on Primary and Secondary Computing Education Research (WiPSCE)
+KW  - K-12
+KW  - computational thinking
+KW  - artificial intelligence literacy
+KW  - SCRATCH
+KW  - DESIGN
+AB  - This article presents research conducted within the School of Computational Thinking and Artificial Intelligence (EPCIA in its original form in Spanish) project, an initiative developed by the Spanish Ministry of Education and Vocational Training during the 2020-21 academic year. The study investigated whether it is possible to contribute to the development of students' computational thinking skills and artificial intelligence (AI) literacy through programming activities using the Scratch language and the Machine Learning for Kids platform. The study involved 133 teachers and more than 2,000 students, from 4th to 8th grade, with representation from 17 of the 19 Spanish regions. Students took a quantitative test on computational thinking and another on AI before and after the intervention, and teachers and students also took a questionnaire at the end of it. The results showed that: i) quantitative tests can be used to reliably measure, in terms of internal consistency, the level of development of computational thinking and AI literacy in the Spanish school population of these ages; ii) it is possible to develop students' computational thinking skills and raise their level of AI literacy through programming activities; iii) the intervention contributed to demystifying the main prejudices regarding AI; iv) a gender gap was found in relation to previous knowledge and experiences with these topics. Overall, the study concluded that introducing the foundations of AI in primary and secondary education in Spain is appropriate, feasible, and relevant.
+AD  - Univ Seville, Seville, SpainAD  - Univ Antonio Nebrija, Madrid, SpainAD  - Univ Nacl Educ Distancia, Madrid, SpainAD  - Univ Rey Juan Carlos, Fuenlabrada, SpainC3  - University of SevillaC3  - Universidad Antonio de NebrijaC3  - Universidad Nacional de Educacion a Distancia (UNED)C3  - Universidad Rey Juan CarlosFU  - Ministry of Education and Vocational Training of Spain; Universidad Nacional de Educacion a Distancia; Spanish Ministry of Science, Innovation and Universities under the Excellence Network AI4Software [Red2022-134647-T]; FEDER/Ministry of Science, Innovation and Universities/Junta de Andalucia/State Research Agency/CDTI [PID2022-138486OB-I00]; TASOVA PLUS research network [RED2022-134337T, IDI-20230256, GOPG-SE-23-0011]
+FX  - This work has received public funding within the framework of the collaboration signed between the Ministry of Education and Vocational Training of Spain and Universidad Nacional de Educacion a Distancia, through Professor M. Roman-Gonzalez. Parts of the results of this research have been previously published by the Ministry of Education and Vocational Training in the EPCIA project report (in Spanish) [36]. That report, aimed at non-university teaching staff, serves merely informative purposes and has not undergone peer review. It does not adhere to scientific presentation standards in terms of rigor, accuracy, or critical discussion of the results, among others. The work of G. Robles has been partially supported by the Spanish Ministry of Science, Innovation and Universities under the Excellence Network AI4Software (Red2022-134647-T). The work of J. Moreno-Leon was partially supported by FEDER/Ministry of Science, Innovation and Universities/Junta de Andalucia/State Research Agency/CDTI with the following grants: Data-pl (PID2022-138486OB-I00), TASOVA PLUS research network (RED2022-134337T), MIDAS (IDI-20230256) and AquaIA (GOPG-SE-23-0011).
+PU  - ASSOC COMPUTING MACHINERY
+PI  - NEW YORK
+PA  - 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+SN  - 979-8-4007-1005-6
+PY  - 2024
+C7  - 7
+DO  - 10.1145/3677619.3678111
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001324681400016
+N1  - Times Cited in Web of Science Core Collection:  6
+Total Times Cited:  6
+Cited Reference Count:  60
+ER  -
+
+TY  - CPAPER
+AU  - Zeeshan, K
+AU  - Watanabe, C
+AU  - Neittaanmaki, P
+A1  - IEEE
+TI  - Problem-solving skill development through STEM learning approaches
+T2  - 2021 IEEE FRONTIERS IN EDUCATION CONFERENCE (FIE 2021)
+LA  - English
+CP  - IEEE Frontiers in Education Conference (FIE)
+KW  - STEM education
+KW  - problem-solving skill development
+KW  - problem-based learning
+KW  - global digitization
+KW  - K-12 education
+KW  - primary education
+KW  - design-based learning
+KW  - scientific method-based learning
+AB  - This research to practice full paper presents problem solving skill development through STEM learning approaches. There is a rapid growing interest in STEM (science, technology, engineering and mathematics) education. One reason for this ever growing interest is to develop the skills in pupils, which are required by the industry 4.0 (Artificial intelligence, big data, Internet of things) in an era of global digitization. One such skill is problem-solving skill. In this article, we present a brief overview of related studies and conceptions in the past related to STEM education, why STEM education is needed? What is problem-solving skill development in context of STEM education? This article aims to highlight that how STEM education can develop problem-solving skills in learners at primary education level through thinking, and creating solutions for real life problems.
+AD  - Univ Jyvaskyla, Fac Informat Technol, Jyvaskyla, FinlandAD  - Tokyo Inst Technol, Tokyo, JapanAD  - Univ Jyvaskyla, Jyvaskyla, FinlandC3  - University of JyvaskylaC3  - Institute of Science TokyoC3  - Tokyo Institute of TechnologyC3  - University of JyvaskylaPU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 978-1-6654-3851-3
+PY  - 2021
+DO  - 10.1109/FIE49875.2021.9637226
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:000821947700115
+N1  - Times Cited in Web of Science Core Collection:  5
+Total Times Cited:  8
+Cited Reference Count:  29
+ER  -
+
+TY  - JOUR
+AU  - Bellas, F
+AU  - Guerreiro-Santalla, S
+AU  - Naya, M
+AU  - Duro, RJ
+TI  - AI Curriculum for European High Schools: An Embedded Intelligence Approach
+T2  - INTERNATIONAL JOURNAL OF ARTIFICIAL INTELLIGENCE IN EDUCATION
+LA  - English
+KW  - Artificial intelligence education
+KW  - Digital education
+KW  - Curriculum design
+KW  - STEM education
+KW  - COGNITIVE ARCHITECTURE
+AB  - This paper presents a proposal of specific curriculum in Artificial Intelligence (AI) for high school students, which has been organized as a two-year subject. The curriculum was designed based on two premises. The first one is that, although the proposal is targeted to scientific programmes, the involved students and teachers do not have any previous knowledge about AI. Accordingly, the teaching units have been designed with the aim of supporting teachers in a new discipline for them and, in addition, providing an introductory level to students. The main didactical objective is to establish the fundamentals of AI from a practical perspective, learning technical concepts by using them to solve specific problems. The approach that has been followed in the teaching units is focused on developing embedded intelligence solutions, that is, programming real-world devices which interact with real environments. To this end, and to address a second fundamental premise of low investment capability at schools, it has been decided to use Smartphones as the central technological element to implement such embedded intelligence at classes. This curriculum has been developed within the Erasmus + project entitled "AI + : Developing an Artificial Intelligence Curriculum adapted to European High School". The project was carried out by a team of AI experts and high school teachers who created the teaching units, and a group of students that tested them for three years, providing feedback to make the curriculum feasible for its introduction in schools in the short-term. The main results obtained from its implementation within the project scope are presented and discussed here, with the aim of contributing to the AIEd community progress by means of a practical pilot experience. Although the curriculum has been designed and tested at European level, it has been created with a general perspective of AI education, so it can be applied worldwide.
+AD  - Univ A Coruna, Integrated Grp Engn Res, CITIC Ctr Informat & Commun Technol Res, Campus Esteiro, Ferrol 15403, A Coruna, SpainC3  - Universidade da CorunaFU  - CRUE-CSIC; Springer Nature; Erasmus + Programme of the European Union [2019-1-ES01-KA201-065742]; Xunta de Galicia; European Union (European Regional Development Fund-Galicia 2014-2020 Program) [ED431G 2019/01]; Erasmus + program of the European Commission [2019-1-ES01-KA201-065742]
+FX  - Open Access funding provided thanks to the CRUE-CSIC agreement with Springer Nature. This work was partially funded by the Erasmus + Programme of the European Union through grant number 2019-1-ES01-KA201-065742. "CITIC" is funded by Xunta de Galicia and the European Union (European Regional Development Fund-Galicia 2014-2020 Program), by grant ED431G 2019/01.This research was supported by the Erasmus + program of the European Commission through project number 2019-1-ES01-KA201-065742.
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1560-4292
+SN  - 1560-4306
+J9  - INT J ARTIF INTELL E
+JI  - Int. J. Artif. Intell. Educ.
+DA  - JUN
+PY  - 2023
+VL  - 33
+IS  - 2
+SP  - 399
+EP  - 426
+DO  - 10.1007/s40593-022-00315-0
+C6  - NOV 2022
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000880229600001
+N1  - Times Cited in Web of Science Core Collection:  38
+Total Times Cited:  49
+Cited Reference Count:  56
+ER  -
+
+TY  - JOUR
+AU  - Kim, SY
+AU  - Park, HJ
+TI  - Analysis of Science Social Emotions Learning on Secondary Science Curriculum Achievement Standards and Textbooks
+T2  - JOURNAL OF THE KOREAN CHEMICAL SOCIETY-DAEHAN HWAHAK HOE JEE
+LA  - Korean
+KW  - Social emotional learning
+KW  - Middle school science
+KW  - High school integrated science
+KW  - Science inquiry experiments
+KW  - Curriculum achievement standards
+KW  - METAANALYSIS
+AB  - This study investigated and analyzed the social and emotional learning components of middle school science, and high school integrated science and science inquiry experiments, which are common subjects that all students must complete. The subjects of analysis were 139 achievement standards of science and curriculum and 496 activities included in textbooks. The research results are as follows. In the case of curriculum achievement standards, 'cultural understanding' was hardly included among the seven science and social-emotional learning elements, 'numeracy' and 'creative thinking' appeared high in middle school, 'critical thinking', 'social technology' and 'ethical understanding' were included with high frequency in high school. And in the case of textbook activity, the tendency of social-emotional learning elements in middle school and high school was similar. 'critical thinking', 'creative thinking', and 'social skills' were mainly provided, while 'ethical understanding' and 'cultural understanding' were reflected in a limited way. In order to cultivate the elements of overall social-emotional learning, it is necessary to specify the achievement standards of the curriculum or to supplement the textbook activities and teaching-learning process.
+AD  - Chosun Univ, Dept Chem Educ, Gwangju 61452, South KoreaC3  - Chosun UniversityPU  - KOREAN CHEMICAL SOC
+PI  - SEOUL
+PA  - 635-4 YEOGSAM-DONG, KANGNAM-GU, SEOUL 135-703, SOUTH KOREA
+SN  - 1017-2548
+SN  - 2234-8530
+J9  - J KOREAN CHEM SOC
+JI  - J. Korean Chem. Soc.
+DA  - APR 20
+PY  - 2022
+VL  - 66
+IS  - 2
+SP  - 163
+EP  - 170
+DO  - 10.5012/jkcs.2022.66.2.163
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000784747800010
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  45
+ER  -
+
+TY  - CPAPER
+AU  - Manera, L
+ED  - Ferraguti, F
+ED  - Villani, V
+ED  - Sabattini, L
+ED  - Bonfe, M
+TI  - STEAM and Educational Robotics Interdisciplinary Approaches to Robotics in Early Childhood and Primary Education
+T2  - HUMAN-FRIENDLY ROBOTICS 2019
+LA  - English
+CP  - 12th International Workshop on Human-Friendly Robotics (HFR)
+KW  - Steam
+KW  - Educational robotics
+KW  - Playful learning environments
+KW  - Reggio Emilia Approach
+AB  - In early childhood and elementary educational contexts, there is an increasing need to support the development of interdisciplinary skills such as creativity, digital literacy and critical thinking. Educational robotics can play a relevant role in this process, by providing contexts that involve design, construction and imagination. The STEAM (Science, Technology, Engineering, Art and Mathematics) approach offers a paradigm, which, by integrating educational robotics with scientific, digital and artistic perspectives, helps to undermine existing racial and gender inequality in STEM (Science, Technology, Engineering and Mathematics) and STEAM-related contexts. Some relevant experiences regarding the possibility to combine these fields in educational contexts show promising results. By discussing the most relevant difficulties related to the development of curricula where educational robotics finds a relevant place, this paper argues that the use of robotics as experimented with in the Reggio Emilia Approach allows to overstep most of the difficulties reported. Furthermore, it is argued that in order to be more effective, educational robotics might be considered by teachers not as a subject to teach by providing instructions but, instead, as a medium to allow children to explore the affordances of digital technologies in playful learning environments. Some practical examples of this perspective are reported and discussed in the final part of the paper.
+AD  - Univ Modena & Reggio Emilia, Dept Educ & Human Sci, Viale Antonio Allegri 9, I-42121 Reggio Emilia, RE, ItalyC3  - Universita di Modena e Reggio EmiliaPU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 2511-1256
+SN  - 2511-1264
+SN  - 978-3-030-42026-0
+SN  - 978-3-030-42025-3
+J9  - SPR PROC ADV ROBOT
+PY  - 2020
+VL  - 12
+SP  - 103
+EP  - 109
+DO  - 10.1007/978-3-030-42026-0_8
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:000659339900008
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  3
+Cited Reference Count:  29
+ER  -
+
+TY  - CPAPER
+AU  - Liu, XW
+AU  - Jing, SF
+AU  - Gong, XY
+AU  - Xiong, G
+A1  - IEEE
+TI  - Design of Science Education Course for Primary and Secondary School in the Intelligent Age
+T2  - 2018 CHINESE AUTOMATION CONGRESS (CAC)
+LA  - English
+CP  - Chinese Automation Congress (CAC)
+KW  - intelligent science and technology innovation education system
+KW  - science education
+KW  - design of curriculum
+KW  - the essence of science
+AB  - with the society's demands for talents with critical thinking, creative design ability, self-confidence and adaptive ability in the intelligent age, science education in primary and secondary schools has become the focus all over the world. However, in china there are very few scientific practice activities that can lead students to experience the real scientific research process, master the scientific research method, hone the scientific spirit, and feel science essence. In this paper, firstly, the development process of the essence of science was reviewed. Secondly, a new design of science education course in the intelligent age was proposed based on the practical experience of intelligent science and technolo innovation education system of Qingdao Academy of Intelligent Industries. Thirdly, four suggestions on design of science courses were given and examples were shown based on the new design. The result showed that the courses can guide students to experience scientific research processes and to master scientific research methods from both ways of thinking and specific scientific methods. The core of this design is science education course should enable students to master scientific research methods, feel the essence of science, hone the spirit of science, and internalize scientific thinking through scientific practice course.
+AD  - Chinese Acad Sci, Inst Automat, State Key Lab Management & Control Complex Syst, Beijing 100190, Peoples R ChinaAD  - Qingdao Acad Intelligent Ind, Inst Smart Educ Syst, Qingdao 266000, Peoples R ChinaAD  - Chinese Acad Sci, Cloud Comp Ctr, Dongguan 523808, Peoples R ChinaC3  - Chinese Academy of SciencesC3  - Institute of Automation, CASC3  - Chinese Academy of SciencesFU  - National Natural Science Foundation of China [61773382, 61773381, 61533019, 61304201]; Chinese Guangdong's ST project [2017B090912001, 2015B010103001, 2016B090910001]; Dongguan's Innovation Talents Project
+FX  - We would like to acknowledge support in part from the National Natural Science Foundation of China under Grants 61773382, 61773381, 61533019 and 61304201, Chinese Guangdong's S&T project (2017B090912001, 2015B010103001, 2016B090910001), Dongguan's Innovation Talents Project (Gang Xiong). 2017 Special Cooperative Project of Hubei Province and Chinese Academy of Sciences.
+PU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 2688-092X
+SN  - 2688-0938
+SN  - 978-1-7281-1312-8
+J9  - CHIN AUTOM CONGR
+PY  - 2018
+SP  - 2825
+EP  - 2830
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:000459239502161
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  9
+ER  -
+
+TY  - CPAPER
+AU  - Korenfeld, M
+ED  - Chova, LG
+ED  - Martinez, AL
+ED  - Torres, IC
+TI  - RAISING CREATIVE THINKERS
+T2  - ICERI2014: 7TH INTERNATIONAL CONFERENCE OF EDUCATION, RESEARCH AND INNOVATION
+LA  - English
+CP  - 7th International Conference of Education, Research and Innovation (ICERI)
+KW  - Creativity
+KW  - creative
+KW  - thinking
+KW  - teacher
+KW  - role
+KW  - teaching
+KW  - learning
+KW  - class
+KW  - student
+KW  - development
+KW  - future
+KW  - skill
+KW  - work
+KW  - mentor
+KW  - leader
+KW  - lateral
+KW  - critical
+KW  - independent
+KW  - intelligence
+KW  - creative teaching
+AB  - We need to ensure human thinking advances further on together with humanity and creativity to correlate with the technological developments. In the future of today's students, artificial intelligence will merge with human intelligence. Will the advanced human being of tomorrow be humane?
+   Children are born with a creative spark. Most of them are going to lose it while growing up [1]. Today's teaching should be complemented with developing the students' creative thinking, inspiring their imagination and nurturing their curiosity, since creativity is the basis of many professions.
+   I believe technology should be used to inspire children with knowledge and to learn by experiencing, but that educators should also see their role as guides and mentors.
+   In class we inspire the students with knowledge new to them, engage them in conversations that reveal to them knowledge from interdisciplinary worlds, experiment and ask questions with them, and inspire them to express their impressions in writing and drawing.
+   How can we make sure the advanced human being of the future remains humane? By making sure the children of today don't lose their creative thinking, curiosity and imagination - their human spark.
+   The role of the teacher and the teaching method presented in this abstract are based on my teaching at The Dr. Erica Landau Institute for the gifted in Tel Aviv, Israel, based on her book "The Courage to be Gifted" [2], and on conversations with Dr. Moshe Rishpon, who established the Science Oriented Youth Department in the Weizmann Institute of Science, Rehovot, Israel. The Science Oriented Youth Department is a pioneer in the field of science education and a leader of that field worldwide. Both institutes' teaching methods have enabled children to become leaders in their fields of expertise.
+   I am also inspired by my two daughters, who teach me lessons on creative thinking every day.
+   I believe children today suffer from stifled and ignored creativity, and that creative thinking development methods should be adapted to the education of all children.
+PU  - IATED-INT ASSOC TECHNOLOGY EDUCATION A& DEVELOPMENT
+PI  - VALENICA
+PA  - LAURI VOLPI 6, VALENICA, BURJASSOT 46100, SPAIN
+SN  - 2340-1095
+SN  - 978-84-617-2484-0
+J9  - ICERI PROC
+PY  - 2014
+SP  - 3449
+EP  - 3456
+WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:000367082903074
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  9
+ER  -
+

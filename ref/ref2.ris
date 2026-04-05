@@ -1,0 +1,1809 @@
+﻿TY  - JOUR
+AU  - Tselegkaridis, S
+AU  - Sapounidis, T
+TI  - Exploring the Features of Educational Robotics and STEM Research in Primary Education: A Systematic Literature Review
+T2  - EDUCATION SCIENCES
+LA  - English
+KW  - primary education
+KW  - educational robotics
+KW  - systematic literature review
+KW  - STUDENTS
+AB  - STEM education programs with educational robotics are frequently used in formal or informal education, with participants ranging from kindergarten children up to university students. The widespread implementation of these programs in schools and the growing interest of researchers in the field has led several authors/researchers to review and summarize the characteristics of STEM research. However, the literature on the features of STEM research in primary education (kindergarten and primary school) is limited. Therefore, this article is a systematic literature review that tries to enrich the STEM agenda by answering the questions: (a) which study designs are commonly used in STEM interventions, (b) what the characteristics of the sample are (number/age of the students), (c) which equipment and user interfaces (tangible/graphical) are used, and (d) what are the characteristics of the studies (duration, intervention objectives, activities) and how studies' data were recorded. For this review, 36 out of 337 articles were analyzed and emerged from eight databases, three search-keywords and six exclusion criteria. The examination of the reviewed articles showed, inter alia, that non-experimental design is usually used, that in half of the cases written evaluations are used and the sample size is almost equal between girls and boys. Finally, long-term research is restricted, therefore it is not safe to generalize the findings of these studies.
+AD  - Int Hellen Univ IHU, Dept Informat & Elect Engn, Thessaloniki 57400, GreeceAD  - Aristotle Univ Thessaloniki AUTH, Sch Philosophy & Educ, Thessaloniki 54124, GreeceC3  - International Hellenic UniversityC3  - Aristotle University of ThessalonikiPU  - MDPI
+PI  - BASEL
+PA  - ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+SN  - 2227-7102
+J9  - EDUC SCI
+JI  - Educ. Sci.
+DA  - MAY
+PY  - 2022
+VL  - 12
+IS  - 5
+C7  - 305
+DO  - 10.3390/educsci12050305
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000804877700001
+N1  - Times Cited in Web of Science Core Collection:  32
+Total Times Cited:  45
+Cited Reference Count:  60
+ER  -
+
+TY  - CPAPER
+AU  - Zeeshan, K
+AU  - Watanabe, C
+AU  - Neittaanmaki, P
+A1  - IEEE
+TI  - Problem-solving skill development through STEM learning approaches
+T2  - 2021 IEEE FRONTIERS IN EDUCATION CONFERENCE (FIE 2021)
+LA  - English
+CP  - IEEE Frontiers in Education Conference (FIE)
+KW  - STEM education
+KW  - problem-solving skill development
+KW  - problem-based learning
+KW  - global digitization
+KW  - K-12 education
+KW  - primary education
+KW  - design-based learning
+KW  - scientific method-based learning
+AB  - This research to practice full paper presents problem solving skill development through STEM learning approaches. There is a rapid growing interest in STEM (science, technology, engineering and mathematics) education. One reason for this ever growing interest is to develop the skills in pupils, which are required by the industry 4.0 (Artificial intelligence, big data, Internet of things) in an era of global digitization. One such skill is problem-solving skill. In this article, we present a brief overview of related studies and conceptions in the past related to STEM education, why STEM education is needed? What is problem-solving skill development in context of STEM education? This article aims to highlight that how STEM education can develop problem-solving skills in learners at primary education level through thinking, and creating solutions for real life problems.
+AD  - Univ Jyvaskyla, Fac Informat Technol, Jyvaskyla, FinlandAD  - Tokyo Inst Technol, Tokyo, JapanAD  - Univ Jyvaskyla, Jyvaskyla, FinlandC3  - University of JyvaskylaC3  - Institute of Science TokyoC3  - Tokyo Institute of TechnologyC3  - University of JyvaskylaPU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 978-1-6654-3851-3
+PY  - 2021
+DO  - 10.1109/FIE49875.2021.9637226
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:000821947700115
+N1  - Times Cited in Web of Science Core Collection:  5
+Total Times Cited:  8
+Cited Reference Count:  29
+ER  -
+
+TY  - JOUR
+AU  - Ng, DTK
+AU  - Chan, EKC
+AU  - Lo, CK
+TI  - Opportunities, challenges and school strategies for integrating generative AI in education
+T2  - COMPUTERS AND EDUCATION: ARTIFICIAL INTELLIGENCE
+LA  - English
+KW  - Artificial intelligence
+KW  - Generative AI
+KW  - Teacher education
+KW  - Learning/teaching
+KW  - School improvement
+KW  - School policy
+KW  - School management
+KW  - ARTIFICIAL-INTELLIGENCE
+AB  - The increasing accessibility of Generative Artificial Intelligence (GenAI) tools has led to their exploration and adoption in education. This qualitative study investigates the opportunities and challenges associated with integrating GenAI in education, and the strategies that encourage teachers and students to embrace GenAI in school settings. We recruited 76 educators in Canada to participate in a professional training seminar about GenAI and expressed their views through online surveys. Through written reflections, an optimistic outlook on GenAI's role in education was identified among the teachers, and some discipline-specific ideas were proposed. Thematic analysis reveals three key practices of AI implementation: teaching/learning, administration and assessments. However, three major challenges are also identified: school's readiness, teachers' AI competencies, and students' AI literacy and ethics. Teachers suggest several strategies to motivate GenAI integration, including professional development, clear guidelines, and access to AI software and technical support. Finally, Singh's Teach AI Global Initiative Guidance and Socio-ecological Model are adapted and proposed to support schools in becoming AI-ready by addressing teachers' and students' needs, facilitating organizational learning, and promoting improvement and transformation to foster their literacy development. Recommendations were provided for developing effective strategies to embrace GenAI in education.
+AD  - Educ Univ Hong Kong, Dept Math & Informat Technol, Hong Kong, Peoples R ChinaAD  - Hong Kong Univ Sci & Technol, Div Integrat Syst & Design, Hong Kong, Peoples R ChinaC3  - Education University of Hong Kong (EdUHK)C3  - Hong Kong University of Science & TechnologyFU  - Department of Mathematics and Information Technology, Education University of Hong Kong [MIT/DRG02/24-25]
+FX  - This work described in this paper was supported by Department of Mathematics and Information Technology (Department Research Grant; MIT/DRG02/24-25) , The Education University of Hong Kong.
+PU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-920X
+J9  - COMPUT EDUC-ARTIF IN
+JI  - Comput. Educ. Artif. Intell.
+DA  - JUN
+PY  - 2025
+VL  - 8
+C7  - 100373
+DO  - 10.1016/j.caeai.2025.100373
+C6  - FEB 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001651643600030
+N1  - Times Cited in Web of Science Core Collection:  46
+Total Times Cited:  53
+Cited Reference Count:  57
+ER  -
+
+TY  - JOUR
+AU  - Lee, SJ
+AU  - Kwon, K
+TI  - A systematic review of AI education in K-12 classrooms from 2018 to 2023: Topics, strategies, and learning outcomes
+T2  - COMPUTERS AND EDUCATION: ARTIFICIAL INTELLIGENCE
+LA  - English
+KW  - Artificial intelligence
+KW  - AI education
+KW  - Systematic review
+KW  - K-12
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - STUDENTS
+AB  - AI education aims to teach AI concepts, essential knowledge, and skills related to the fundamental ideas in AI. As AI becomes increasingly prevalent in our daily lives, schools and educators have started to recognize the importance of AI education in K-12 schools. However, there have been a limited number of studies reporting on the implementation of AI education in classrooms. This systematic review aimed to provide an overview of the current state of AI education in K-12 schools, exploring topics, instructional approaches, and learning outcomes. Twenty-five peer-reviewed journal articles published between 2018 and 2023 were selected for this systematic review. The findings highlighted that various topics were covered in K-12 AI education, including fundamental AI concepts, different types of AI, AI applications, and ethical considerations related to AI. To facilitate meaningful learning experiences, educators frequently integrated hands-on activities and project-based learning. The findings supported the benefits of AI education in enhancing students' AI literacy, problem-solving skills, and ethical reflections on AI's societal impact. Furthermore, it fostered motivation, positive attitudes toward AI, and an interest in technology while inspiring career aspirations. It is recommended to develop tailored AI curricula, instructional strategies, and appropriate tools and resources that seamlessly integrate into various subjects within the standard school curriculum.
+AD  - Mississippi State Univ, Ind Technol Instruct Design & Community Coll Leade, Box 9730, Mississippi State, MS 39762 USAAD  - Indiana Univ, Learning Design & Adult Educ, 201 N Rose Ave, Bloomington, IN USAC3  - Mississippi State UniversityC3  - Indiana University SystemC3  - Indiana University BloomingtonFU  - Department of Defense National Defense Education Program
+FX  - This material is based upon work supported by the Department of Defense National Defense Education Program under Grant No.W15QKN-20-1-1000.
+PU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-920X
+J9  - COMPUT EDUC-ARTIF IN
+JI  - Comput. Educ. Artif. Intell.
+DA  - JUN
+PY  - 2024
+VL  - 6
+C7  - 100211
+DO  - 10.1016/j.caeai.2024.100211
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001651592800017
+N1  - Times Cited in Web of Science Core Collection:  61
+Total Times Cited:  74
+Cited Reference Count:  58
+ER  -
+
+TY  - JOUR
+AU  - Ates, H
+AU  - Gündüzalp, C
+TI  - Proposing a conceptual model for the adoption of artificial intelligence by teachers in STEM education
+T2  - INTERACTIVE LEARNING ENVIRONMENTS
+LA  - English
+KW  - Artificial intelligence
+KW  - STEM education
+KW  - UTAUT 2
+KW  - GETAMEL
+KW  - teacher adoption
+KW  - TECHNOLOGY ACCEPTANCE MODEL
+KW  - INFORMATION-TECHNOLOGY
+KW  - TUTORING SYSTEM
+KW  - BEHAVIORAL INTENTION
+KW  - PERCEIVED USEFULNESS
+KW  - USER ACCEPTANCE
+KW  - IMPACT
+KW  - EASE
+KW  - TAM
+AB  - This study explores the adoption of Artificial Intelligence (AI) in STEM education by proposing a new conceptual model that integrates UTAUT 2 and GETAMEL frameworks. Data collected from 582 science teachers in Turkey were analyzed using Structural Equation Modeling. The results demonstrated that the proposed model outperformed the original GETAMEL and UTAUT 2 models in predicting teachers' intentions to adopt AI in STEM education. Key factors influencing adoption included subjective norm, experience, perceived enjoyment, anxiety, and self-efficacy, which significantly impacted perceived usefulness and perceived ease of use. These factors, in turn, positively influenced attitudes and intentions toward using AI-powered tools. Additionally, price value, facilitating conditions, and habit were identified as significant predictors of intention. The mediating roles of perceived ease of use, perceived usefulness, and attitude were confirmed in explaining adoption intentions. This model offers valuable insights for promoting effective AI integration in STEM education, aiding policymakers, educators, and researchers in understanding the factors driving technology adoption. It highlights actionable strategies for enhancing the acceptance and utilization of AI-powered tools in educational settings.
+AD  - Kirsehir Ahi Evran Univ, Dept Sci Educ, Kirsehir, TurkiyeAD  - Kafkas Univ, Kazim Karabekir Vocat Sch Tech Sci, Dept Comp Technol, Kars, TurkiyeC3  - Kirsehir Ahi Evran UniversityC3  - Kafkas UniversityPU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 1049-4820
+SN  - 1744-5191
+J9  - INTERACT LEARN ENVIR
+JI  - Interact. Learn. Environ.
+DA  - JUL 3
+PY  - 2025
+VL  - 33
+IS  - 6
+SP  - 4020
+EP  - 4046
+DO  - 10.1080/10494820.2025.2457350
+C6  - FEB 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001468012800001
+N1  - Times Cited in Web of Science Core Collection:  19
+Total Times Cited:  22
+Cited Reference Count:  98
+ER  -
+
+TY  - JOUR
+AU  - Li, TT
+AU  - Zhan, ZH
+AU  - Ji, Y
+AU  - Li, TD
+TI  - Exploring human and AI collaboration in inclusive STEM teacher training: A synergistic approach based on self-determination theory
+T2  - INTERNET AND HIGHER EDUCATION
+LA  - English
+KW  - STEM education
+KW  - Teacher professional learning
+KW  - Collaborative learning
+KW  - ChatGPT
+KW  - AI-assisted learning
+KW  - COGNITIVE LOAD THEORY
+KW  - PROFESSIONAL-DEVELOPMENT
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - INSTRUCTIONAL-DESIGN
+KW  - PRESERVICE TEACHERS
+KW  - HIGHER-EDUCATION
+KW  - CHATGPT
+AB  - Inclusive STEM teacher training plays a critical role in shaping the future of STEM teaching practices and improving educational outcomes for all students, particularly those from marginalized and underrepresented backgrounds. This study investigates the inclusive collaborative learning framework for enhancing STEM teaching among student teachers, focusing on interpersonal and human-machine (generative artificial intelligence) collaboration. Employing a Self-Determination Theory guided approach, two rounds of exploratory studies were conducted. Study 1 compared the effects of interpersonal collaboration (TSPL: in-Service TeacherStudent Teacher Pair Learning) and human-machine collaboration (CSPL: ChatGPT-Student Teacher Pair Learning). Building on Study 1, Study 2 employed a hybrid inclusive collaborative learning model (iHMCL: integrated Human-Machine Collaborative Learning) with expanded participant demographics, blended course formats, and integrated peer, expert, and AI feedback mechanisms. The two-year iterative empirical research revealed differences in the impact of the three collaborative learning approaches on student teachers' learning. CSPL and iHMCL groups outperformed TSPL in STEM teaching knowledge and cognitive load, while TSPL and iHMCL excelled in STEM teaching ability compared to CSPL. The SDT-based inclusive collaborative learning framework for STEM teacher training proved effective, with noted implications. In the future, the integration of generative artificial intelligence and cross boundary learning in inclusive STEM teacher education will require educators to redefine their roles, emphasizing emotional support, critical thinking, and creativity, ensuring that AI complements rather than replaces hands-on, reality-based learning.
+AD  - South China Normal Univ, Sch Informat Technol Educ, Guangzhou 510631, Guangdong, Peoples R ChinaC3  - South China Normal UniversityFU  - National Natural Science Foundation in China [62277018]; Ministry of Education in China Project of Humanities and Social Sciences [22YJC880106]; Major Project of Social Science in South China Normal University [ZDPY2208]; Degree and graduate education Reform research project in Guangdong [2023JGXM046]; Scientific Research Innovation Project of Graduate School of South China Normal University [2024KYLX009]; International Training Program for Outstanding Young Research Talents in Guangdong Province;  [62237001]
+FX  - This research was supported by the National Natural Science Foundation in China [62277018; 62237001], the Ministry of Education in China Project of Humanities and Social Sciences [22YJC880106], the Major Project of Social Science in South China Normal University [ZDPY2208], the Degree and graduate education Reform research project in Guangdong [2023JGXM046], the Scientific Research Innovation Project of Graduate School of South China Normal University [2024KYLX009], the International Training Program for Outstanding Young Research Talents in Guangdong Province (Doctoral Joint Training Program with Hong Kong and Macao).
+PU  - ELSEVIER SCIENCE INC
+PI  - NEW YORK
+PA  - STE 800, 230 PARK AVE, NEW YORK, NY 10169 USA
+SN  - 1096-7516
+SN  - 1873-5525
+J9  - INTERNET HIGH EDUC
+JI  - Internet High. Educ.
+DA  - APR
+PY  - 2025
+VL  - 65
+C7  - 101003
+DO  - 10.1016/j.iheduc.2025.101003
+C6  - FEB 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001434755200001
+N1  - Times Cited in Web of Science Core Collection:  16
+Total Times Cited:  17
+Cited Reference Count:  122
+ER  -
+
+TY  - JOUR
+AU  - Kohnke, S
+AU  - Zaugg, T
+TI  - Artificial Intelligence: An Untapped Opportunity for Equity and Access in STEM Education
+T2  - EDUCATION SCIENCES
+LA  - English
+KW  - artificial intelligence
+KW  - science, technology, engineering, and mathematics (STEM)
+KW  - disabilities
+KW  - UNIVERSAL DESIGN
+KW  - STUDENTS
+KW  - DISABILITIES
+KW  - STANDARDS
+KW  - SCIENCE
+AB  - Artificial intelligence (AI) holds tremendous potential for promoting equity and access to science, technology, engineering, and mathematics (STEM) education, particularly for students with disabilities. This conceptual review explores how AI can address the barriers faced by this underrepresented group by enhancing accessibility and supporting STEM practices like critical thinking, inquiry, and problem solving, as evidenced by tools like adaptive learning platforms and intelligent tutors. Results show that AI can positively influence student engagement, achievement, and motivation in STEM subjects. By aligning AI tools with Universal Design for Learning (UDL) principles, this paper highlights how AI can personalize learning, improve accessibility, and close achievement gaps in STEM content areas. Furthermore, the natural intersection of STEM principles and standards with the AI4K12 guidelines justifies the logical need for AI-STEM integration. Ethical concerns, such as algorithmic bias (e.g., unequal representation in training datasets leading to unfair assessments) and data privacy risks (e.g., potential breaches of sensitive student data), require critical attention to ensure AI systems promote equity rather than exacerbate disparities. The findings suggest that while AI presents a promising avenue for creating inclusive STEM environments, further research conducted with intentionality is needed to refine AI tools and ensure they meet the diverse needs of students with disabilities to access STEM.
+AD  - Auburn Univ, Dept Special Educ Rehabil & Counseling, Auburn, AL 36849 USAAD  - Univ Cent Florida, Teacher Educ, Orlando, FL 32816 USAC3  - Auburn University SystemC3  - Auburn UniversityC3  - State University System of FloridaC3  - University of Central FloridaPU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2227-7102
+J9  - EDUC SCI
+JI  - Educ. Sci.
+DA  - JAN
+PY  - 2025
+VL  - 15
+IS  - 1
+C7  - 68
+DO  - 10.3390/educsci15010068
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001405373900001
+N1  - Times Cited in Web of Science Core Collection:  14
+Total Times Cited:  23
+Cited Reference Count:  138
+ER  -
+
+TY  - JOUR
+AU  - Sun, DN
+AU  - Cheng, G
+AU  - Yu, PLH
+AU  - Jia, JY
+AU  - Zheng, ZZ
+AU  - Chen, AX
+TI  - Personalized stem education empowered by artificial intelligence: a comprehensive review and content analysis
+T2  - INTERACTIVE LEARNING ENVIRONMENTS
+LA  - English
+KW  - Artificial intelligence
+KW  - personalized learning
+KW  - STEM education
+KW  - systematic review
+KW  - content analysis
+KW  - AGENTS
+AB  - The integration of Artificial Intelligence (AI) into STEM education has emerged as a critical area of research, particularly in facilitating personalized learning experiences. This study presents a systematic review of 33 studies published between 2012 and 2023, examining how AI supports personalized STEM education in K-12 settings. By categorizing studies based on publication year, geographical distribution, educational level, sample size, and research methodology, this review identifies evolving research trends and thematic shifts over time. It explores pedagogical designs and instructional strategies, highlighting diverse student-centered approaches that leverage AI to enhance learning outcomes through both quantitative and qualitative methods. Additionally, the review evaluates learning outcomes across three key domains: subject knowledge, generic skills, and affective-related outcomes. AI tools are classified according to their functionalities and underlying AI-driven mechanisms to provide a structured understanding of their educational applications. The findings reveal significant trends, methodological diversity, and global perspectives on AI-enhanced personalized STEM education. This study contributes to the growing body of knowledge at the intersection of AI and personalized learning, offering valuable insights for educators, policymakers, and technology developers to optimize STEM education through AI-driven adaptive learning strategies.
+AD  - Educ Univ Hong Kong, Dept Math & Informat Technol, Hong Kong, Peoples R ChinaAD  - Peking Univ, Dept Educ Technol, Beijing, Peoples R ChinaC3  - Education University of Hong Kong (EdUHK)C3  - Peking UniversityFU  - Central Reserve Allocation Committee; Education University of Hong Kong
+FX  - The study is part of project work: Technology-Enabled Futures of Education: Harnessing Emerging Technologies to Enhance Education Equity, Quality and Efficiency funded by Central Reserve Allocation Committee, The Education University of Hong Kong.
+PU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 1049-4820
+SN  - 1744-5191
+J9  - INTERACT LEARN ENVIR
+JI  - Interact. Learn. Environ.
+DA  - AUG 9
+PY  - 2025
+VL  - 33
+IS  - 7
+SP  - 4419
+EP  - 4441
+DO  - 10.1080/10494820.2025.2462156
+C6  - FEB 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001419166300001
+N1  - Times Cited in Web of Science Core Collection:  12
+Total Times Cited:  15
+Cited Reference Count:  91
+ER  -
+
+TY  - JOUR
+AU  - Pellas, N
+TI  - The Impact of AI-Generated Instructional Videos on Problem-Based Learning in Science Teacher Education
+T2  - EDUCATION SCIENCES
+LA  - English
+KW  - artificial intelligence
+KW  - instructional videos
+KW  - narration
+KW  - problem-based learning
+KW  - science teacher education
+AB  - Artificial Intelligence (AI) has gained significant prominence in science education, yet its practical applications, particularly in teacher training, remain underexplored. Specifically, there is a lack of research on AI's potential to support personalized professional development through automated analysis of classroom interactions and tailored feedback. As science teacher education requires skill development in complex scientific concepts within problem-based learning (PBL) contexts, there is a growing need for innovative, technology-driven instructional tools. AI-generated instructional videos are increasingly recognized as powerful tools for enhancing educational experiences. This study investigates the impact of AI-generated instructional videos, designed using established instructional design principles, on self-efficacy, task performance, and learning outcomes in science teacher education. Employing a within-subjects design, the current study included pre-test, post-test, and transfer assessments to evaluate learning durability and transferability, consistent with design-based research methodology. Moreover, this study compares the effectiveness of two AI-generated instructional video formats: one with an embedded preview feature allowing learners to preview key concepts before detailed instruction (video-with-preview condition) and another without this feature (video-without-preview condition). It specifically examines the role of preview features in enhancing these outcomes during training on scientific concepts with 55 Greek pre-service science teachers (n = 55; mean age 27.3 years; range 22-35). The results demonstrated that the videos effectively supported self-efficacy, task performance, and knowledge retention. However, no significant differences were observed between videos with and without preview features across all assessed metrics and tests. These findings also indicate that AI-generated instructional videos can effectively enhance knowledge retention, transfer, and self-efficacy, positioning them as promising assets in science teacher education. The limited impact of the preview feature highlights the need for careful design and evaluation of instructional elements, such as interactivity and adaptive learning algorithms, to fully realize their potential.
+AD  - Univ Western Macedonia, Dept Primary Educ, Florina 53100, GreeceC3  - University of Western MacedoniaPU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2227-7102
+J9  - EDUC SCI
+JI  - Educ. Sci.
+DA  - JAN
+PY  - 2025
+VL  - 15
+IS  - 1
+C7  - 102
+DO  - 10.3390/educsci15010102
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001405211100001
+N1  - Times Cited in Web of Science Core Collection:  12
+Total Times Cited:  14
+Cited Reference Count:  55
+ER  -
+
+TY  - JOUR
+AU  - Xu, WQ
+AU  - Ouyang, F
+TI  - The application of AI technologies in STEM education: a systematic review from 2011 to 2021
+T2  - INTERNATIONAL JOURNAL OF STEM EDUCATION
+LA  - English
+KW  - Artificial intelligence
+KW  - Artificial intelligence in education
+KW  - STEM education
+KW  - General system theory
+KW  - Educational system
+KW  - INTELLIGENT TUTORING SYSTEM
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - LEARNING ANALYTICS
+KW  - AUTOMATED ASSESSMENT
+KW  - COMPUTER-SCIENCE
+KW  - SOFTWARE SYSTEM
+KW  - SUPPORT
+KW  - OPTIMIZATION
+KW  - ENVIRONMENT
+KW  - PERFORMANCE
+AB  - Background The application of artificial intelligence (AI) in STEM education (AI-STEM), as an emerging field, is confronted with a challenge of integrating diverse AI techniques and complex educational elements to meet instructional and learning needs. To gain a comprehensive understanding of AI applications in STEM education, this study conducted a systematic review to examine 63 empirical AI-STEM research from 2011 to 2021, grounded upon a general system theory (GST) framework. Results The results examined the major elements in the AI-STEM system as well as the effects of AI in STEM education. Six categories of AI applications were summarized and the results further showed the distribution relationships of the AI categories with other elements (i.e., information, subject, medium, environment) in AI-STEM. Moreover, the review revealed the educational and technological effects of AI in STEM education. Conclusions The application of AI technology in STEM education is confronted with the challenge of integrating diverse AI techniques in the complex STEM educational system. Grounded upon a GST framework, this research reviewed the empirical AI-STEM studies from 2011 to 2021 and proposed educational, technological, and theoretical implications to apply AI techniques in STEM education. Overall, the potential of AI technology for enhancing STEM education is fertile ground to be further explored together with studies aimed at investigating the integration of technology and educational system.
+AD  - Zhejiang Univ, Coll Educ, 866 Yuhangtang Rd, Hangzhou 310058, Zhejiang, Peoples R ChinaC3  - Zhejiang UniversityFU  - National Natural Science Foundation of China [62177041]
+FX  - This work was supported by National Natural Science Foundation of China, No. 62177041.
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 2196-7822
+J9  - INT J STEM EDUC
+JI  - Int. J. STEM Educ.
+DA  - SEP 19
+PY  - 2022
+VL  - 9
+IS  - 1
+C7  - 59
+DO  - 10.1186/s40594-022-00377-5
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:000855448300001
+N1  - Times Cited in Web of Science Core Collection:  195
+Total Times Cited:  268
+Cited Reference Count:  124
+ER  -
+
+TY  - JOUR
+AU  - Sun, FY
+AU  - Tian, PY
+AU  - Sun, DE
+AU  - Fan, YH
+AU  - Yang, YQ
+TI  - Pre-service teachers' inclination to integrate AI into STEM education: Analysis of influencing factors
+T2  - BRITISH JOURNAL OF EDUCATIONAL TECHNOLOGY
+LA  - English
+KW  - artificial intelligence
+KW  - pre-service teachers
+KW  - STEM education
+KW  - teacher willingness
+KW  - PEDAGOGICAL CONTENT KNOWLEDGE
+KW  - TECHNOLOGY ACCEPTANCE
+KW  - USER ACCEPTANCE
+KW  - INTENTION
+KW  - TPACK
+KW  - ADOPTION
+AB  - In the ever-evolving AI-driven education, integrating AI technologies into teaching practices has become increasingly imperative for aspiring STEM educators. Yet, there remains a dearth of studies exploring pre-service STEM teachers' readiness to incorporate AI into their teaching practices. This study examined the factors influencing teachers' willingness to integrate AI (WIAI), especially from the perspective of pre-service STEM teachers' attitudes towards the application of AI in teaching. In the study, a comprehensive survey was conducted among 239 pre-service STEM teachers, examining the influences and interconnectedness of Technological Pedagogical Content Knowledge (TPACK), Perceived Usefulness (PU), Perceived Ease of Use (PE), and Self-Efficacy (SE) on WIAI. Structural Equation Modeling (SEM) was employed for data analysis. The findings illuminated direct influences of TPACK, PU, PE, and SE on WIAI. TPACK was found to directly affect PE, PU, and SE, while PE and PU also directly influenced SE. Further analysis revealed significant mediating roles of PE, PU, and SE in the relationship between TPACK and WIAI, highlighting the presence of a chain mediation effect. In light of these insights, the study offers several recommendations on promoting pre-service STEM teachers' willingness to integrate AI into their teaching practices.
+AD  - Henan Univ, Coll Chem & Mol Sci, Kaifeng, Peoples R ChinaAD  - Educ Univ Hong Kong, Dept Math & Informat Technol, Hong Kong, Peoples R ChinaAD  - Cent China Normal Univ, Fac Artificial Intelligence Educ, Wuhan, Peoples R ChinaC3  - Henan UniversityC3  - Education University of Hong Kong (EdUHK)C3  - Central China Normal UniversityFU  - Postgraduate Education Reform Project of Henan Province
+FX  - No Statement Availabler No Statement Availabler No Statement Available
+PU  - WILEY
+PI  - HOBOKEN
+PA  - 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN  - 0007-1013
+SN  - 1467-8535
+J9  - BRIT J EDUC TECHNOL
+JI  - Br. J. Educ. Technol.
+DA  - NOV
+PY  - 2024
+VL  - 55
+IS  - 6
+SP  - 2574
+EP  - 2596
+DO  - 10.1111/bjet.13469
+C6  - MAY 2024
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001217111300001
+N1  - Times Cited in Web of Science Core Collection:  39
+Total Times Cited:  47
+Cited Reference Count:  91
+ER  -
+
+TY  - JOUR
+AU  - Cheah, YH
+AU  - Kim, J
+TI  - STEM teachers' perceptions, familiarity, and support needs for integrating generative artificial intelligence in K-12 education
+T2  - SCHOOL SCIENCE AND MATHEMATICS
+LA  - English
+KW  - generative artificial intelligence
+KW  - STEM teachers
+KW  - K-12 education
+KW  - perception
+KW  - familiarity
+KW  - support
+KW  - TECHNOLOGY
+AB  - We applied a mixed-method survey approach to explore STEM teachers' perceptions, familiarity, and the support needed for integrating generative artificial intelligence (GenAI) in K-12 education. The study collected 48 responses from Idaho, USA, predominantly from White, female teachers servicing in rural schools. We analyzed data using both descriptive and inferential statistics, along with thematic and content analysis. The findings revealed diverse perceptions among STEM teachers regarding the impact of GenAI on education, with an almost equal split between those who viewed GenAI positively and those who viewed it negatively. Similarly, teachers' familiarity with GenAI integration varied widely, with over half lacking user experience. A significant positive correlation was found between teachers' perceptions of GenAI and their familiarity with its integration. Despite these varied views, there was a strong consensus among teachers on the importance of equipping students with AI-related knowledge and skills. While professional development was identified as the most crucial support for GenAI integration, STEM teachers pointed to their own resistance and a lack of awareness among school leadership as major challenges to implementing GenAI-focused professional development. The study discussed the implications for developing support systems that can better facilitate STEM teachers' GenAI integration.
+AD  - Univ Idaho, Dept Curriculum & Instruction, 875 Perimeter Dr MS 3082, Moscow, ID 83844 USAAD  - Univ Idaho, Dept Leadership & Counseling, Moscow, ID 83843 USAC3  - University of IdahoC3  - University of IdahoPU  - WILEY
+PI  - HOBOKEN
+PA  - 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN  - 0036-6803
+SN  - 1949-8594
+J9  - SCHOOL SCI MATH
+JI  - Sch. Sci. Math.
+DA  - FEB
+PY  - 2026
+VL  - 126
+IS  - 1
+SP  - 44
+EP  - 59
+DO  - 10.1111/ssm.18334
+C6  - JAN 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001462099000001
+N1  - Times Cited in Web of Science Core Collection:  10
+Total Times Cited:  12
+Cited Reference Count:  67
+ER  -
+
+TY  - JOUR
+AU  - Leon, C
+AU  - Lipuma, J
+AU  - Oviedo-Torres, X
+TI  - Artificial intelligence in STEM education: a transdisciplinary framework for engagement and innovation
+T2  - FRONTIERS IN EDUCATION
+LA  - English
+KW  - AI-aided decision process
+KW  - collaboration
+KW  - ethics of artificial intelligence
+KW  - inquiry-based learning
+KW  - SDG4 quality education
+KW  - STEM education
+KW  - systems artificial intelligence
+KW  - transdisciplinary communication
+KW  - INTERRATER RELIABILITY
+AB  - Introduction: Artificial intelligence (AI) has reshaped STEM education by influencing instructional design, learner agency, and ethical frameworks. However, the integration of AI into educational ecosystems raises critical questions regarding pedagogical coherence, assessment reform, and algorithmic ethics. Methods: This study conducted a systematic review of 41 peer-reviewed publications to examine how AI has been integrated into STEM educational ecosystems. The review focused on peer-reviewed studies published between 2020 and 2025 that addressed AI applications in STEM education, transdisciplinary approaches to AI integration, and the ethical challenges inherent in AI-driven learning environments. A transdisciplinary communication (TDC) framework guided the synthesis of findings. The review followed PRISMA protocols for transparency and utilized N vivo, Excel and VOS viewer to support thematic coding and bibliometric mapping. Results : The analysis identified three emergent themes: (1) the evolving role of student agency in AI-enhanced learning, (2) shifts in assessment paradigms toward adaptive, AI mediated models, and (3) ethical tensions surrounding algorithmic transparency, equity, and automation in pedagogical design. Divergent disciplinary perspectives were noted, with some emphasizing efficiency and other prioritizing inclusive access and epistemic reflexivity. Discussion: Drawing on the Universal Design for Learning (UDL) framework and trustworthy AI principles, this review offers a critical lens on inclusivity and design ethics in AI-mediated learning environments. The results offer a conceptual foundation and a set of actionable strategies for institutions, educators, and policymakers seeking to implement AI technologies in ways that are ethically sound, inclusive, and informed by epistemic plurality in STEM education.
+AD  - New Jersey Inst Technol, Jordan Hu Coll Sci & Liberal Arts, Off Res & Dev, Newark, NJ 07102 USAAD  - New Jersey Inst Technol, Jordan Hu Coll Sci & Liberal Arts, Dept Humanities & Social Sci, Newark, NJ USAAD  - Univ Las Americas Ecuador, Fac Ciencias Econ & Adm, Quito, EcuadorC3  - New Jersey Institute of TechnologyC3  - New Jersey Institute of TechnologyFX  - The author(s) declare that no financial support was received for the research and/or publication of this article.
+PU  - FRONTIERS MEDIA SA
+PI  - LAUSANNE
+PA  - AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+SN  - 2504-284X
+J9  - FRONT EDUC
+JI  - Front. Educ.
+DA  - JUL 9
+PY  - 2025
+VL  - 10
+C7  - 1619888
+DO  - 10.3389/feduc.2025.1619888
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001534036200001
+N1  - Times Cited in Web of Science Core Collection:  7
+Total Times Cited:  9
+Cited Reference Count:  79
+ER  -
+
+TY  - JOUR
+AU  - Abualrob, MM
+TI  - Innovative teaching: How pre-service teachers use artificial intelligence to teach science to fourth graders
+T2  - CONTEMPORARY EDUCATIONAL TECHNOLOGY
+LA  - English
+KW  - artificial intelligence
+KW  - Copilot
+KW  - pre-service teachers
+KW  - science
+KW  - EDUCATION
+AB  - This study aims to uncover the prompts most frequently repeated by pre-service teachers when using the Copilot technique, as well as their reflections on its use in preparing and planning science lessons for fourth graders. The qualitative research methodology with an exploratory case-study design was conducted on a purposeful sample of 20 pre-service teachers. The sample was divided into four focus groups. Data was collected through document analysis of the outcomes from the pre-service teachers' artificial intelligence creations, their reflective journal entries, and the discussion that occurred during the four focus groups' interviews. The study's results revealed that the applications mostly used by pre-service teachers include lesson plans, instructional media, authentic assessment, tables, pictures, drawings, and instructional strategies. Six themes emerged from the reflective Journal and focus groups' interview analysis connected to the use of the Copilot method in teaching. These themes were the following: developing cognition of new ideas, attracting attention to things that never crossed their minds, saving time and effort, compatibility with students' needs, less human interaction, and dependency.
+AD  - Arab Amer Univ, Jenin, PalestineC3  - Arab American UniversityPU  - BASTAS PUBL LTD - UK
+PI  - London
+PA  - Bastas Headquarters, 71-75 Shelton St, Convent Garden, London, UNITED KINGDOM
+SN  - 1309-517X
+J9  - CONTEMP EDUC TECHNOL
+JI  - Contemp. Educ. Technol.
+DA  - JAN
+PY  - 2025
+VL  - 17
+IS  - 1
+C7  - ep547
+DO  - 10.30935/cedtech/15686
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001446653300019
+N1  - Times Cited in Web of Science Core Collection:  7
+Total Times Cited:  12
+Cited Reference Count:  48
+ER  -
+
+TY  - JOUR
+AU  - Ishmuradova, II
+AU  - Zhdanov, SP
+AU  - Kondrashev, S
+AU  - Erokhova, NS
+AU  - Grishnova, EE
+AU  - Volosova, NY
+TI  - Pre-service science teachers' perception on using generative artificial intelligence in science education
+T2  - CONTEMPORARY EDUCATIONAL TECHNOLOGY
+LA  - English
+KW  - generative artificial intelligence
+KW  - science education
+KW  - scale development
+KW  - pre-service teacher's perceptions
+AB  - The development of generative artificial intelligence (AI) has started a conversation on its possible uses and inherent difficulties in the field of education. It becomes essential to understand the perceptions of pre-service teachers about the integration of this technology into teaching practices as AI models including ChatGPT, Claude, and Gemini acquire popularity. This investigation sought to create a valid and trustworthy instrument for evaluating pre-service science teachers' opinions on the implementation of generative AI in educational settings related to science. This workwas undertaken within the faculty of education at Kazan Federal University. The total number of participants is 401 undergraduate students. The process of scale development encompassed expert evaluation for content validity, exploratory factor analysis, confirmatory factor analysis, and assessments of reliability. The resultant scale consisted of four dimensions: optimism and utility of AI in science education, readiness and openness to AI integration, AI's role in inclusivity and engagement, and concerns and skepticism about AI in science education. The scale demonstrated robust psychometric properties, evidenced by elevated reliability coefficients. Cluster analysis unveiled distinct profiles of pre-service teachers based on their responses, encompassing a spectrum from enthusiastic participants to skeptical disengaged individuals. This study provides a comprehensive instrument for evaluating pre- service teachers' perceptions, thereby informing teacher education programs and professional development initiatives regarding the responsible integration of AI. Recommendations entail the validation of the scale across varied contexts, the exploration of longitudinal changes, and the investigation of subject-specific applications of generative AI in science education.
+AD  - Kazan Volga Reg Fed Univ, Naberezhnye Chelny Inst, Naberezhnye Chelny, RussiaAD  - Natl Res Univ, Dept Philosophy, Polit Sci Sociol, Moscow Power Engn Inst, Moscow, RussiaAD  - Sechenov Univ, IM Sechenov First Moscow State Med Univ, Moscow, RussiaAD  - RUDN Univ, Peoples Friendship Univ Russia, Moscow, RussiaAD  - Bauman Moscow State Tech Univ, Moscow, RussiaAD  - Orenburg State Univ, Orenburg, RussiaC3  - Kazan Federal UniversityC3  - Moscow Power Engineering InstituteC3  - Sechenov First Moscow State Medical UniversityC3  - Peoples Friendship University of RussiaC3  - Bauman Moscow State Technical UniversityC3  - Orenburg State UniversityPU  - BASTAS PUBL LTD - UK
+PI  - London
+PA  - Bastas Headquarters, 71-75 Shelton St, Convent Garden, London, UNITED KINGDOM
+SN  - 1309-517X
+J9  - CONTEMP EDUC TECHNOL
+JI  - Contemp. Educ. Technol.
+DA  - MAR
+PY  - 2025
+VL  - 17
+IS  - 3
+C7  - ep579
+DO  - 10.30935/cedtech/16207
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001459672100001
+N1  - Times Cited in Web of Science Core Collection:  6
+Total Times Cited:  9
+Cited Reference Count:  54
+ER  -
+
+TY  - JOUR
+AU  - Lee, S
+AU  - Song, KS
+TI  - Teachers' and students' perceptions of AI-generated concept explanations: Implications for integrating generative AI in computer science education
+T2  - COMPUTERS AND EDUCATION: ARTIFICIAL INTELLIGENCE
+LA  - English
+KW  - Generative artificial intelligence(GAI)
+KW  - Elementary education
+KW  - Concept explanations
+KW  - Computer science education
+KW  - Perceptual differences
+KW  - KNOWLEDGE
+AB  - The educational application of Generative AI (GAI) has garnered significant interest, sparking discussions about the pedagogical value of GAI-generated content. This study investigates the perceived effectiveness of concept explanations produced by GAI compared to those created by human teachers, focusing on programming concepts of sequence, selection, and iteration. The research also explores teachers' and students' ability to discern the source of these explanations. Participants included 11 teachers and 70 sixth-grade students who were presented with concept explanations created or generated by teachers and ChatGPT. They were asked to evaluate the helpfulness of the explanations and identify their source. Results indicated that teachers found GAI-generated explanations more helpful for sequence and selection concepts, while preferring teacher-created explanations for iteration (chi 2(2, N = 11) = 10.062, p = .007, omega = .595). In contrast, students showed varying abilities to distinguish between AI-generated and teacher-created explanations across concepts, with significant differences observed (chi 2(2, N = 70) = 22.127, p < .001, omega = .399). Notably, students demonstrated difficulty in identifying the source of explanations for the iteration concept (chi 2(1, N = 70) = 8.45, p = .004, phi = .348). Qualitative analysis of open-ended responses revealed that teachers and students employed similar criteria for evaluating explanations but differed in their ability to discern the source. Teachers focused on pedagogical effectiveness, while students prioritized relatability and clarity. The findings highlight the importance of considering both teachers' and students' perspectives when integrating GAI into computer science education. The study proposes strategies for designing GAI-based explanations that cater to learners' needs and emphasizes the necessity of explicit AI literacy instruction. Limitations and future research directions are discussed, underlining the need for larger-scale studies and experimental designs that assess the impact of GAI on actual learning outcomes.
+AD  - Korea Natl Univ Educ, Dept Comp Educ, 28173 250,Taeseongtabyeon Ro, Cheongju, Chungcheongbuk, South KoreaC3  - Korea National University of EducationPU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-920X
+J9  - COMPUT EDUC-ARTIF IN
+JI  - Comput. Educ. Artif. Intell.
+DA  - DEC
+PY  - 2024
+VL  - 7
+C7  - 100283
+DO  - 10.1016/j.caeai.2024.100283
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001651596800018
+N1  - Times Cited in Web of Science Core Collection:  29
+Total Times Cited:  31
+Cited Reference Count:  42
+ER  -
+
+TY  - JOUR
+AU  - Boltsi, A
+AU  - Kalovrektis, K
+AU  - Xenakis, A
+AU  - Chatzimisios, P
+AU  - Chaikalis, C
+TI  - Digital Tools, Technologies, and Learning Methodologies for Education 4.0 Frameworks: A STEM Oriented Survey
+T2  - IEEE ACCESS
+LA  - English
+KW  - Education technologies
+KW  - 5G
+KW  - Industry 4.0
+KW  - IoT
+KW  - smart campus
+KW  - STEM
+KW  - ENGINEERING-EDUCATION
+KW  - REMOTE LAB
+KW  - 5G
+KW  - INTERNET
+KW  - IOT
+KW  - EXPERIMENTATION
+KW  - ARCHITECTURE
+KW  - SIMULATION
+KW  - LABVIEW
+KW  - DESIGN
+AB  - The correlation between learning and teaching technologies is multidimensional and complex, thus, the digital tools that can help students turning information into knowledge define the crucial role of pedagogical practice. Open access to hardware and software tools is a focal point for advancing learning. In sciences, lab-based experiments constitute a vital part of curricula that bridge the gap between theory and practice. Access to remote lab tools is possible by pairing simulators, emulators and actual equipment, located in various geographical locations. Under this premise, Education 4.0 defines a new learning framework aligned with the fourth industrial revolution digital requirements. These constitute smart sensors, Artificial Intelligence (AI) and Robotics. In this context, University graduates need to prepare themselves with complex problem solving and interdisciplinary problems. To this end, contemporary Science, Technology, Engineering and Mathematics (STEM) teaching practices should be present along the way. Digitally competent students need to learn from a modern and adjustable curriculum tailored to cover necessary skills related to Internet of Things (IoT). Therefore, the digitization of University campuses, including smart IoT, Information and Communication Technology (ICT) and Fifth Generation (5G) automation infrastructures is necessary. In this work, we carry out an extensive STEM oriented survey which highlights and categorizes all contemporary digital tools and technologies needed to support future graduates. Moreover, we focus on contemporary pedagogical and didactic approaches to support Education 4.0 skills. We match contemporary methods with lab types, expected learning outcomes and open software and hardware tools, as imposed by the Education 4.0 framework. Our scenarios mainly focus on University education and consider smart sensors, IoT, 5G technologies, which are the basic building components for students' digital competencies to meet Education 4.0 requirements.
+AD  - Univ Thessaly, Dept Digital Syst, Geopolis Campus, Larisa 41500, GreeceAD  - Int Hellenic Univ, Dept Informat & Elect Engn, Thessaloniki 57001, GreeceC3  - University of ThessalyC3  - International Hellenic UniversityPU  - IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI  - PISCATAWAY
+PA  - 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN  - 2169-3536
+J9  - IEEE ACCESS
+JI  - IEEE Access
+PY  - 2024
+VL  - 12
+SP  - 12883
+EP  - 12901
+DO  - 10.1109/ACCESS.2024.3355282
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001151703600001
+N1  - Times Cited in Web of Science Core Collection:  26
+Total Times Cited:  29
+Cited Reference Count:  143
+ER  -
+
+TY  - JOUR
+AU  - Cohn, C
+AU  - Snyder, C
+AU  - Fonteles, JH
+AU  - Ashwin, TS
+AU  - Montenegro, J
+AU  - Biswas, G
+TI  - A multimodal approach to support teacher, researcher and AI collaboration in STEM plus C learning environments
+T2  - BRITISH JOURNAL OF EDUCATIONAL TECHNOLOGY
+LA  - English
+KW  - human-AI collaboration
+KW  - K12 education
+KW  - MMLA
+KW  - multimodal learning analytics
+KW  - STEM plus C learning
+KW  - teacher supports
+KW  - timeline dashboard
+KW  - COMPUTATIONAL THINKING
+KW  - CIRCUMPLEX MODEL
+KW  - K-12
+AB  - Recent advances in generative artificial intelligence (AI) and multimodal learning analytics (MMLA) have allowed for new and creative ways of leveraging AI to support K12 students' collaborative learning in STEM+C domains. To date, there is little evidence of AI methods supporting students' collaboration in complex, open-ended environments. AI systems are known to underperform humans in (1) interpreting students' emotions in learning contexts, (2) grasping the nuances of social interactions and (3) understanding domain-specific information that was not well-represented in the training data. As such, combined human and AI (ie, hybrid) approaches are needed to overcome the current limitations of AI sys-tems. In this paper, we take a first step towards investigating how a human-AI collaboration between teachers and researchers using an AI-generated mul-timodal timeline can guide and support teachers' feed-back while addressing students' STEM+C difficulties as they work collaboratively to build computational models and solve problems. In doing so, we present a framework characterizing the human component of our human-AI partnership as a collaboration between teachers and researchers. To evaluate our approach, we present our timeline to a high school teacher and discuss the key insights gleaned from our dis-cussions. Our case study analysis reveals the effectiveness of an iterative approach to using human-AI collaboration to address students' STEM+C chal-lenges: the teacher can use the AI-generated time-line to guide formative feedback for students, and the researchers can leverage the teacher's feedback to help improve the multimodal timeline. Additionally, we characterize our findings with respect to two events of interest to the teacher: (1) when the students cross a difficulty threshold, and (2) the point of intervention, that is, when the teacher (or system) should intervene to provide effective feedback. It is important to note that the teacher explained that there should be a lag between (1) and (2) to give students a chance to re-solve their own difficulties. Typically, such a lag is not implemented in computer-based learning environ-ments that provide feedback.
+AD  - Vanderbilt Univ, Inst Software Integrated Syst, Sch Engn, Dept Comp Sci, Nashville, TN USAAD  - Martin Luther King Jr Acad Magnet High Sch Career, Nashville, TN USAC3  - Vanderbilt UniversityFU  - National Science Foundation [IIS-2327708, DRL-2112635]
+FX  - National Science Foundation, Grant/Award Number: IIS-2327708 and DRL-2112635
+PU  - WILEY
+PI  - HOBOKEN
+PA  - 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN  - 0007-1013
+SN  - 1467-8535
+J9  - BRIT J EDUC TECHNOL
+JI  - Br. J. Educ. Technol.
+DA  - MAR
+PY  - 2025
+VL  - 56
+IS  - 2
+SP  - 595
+EP  - 620
+DO  - 10.1111/bjet.13518
+C6  - SEP 2024
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001315132900001
+N1  - Times Cited in Web of Science Core Collection:  24
+Total Times Cited:  26
+Cited Reference Count:  72
+ER  -
+
+TY  - JOUR
+AU  - Li, PH
+AU  - Lee, HY
+AU  - Lin, CJ
+AU  - Wang, WS
+AU  - Huang, YM
+TI  - InquiryGPT: Augmenting ChatGPT for Enhancing Inquiry-Based Learning in STEM Education
+T2  - JOURNAL OF EDUCATIONAL COMPUTING RESEARCH
+LA  - English
+KW  - STEM education
+KW  - inquiry-based learning
+KW  - ChatGPT
+KW  - higher order thinking skills
+KW  - knowledge construction
+KW  - technology acceptance model (TAM)
+KW  - ACCEPTANCE MODEL TAM
+KW  - TECHNOLOGY
+KW  - TEACHER
+AB  - The core purpose of integrating inquiry-based learning strategies into STEM activities is to create a challenging learning environment that stimulates students' active learning, thereby effectively enhancing their interest in learning, thinking skills, and practical application abilities. To achieve these goals, developing more technology-assisted tools and platforms to improve teaching efficiency and enrich the learning experience becomes crucial. Therefore, this research developed InquiryGPT, which guides students through the POEE inquiry process by imposing limitations, facilitating dialogue, and providing feedback, while avoiding over-reliance on ChatGPT. This promotes the cultivation of higher-order thinking skills through interactions with InquiryGPT, thereby enhancing students' knowledge construction and understanding. This study, based on the Technology Acceptance Model (TAM), examined the effectiveness of InquiryGPT. The results showed no significant difference between InquiryGPT and ChatGPT in terms of perceived usefulness and perceived ease of use. Additionally, through analysis of covariance (ANCOVA), the study further analyzed the impact of InquiryGPT on students' higher-order thinking skills and learning scores, proving that it significantly enhances students' creativity, problem-solving abilities, critical thinking, and knowledge construction.
+AD  - Natl Cheng Kung Univ, Tainan, TaiwanAD  - Natl Cheng Kung Univ, Dept Engn Sci, 1 Univ Rd, Tainan 701, TaiwanC3  - National Cheng Kung UniversityC3  - National Cheng Kung UniversityFU  - National Science and Technology Council, Taiwan, R.O.C. [NSTC 110-2511-H-006-012 -MY3, NSTC 112-2410-H-006 -053 -MY3]
+FX  - The author(s) disclosed receipt of the following financial support for the research, authorship, and/or publication of this article: This research is supported by the National Science and Technology Council, Taiwan, R.O.C. under grant Nos. NSTC 110-2511-H-006-012 -MY3; NSTC 112-2410-H-006 -053 -MY3.
+PU  - SAGE PUBLICATIONS INC
+PI  - THOUSAND OAKS
+PA  - 2455 TELLER RD, THOUSAND OAKS, CA 91320 USA
+SN  - 0735-6331
+SN  - 1541-4140
+J9  - J EDUC COMPUT RES
+JI  - J. Educ. Comput. Res.
+DA  - JAN
+PY  - 2025
+VL  - 62
+IS  - 8
+SP  - 2157
+EP  - 2186
+DO  - 10.1177/07356331241289824
+C6  - OCT 2024
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001328938000001
+N1  - Times Cited in Web of Science Core Collection:  23
+Total Times Cited:  24
+Cited Reference Count:  73
+ER  -
+
+TY  - JOUR
+AU  - Ramnarain, U
+AU  - Ogegbo, AA
+AU  - Penn, M
+AU  - Ojetunde, S
+AU  - Mdlalose, N
+TI  - Pre-Service Science Teachers' Intention to use Generative Artificial Intelligence in Inquiry-Based Teaching
+T2  - JOURNAL OF SCIENCE EDUCATION AND TECHNOLOGY
+LA  - English
+KW  - Artificial intelligence
+KW  - Inquiry-based science teaching
+KW  - Pre-service teachers
+KW  - Theory of Planned Behavior
+KW  - BEHAVIOR
+KW  - SCHOOLS
+AB  - This research investigated pre-service science teachers' intention to use generative artificial intelligence (AI) in inquiry-based teaching using Azjen's Theory of Planned Behavior. Quantitative data were collected by means of a survey that was administered to pre-service teachers enrolled for an undergraduate teacher education degree at a South African public university. Thereafter, through interviews, the study investigated how the pre-service teachers explained their intentions to use AI in inquiry-based teaching. The survey results showed that pre-service teachers' AI literacy, subjective norm, attitude to the use of AI, perceived behavioral control, and perceived usefulness have significant effects on their intention to use AI for inquiry-based teaching. However, pre-service teachers' concern about generative AI and their perceived skill readiness had no significant effect on their intention to use AI. The findings of the interviews that were presented as themes provided some corroboration of the results of the survey. In exploiting the use of AI to drive inquiry-based teaching, the findings of this study provide some insight into possible enablers and inhibitors in the use of AI for inquiry in the classroom. From a practical perspective, these findings could inform teacher educators on issues they may engage pre-service science teachers when discussing the uses of AI.
+AD  - Univ Johannesburg, Fac Educ, B Ring 301,Kingsway Ave,Auckland Pk, ZA-2006 Johannesburg, South AfricaC3  - University of JohannesburgFU  - University of Johannesburg
+FX  - Open access funding provided by University of Johannesburg.
+PU  - SPRINGER
+PI  - DORDRECHT
+PA  - VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN  - 1059-0145
+SN  - 1573-1839
+J9  - J SCI EDUC TECHNOL
+JI  - J. Sci. Educ. Technol.
+DA  - DEC
+PY  - 2025
+VL  - 34
+IS  - 6
+SP  - 1272
+EP  - 1285
+DO  - 10.1007/s10956-024-10159-z
+C6  - SEP 2024
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:001376233500001
+N1  - Times Cited in Web of Science Core Collection:  23
+Total Times Cited:  28
+Cited Reference Count:  52
+ER  -
+
+TY  - JOUR
+AU  - Jeong, H
+AU  - Hmelo-Silver, CE
+AU  - Jo, K
+TI  - Ten years of Computer-Supported Collaborative Learning: A meta-analysis of CSCL in STEM education during 2005-2014
+T2  - EDUCATIONAL RESEARCH REVIEW
+LA  - English
+KW  - Computer-supported collaborative learning (CSCL)
+KW  - meta-Analysis
+KW  - Collaborative technology
+KW  - Pedagogy
+KW  - Domains
+KW  - Educational levels
+KW  - FACE-TO-FACE
+KW  - KNOWLEDGE ACQUISITION
+KW  - PUBLICATION BIAS
+KW  - STUDENTS
+KW  - ENVIRONMENTS
+KW  - TECHNOLOGY
+KW  - ACHIEVEMENT
+KW  - SIMULATION
+KW  - SCIENCE
+KW  - SCRIPTS
+AB  - The goal of this paper is to report on a meta-analysis about the effects of Computer-Supported Collaborative Learning (CSCL) in STEM education. The analysis is based on 316 outcomes from 143 studies that examined the effects of CSCL published between 2005 and 2014. Our analysis showed that the overall effect size of STEM CSCL was 0.51, a moderate but notable effect size in educational research. The effect was greatest on process outcomes, followed by knowledge outcomes, and affective outcomes. The sizes of the effects were moderated by types of technology and pedagogy, educational levels of learners, and learning domains. Moderators further interacted so that effects of technology and pedagogy varied depending on the modes of collaboration, learners' educational levels, and domains of learning. The current study demonstrates the overall advantage of CSCL in STEM education and highlights a need to understand how these variables may interact to contribute to overall CSCL effectiveness.
+AD  - Hallym Univ, Chunchon, South KoreaAD  - Indiana Univ, Bloomington, IN USAAD  - Korea Univ, Seoul, South KoreaC3  - Hallym UniversityC3  - Indiana University SystemC3  - Indiana University BloomingtonC3  - Korea UniversityFU  - US National Science Foundation [1249492]; National Research Foundation of Korea [NRF-2016R1D1A1B03935697]; Division Of Research On Learning; Direct For Education and Human Resources [1249492] Funding Source: National Science Foundation
+FX  - This work was supported by the US National Science Foundation [Grant No 1249492, 2012]; and the National Research Foundation of Korea [Grant No NRF-2016R1D1A1B03935697, 2016]. We thank MyeongHo Shin and Andrew Walker for their contribution and feedback on an earlier phase of the work. We also thank the efforts of those how have involve in earlier phase of the project. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the funding agencies.
+PU  - ELSEVIER SCI LTD
+PI  - London
+PA  - 125 London Wall, London, ENGLAND
+SN  - 1747-938X
+SN  - 1878-0385
+J9  - EDUC RES REV-NETH
+JI  - Educ. Res. Rev.
+DA  - NOV
+PY  - 2019
+VL  - 28
+C7  - 100284
+DO  - 10.1016/j.edurev.2019.100284
+WE  - Social Science Citation Index (SSCI)AN  - WOS:000501656900005
+N1  - Times Cited in Web of Science Core Collection:  210
+Total Times Cited:  250
+Cited Reference Count:  72
+ER  -
+
+TY  - JOUR
+AU  - Al Darayseh, A
+AU  - Mersin, N
+TI  - Integrating generative AI into STEM education: Insights from science and mathematics teachers
+T2  - INTERNATIONAL ELECTRONIC JOURNAL OF MATHEMATICS EDUCATION
+LA  - English
+KW  - artificial intelligence
+KW  - STEM teachers
+KW  - technology acceptance model
+KW  - self-efficacy
+KW  - anxiety and stress
+KW  - OF-FIT INDEXES
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - TECHNOLOGY
+KW  - ACCEPTANCE
+KW  - PRESERVICE
+KW  - ADOPTION
+KW  - MODEL
+AB  - This study investigates the perceptions of STEM teachers regarding the integration of generative artificial intelligence (AI) applications into classroom settings, using the extended Technology Acceptance Model (TAM) as the framework. The study examines self-efficacy, anxiety, perceived ease of use, expected benefits, attitudes, and behavioral intentions toward AI applications. Data was collected from 448 mathematics and science teachers across various Turkish provinces through an online survey. Results revealed a generally positive attitude toward AI, with male teachers exhibiting higher self-efficacy and perceived ease of use compared to female teachers. However, no significant differences were found across other TAM dimensions, such as stress, anxiety, and expected benefits, based on gender, age, or teaching experience. These findings suggest that while STEM teachers are generally open to AI adoption, targeted interventions are needed to address gender disparities and improve ease of use.
+AD  - Emirates Coll Adv Educ, Abu Dhabi, U Arab EmiratesAD  - Istanbul Medeniyet Univ, Istanbul, TurkiyeC3  - Istanbul Medeniyet UniversityPU  - MODESTUM LTD
+PI  - LONDON
+PA  - STE 124 CHALLENGE HOUSE 616 MITCHAM RD, CROYDON, LONDON, CRO 3AA, ENGLAND
+SN  - 1306-3030
+J9  - INT ELEC J MATH EDUC
+JI  - Int. Electronic J. Math. Educ.
+DA  - AUG
+PY  - 2025
+VL  - 20
+IS  - 3
+C7  - em0832
+DO  - 10.29333/iejme/16232
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001521392200003
+N1  - Times Cited in Web of Science Core Collection:  5
+Total Times Cited:  9
+Cited Reference Count:  55
+ER  -
+
+TY  - JOUR
+AU  - Lin, CJ
+AU  - Wang, WS
+AU  - Lee, HY
+AU  - Li, PH
+AU  - Huang, YM
+AU  - Wu, TT
+TI  - Advancing self-directed learning in STEM education: integrating GPT-based learning aid with multimodal learning analytics
+T2  - JOURNAL OF RESEARCH ON TECHNOLOGY IN EDUCATION
+LA  - English
+KW  - Precision education
+KW  - multimodal learning analytics
+KW  - generative AI learning aid
+KW  - STEM education
+KW  - self-directed learning
+KW  - PRECISION EDUCATION
+AB  - Precision education employs technology to diagnose learning processes and provide adaptive feedback tailored to individual needs. This study explores the impact of generative AI as a learning aid to enhance self-directed learning (SDL) in STEM education. In a four-week randomized controlled trial with 72 university students, a GPT-based learning aid was compared to a traditional FAQ tool. The GPT-based aid, powered by large language models (LLMs), offered personalized feedback, while the FAQ tool provided static responses. Results showed the experimental group outperformed the control group in learning performance and SDL abilities. Multimodal learning analytics (MMLA) revealed richer self-assessment, reflective thinking, and interactive behaviors among GPT-aid users, highlighting the transformative potential of generative AI in advancing personalized learning and SDL in STEM.
+AD  - Natl Cheng Kung Univ, Dept Engn Sci, 1 Univ Rd, Tainan 701, TaiwanAD  - Natl Yunlin Univ Sci & Technol, Touliu, TaiwanC3  - National Cheng Kung UniversityC3  - National Yunlin University Science & TechnologyFU  - National Science and Technology Council, Taiwan, R.O.C. [NSTC 112-2410-H-006-053-MY3, NSTC 113-2410-H-006-125-MY3, NSTC 113-2410-H-006-089-MY3, NSTC 113-2410-H-224-036-MY3, NSTC 111-2628-H-224-001-MY3]
+FX  - This research is supported by the National Science and Technology Council, Taiwan, R.O.C. under grant Nos. NSTC 112-2410-H-006-053-MY3, NSTC 113-2410-H-006-125-MY3, NSTC 113-2410-H-006-089-MY3, NSTC 113-2410-H-224-036-MY3, and NSTC 111-2628-H-224-001-MY3.
+PU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 1539-1523
+SN  - 1945-0818
+J9  - J RES TECHNOL EDUC
+JI  - J. Res. Technol. Educ.
+DA  - 2025 MAY 12
+PY  - 2025
+DO  - 10.1080/15391523.2025.2504358
+C6  - MAY 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001490712500001
+N1  - Times Cited in Web of Science Core Collection:  5
+Total Times Cited:  5
+Cited Reference Count:  54
+ER  -
+
+TY  - JOUR
+AU  - Huang, J
+AU  - Zhong, YH
+AU  - Chen, X
+TI  - Adaptive and personalized learning in STEM education using high-performance computing and artificial intelligence
+T2  - JOURNAL OF SUPERCOMPUTING
+LA  - English
+KW  - Science
+KW  - Technology
+KW  - Engineering
+KW  - And Mathematics (STEM)
+KW  - Graph Neural Networks (GNNs)
+KW  - Reinforcement Learning (RL)
+KW  - High-performance computing (HPC)
+AB  - Machine Learning adoption proves successful in educational methodology development for creating tailored learning systems that enhance Science, Technology, Engineering, and Mathematics (STEM) education for students with diverse characteristics. Standard educational institutions encounter difficulties in method adaptation because student populations demonstrate varied skill levels and learning approaches. This research develops an adaptive learning framework that leverages Transformer-Based Models, Graph Neural Networks (GNNs), and Reinforcement Learning (RL) under high-performance computing (HPC) infrastructure to optimize STEM education personalization. The system utilizes a dataset of 12,000 student interaction records, comprising features such as quiz scores, assignment submissions, time spent on learning platforms, and activity logs, to dynamically modify educational content and pathways in real time. HPC resources are efficiently utilized for both model training and inference. Experimental results show that HPC-enhanced Transformer models (BERT, GPT, and T5) effectively predict student learning needs with RMSE values of 0.412, 0.398, and 0.405, MAE values of 0.328, 0.315, and 0.322, and R2 scores of 0.87, 0.89, and 0.88, respectively. GNN-based recommendation models (GCN and GAT) achieved over 85.6% and 87.3% accuracy, with content relevance scores exceeding 82.1% and 84.5%, and student satisfaction levels of 80.3% and 82.7%. HPC-enhanced RL approaches (DQN and PPO) demonstrated improved engagement through completion rates of 72.4% and 76.8% and learning outcome improvements of 14.2% and 18.7%. Overall, the proposed framework capitalizes on supercomputing to deliver real-time adaptive learning, significantly enhancing student engagement, efficiency, and retention in STEM education.
+AD  - Ganzhou Vocat & Tech Coll, Dept Publ Fdn, Ganzhou 341000, Jiangxi, Peoples R ChinaAD  - Ganzhou Vocat & Tech Coll, Sch Marxism, Ganzhou 341000, Jiangxi, Peoples R ChinaAD  - Gannan Normal Univ, Sch Foreign Languages, Ganzhou 341000, Jiangxi, Peoples R ChinaC3  - Gannan Normal UniversityPU  - SPRINGER
+PI  - DORDRECHT
+PA  - VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN  - 0920-8542
+SN  - 1573-0484
+J9  - J SUPERCOMPUT
+JI  - J. Supercomput.
+DA  - JUN 6
+PY  - 2025
+VL  - 81
+IS  - 8
+C7  - 981
+DO  - 10.1007/s11227-025-07481-7
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001503404600004
+N1  - Times Cited in Web of Science Core Collection:  4
+Total Times Cited:  4
+Cited Reference Count:  46
+ER  -
+
+TY  - JOUR
+AU  - Kim, J
+AU  - Wargo, E
+TI  - Empowering educational leaders for AI integration in rural STEM education: Challenges and strategies
+T2  - FRONTIERS IN EDUCATION
+LA  - English
+KW  - artificial intelligence (AI) integration
+KW  - rural STEM education
+KW  - educational leadership
+KW  - professional development
+KW  - technology challenges
+KW  - mixed methods
+KW  - TECHNOLOGY
+AB  - This study explored the role of educational leaders in integrating artificial intelligence (AI) into rural K-12 STEM education. The research focused on the perceptions, strategies, and barriers that educational leaders face in navigating AI integration, particularly in the unique context of rural schools. Drawing on survey and focus group data from rural school leaders, this study examined how rural educational administrators perceive AI's potential and the challenges associated with its adoption. It provided insights into leadership strategies for addressing infrastructural limitations, fostering professional development, and ensuring equitable AI adoption. Ultimately, this research aimed to empower rural educational leaders to harness AI technologies to enhance STEM education.
+AD  - Univ Idaho, Dept Leadership & Counseling, Moscow, ID 83844 USAAD  - Univ Idaho, Dept Leadership & Counseling, Coeur Dalene, ID USAC3  - University of IdahoC3  - University of IdahoFU  - Institute for Measurement Methodology in Rural STEM Education (IMMERSE); NSF-funded Institute in Research Methods [2126060]
+FX  - The author(s) declare that financial support was received for the research and/or publication of this article. This research was supported by the Institute for Measurement Methodology in Rural STEM Education (IMMERSE), an NSF-funded Institute in Research Methods (Grant # 2126060).
+PU  - FRONTIERS MEDIA SA
+PI  - LAUSANNE
+PA  - AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+SN  - 2504-284X
+J9  - FRONT EDUC
+JI  - Front. Educ.
+DA  - APR 24
+PY  - 2025
+VL  - 10
+C7  - 1567698
+DO  - 10.3389/feduc.2025.1567698
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001485823100001
+N1  - Times Cited in Web of Science Core Collection:  4
+Total Times Cited:  9
+Cited Reference Count:  48
+ER  -
+
+TY  - JOUR
+AU  - Marquez-Carpintero, L
+AU  - Viejo, D
+AU  - Cazorla, M
+TI  - Enhancing Engineering and STEM Education With Vision and Multimodal Large Language Models to Predict Student Attention
+T2  - IEEE ACCESS
+LA  - English
+KW  - Computational modeling
+KW  - Visualization
+KW  - Accuracy
+KW  - Data models
+KW  - Few shot learning
+KW  - Computational efficiency
+KW  - STEM
+KW  - Real-time systems
+KW  - Predictive models
+KW  - Feature extraction
+KW  - Attention prediction
+KW  - engineering education
+KW  - few-shot learning
+KW  - large language models
+KW  - student engagement
+KW  - EMOTION RECOGNITION
+KW  - MENTAL-HEALTH
+AB  - Generative Artificial Intelligence (AI) and Large Language Models (LLMs), including Visual Language Models (VLMs) and Multimodal LLMs (MLLMs), have shown transformative potential in education. These technologies address persistent challenges in fostering classroom engagement and interaction. Our study highlights the efficacy of these models in detecting students' attention levels and emotional states, equipping educators with actionable insights to optimize instructional delivery. However, widespread adoption is hindered by significant barriers such as high computational demands and the limited availability of high-quality datasets. To overcome these challenges, this research proposes the integration of MLLMs with Few-Shot Learning techniques, offering a resource-efficient framework to enable their practical implementation in educational contexts. This study focuses on the application of VLMs and MLLMs to predict student attention in science, technology, engineering and mathematics (STEM) education, evaluating the effectiveness of Few-Shot Training compared to traditional AI methodologies. The research is structured into two phases: the first phase optimizes image frequency and computational costs using MLLMs, while the second phase trains VLMs on classroom data to identify visual cues, including gaze direction and head movement. The results demonstrate that VLMs combined with Few-Shot Learning significantly outperform traditional models in capturing nuanced visual data, allowing for pedagogical adjustments comparable to those made through human labeling. These findings underline the transformative potential of VLMs and MLLMs in education, particularly in resource-constrained environments. Few-Shot Learning emerges as a practical and effective approach for leveraging small datasets to enhance student engagement and instructional quality.
+AD  - Univ Alicante, Inst Comp Res, Alicante 03080, SpainC3  - Universitat d'AlacantFU  - Generalitat Valenciana (Spain), Department of Conselleria de Innovacion, Universidades, Ciencia y Sociedad Digital [CIPROM/2021/17]
+FX  - This work was supported in part by the Generalitat Valenciana (Spain), Department of Conselleria de Innovacion, Universidades, Ciencia y Sociedad Digital under Grant CIPROM/2021/17.
+PU  - IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI  - PISCATAWAY
+PA  - 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN  - 2169-3536
+J9  - IEEE ACCESS
+JI  - IEEE Access
+PY  - 2025
+VL  - 13
+SP  - 114681
+EP  - 114695
+DO  - 10.1109/ACCESS.2025.3584025
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001542490100016
+N1  - Times Cited in Web of Science Core Collection:  4
+Total Times Cited:  4
+Cited Reference Count:  32
+ER  -
+
+TY  - CPAPER
+AU  - Wang, KD
+AU  - Wu, ZY
+AU  - Tufts, L 
+AU  - Wieman, C
+AU  - Salehi, S
+AU  - Haber, N
+A1  - IEEE
+TI  - Scaffold or Crutch? Examining College Students' Use and Views of Generative AI Tools for STEM Education
+T2  - 2025 IEEE GLOBAL ENGINEERING EDUCATION CONFERENCE, EDUCON
+LA  - English
+CP  - 16th Global Engineering Education Conference-EDUCON-Annual
+KW  - Generative AI
+KW  - Educational Technology
+KW  - STEM Education
+KW  - Higher Education
+KW  - Problem Solving
+KW  - COMPUTER
+AB  - Developing problem-solving competency is central to Science, Technology, Engineering, and Mathematics (STEM) education, yet translating this priority into effective approaches to problem-solving instruction and assessment has been a significant challenge. The recent proliferation of generative artificial intelligence (genAI) tools like ChatGPT in higher education introduces new considerations: how to define problem-solving competency in a genAI era, and how these tools can help or hinder students' development of STEM problem-solving competency. Our research takes steps in examining these considerations by studying how and why college students are currently using genAI tools in their STEM coursework, with a specific focus on how they employ these tools to support their problem-solving. We conducted an online survey of 40 STEM college students from diverse institutions across the US. In addition, we surveyed 28 STEM faculty to understand instructor views on effective and ineffective genAI tool use in STEM courses and their guidance for students. Our findings reveal high adoption rates and diverse applications of genAI tools among STEM students. The most common use cases of genAI tools in STEM coursework include finding explanations, exploring related topics, summarizing readings, and helping with problem-set questions. The primary motivation for using genAI tools in STEM coursework was to save time. Moreover, we found that over half of the student participants reported simply inputting a problem for AI to generate solutions, potentially bypassing their own problem-solving processes. These findings indicate that despite high adoption rates, students' current approaches to utilizing genAI tools often fall short in enhancing their own STEM problem-solving competencies. The study also explored students' and STEM instructors' perceptions of the benefits and risks associated with using genAI tools in STEM education. Our findings provide insights into how to guide students on appropriate genAI use in STEM courses and how to design genAI-based tools to foster students' problem-solving competency.
+AD  - Stanford Univ, Grad Sch Educ, Stanford, CA 94305 USAAD  - Stanford Univ, Dept Phys, Stanford, CA 94305 USAAD  - Stanford Univ, Dept Mech Engn, Stanford, CA 94305 USAC3  - Stanford UniversityC3  - Stanford UniversityC3  - Stanford UniversityPU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 2165-9559
+SN  - 979-8-3315-3950-4
+SN  - 979-8-3315-3949-8
+J9  - IEEE GLOB ENG EDUC C
+PY  - 2025
+DO  - 10.1109/EDUCON62633.2025.11016406
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001533112700115
+N1  - Times Cited in Web of Science Core Collection:  4
+Total Times Cited:  7
+Cited Reference Count:  48
+ER  -
+
+TY  - JOUR
+AU  - Kim, NJ
+AU  - Kim, MK
+TI  - Teacher's Perceptions of Using an Artificial Intelligence-Based Educational Tool for Scientific Writing
+T2  - FRONTIERS IN EDUCATION
+LA  - English
+KW  - artificial intelligence
+KW  - learning support
+KW  - scaffolding
+KW  - scientific writing
+KW  - teacher's perception
+KW  - TECHNOLOGY INTEGRATION
+KW  - AI
+AB  - Efforts have constantly been made to incorporate AI into teaching and learning; however, the successful implementation of new instructional technologies is closely related to the attitudes of the teachers who lead the lesson. Teachers' perceptions of AI utilization have only been investigated by only few scholars due an overall lack of experience of teachers regarding how AI can be utilized in the classroom as well as no specific idea of what AI-adopted tools would be like. This study investigated how teachers perceived an AI-enhanced scaffolding system developed to support students' scientific writing for STEM education. Results revealed that most STEM teachers positively experienced AI as a source for superior scaffolding. On the other hand, they also raised the possibility of several issues caused by using AI such as the change in the role played by the teachers in the classroom and the transparency of the decisions made by the AI system. These results can be used as a foundation for which to create guidelines for the future integration of AI with STEM education in schools, since it reports teachers' experiences utilizing the system and various considerations regarding its implementation.
+AD  - Univ Miami, Dept Teaching & Learning, Coral Gables, FL 33124 USAAD  - Georgia State Univ, Dept Learning Sci, Atlanta, GA 30303 USAC3  - University of MiamiC3  - University System of GeorgiaC3  - Georgia State UniversityPU  - FRONTIERS MEDIA SA
+PI  - LAUSANNE
+PA  - AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+SN  - 2504-284X
+J9  - FRONT EDUC
+JI  - Front. Educ.
+DA  - MAR 29
+PY  - 2022
+VL  - 7
+C7  - 755914
+DO  - 10.3389/feduc.2022.755914
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000787284900001
+N1  - Times Cited in Web of Science Core Collection:  105
+Total Times Cited:  166
+Cited Reference Count:  91
+ER  -
+
+TY  - JOUR
+AU  - Stuikys, V
+AU  - Burbaite, R
+AU  - Binkis, M
+AU  - Ziberkas, G
+TI  - Developing Problem-Solving Skills to Support Sustainability in STEM Education Using Generative AI Tools
+T2  - SUSTAINABILITY
+LA  - English
+KW  - design-based STEM education
+KW  - STEM skills
+KW  - multi-stage modelling
+KW  - Generative AI tools
+KW  - prompt engineering
+AB  - This paper presents a novel, multi-stage modelling approach for integrating Generative AI (GenAI) tools into design-based STEM education, promoting sustainability and 21st-century problem-solving skills. The proposed methodology includes (i) a conceptual model that defines structural aspects of the domain at a high abstraction level; (ii) a contextual model for defining the internal context; (iii) a GenAI-based model for solving the STEM task, which consists of a generic model for integrating GenAI tools into STEM-driven education and a process model, presenting learning/design processes using those tools. A case study involving the design of an autonomous folkrace robot illustrates the implementation of the approach. Based on Likert-scale evaluations, quantitative results demonstrate a significant impact of GenAI tools in enhancing critical thinking, conceptual understanding, creativity, and engineering practices, particularly during the prototyping and testing phases. This paper concludes that the structured integration of GenAI tools supports personalized, inquiry-based, and sustainable STEM education, while also raising new challenges in prompt engineering and ethical use. This approach provides educators with a systematic pathway for leveraging AI to develop STEM-based skills essential for future sustainable development.
+AD  - Kaunas Univ Technol, Fac Informat, LT-44249 Kaunas, LithuaniaC3  - Kaunas University of TechnologyPU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2071-1050
+J9  - SUSTAINABILITY-BASEL
+JI  - Sustainability
+DA  - JUL 30
+PY  - 2025
+VL  - 17
+IS  - 15
+C7  - 6935
+DO  - 10.3390/su17156935
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:001549724600001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  3
+Cited Reference Count:  51
+ER  -
+
+TY  - JOUR
+AU  - Hao, YJ
+AU  - Liu, YS
+AU  - Liu, B
+AU  - Amarantidis, G
+AU  - Ghannam, R
+TI  - Integrating AI in Engineering Education: A Comprehensive Review and Student-Informed Module Design for UK Students
+T2  - IEEE TRANSACTIONS ON EDUCATION
+LA  - English
+KW  - Artificial intelligence
+KW  - Education
+KW  - Systematic literature review
+KW  - Engineering students
+KW  - Surveys
+KW  - Training
+KW  - Scholarships
+KW  - Programming profession
+KW  - Market research
+KW  - Machine learning
+KW  - Artificial intelligence (AI)
+KW  - engineering education
+KW  - machine learning (ML)
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - THINKING
+AB  - Contribution: The integration of artificial intelligence (AI) in engineering higher education is becoming increasingly important nowadays. This article contributes to the Scholarship of Integration by providing a comprehensive review of current research on AI integration in engineering higher education and presenting a pilot AI introductory module designed to teach engineering students AI fundamentals. Background: With the rapid development of AI, it is crucial to integrate AI into engineering curricula to prepare students for the workforce. However, there is a lack of comprehensive research on the strategies to integrate AI into engineering higher education. Research Questions (RQs): This article addresses the following RQs: What is the current state of AI integration in engineering higher education? What are the key considerations for integrating AI education into undergraduate engineering programs? What are the challenges and lessons learned when delivering an AI module to undergraduate students majoring in electronics? Methodology: A comprehensive review was conducted to identify current research on pedagogical methods for integrating AI in engineering curricula. A pilot AI introductory module was also developed and implemented based on this comprehensive review. To customize module design for U.K. students, data was collected from a program review of 29 universities in the U.K. to understand the platforms used to deliver these programs. Finally, surveys were used to evaluate the impact of this module and to identify any challenges and lessons learned. Findings: Our comprehensive review revealed a lack of comprehensive research on AI integration in engineering higher education. The program review results showed that 29 universities in the U.K. offer AI and engineering-related knowledge in the same curriculum, among which London leads the trend. Following the review, an AI module was developed and delivered to 150 U.K. first-year electronics and electrical engineering students. The module was evaluated via entry and exit surveys that were completed by 114 and 104 students, respectively. The results suggested that the pilot AI module aids in teaching AI fundamentals to undergraduate engineering students, with 97% of students agreeing that the module can increase their future job competencies. The review and developed module can serve as valuable references for introducing AI into existing engineering programs at the undergraduate level.
+AD  - Univ Glasgow, James Watt Sch Engn, Glasgow City G12 8QQ, ScotlandAD  - Sun Yat Sen Univ, Sch Elect & Commun Engn, Shenzhen 518104, Peoples R ChinaAD  - MathWorks, Dept Engn, Cambridge CB4 0HH, EnglandC3  - University of GlasgowC3  - Sun Yat Sen UniversityC3  - MathWorksFU  - Glasgow College UESTC Learning and Teaching Fund; MathWorks Inc.
+FX  - The authors would like to thank Prof. Kelum Gamage, Prof. Muhammad Imran, the Glasgow College UESTC Learning and Teaching Fund, as well as MathWorks Inc. for supporting this research. The authors would also like to express their gratitude to the reviewers for their thoughtful feedback.
+PU  - IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI  - PISCATAWAY
+PA  - 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN  - 0018-9359
+SN  - 1557-9638
+J9  - IEEE T EDUC
+JI  - IEEE Trans. Educ.
+DA  - APR
+PY  - 2025
+VL  - 68
+IS  - 2
+SP  - 173
+EP  - 185
+DO  - 10.1109/TE.2025.3536105
+C6  - MAR 2025
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001470938000001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  4
+Cited Reference Count:  69
+ER  -
+
+TY  - JOUR
+AU  - Parviz, M
+TI  - AI in education: Comparative perspectives from STEM and Non-STEM instructors
+T2  - COMPUTERS AND EDUCATION OPEN
+LA  - English
+KW  - Artificial Intelligence
+KW  - Education
+KW  - STEM
+KW  - Perspective
+KW  - Non-STEM
+AB  - The integration of artificial intelligence into education has emerged as a promising avenue for enriching teaching and learning experiences. Nevertheless, the successful implementation of artificial intelligence in educational contexts hinges upon various factors, one of which is the perspective of instructors. With this in mind, this study aimed to examine the perspectives of 536 instructors in STEM and non-STEM disciplines regarding AI integration. The respondents' thoughts, opinions, and concerns regarding advantages, disadvantages and challenges were gathered through an online questionnaire featuring both closed and open-ended questions. Additionally, a series of semi-structured interview sessions were conducted with a cohort of instructors to collect qualitative and quantitative data. The findings revealed that both STEM and non-STEM instructors expressed positive attitudes toward the integration of AI technologies into education. However, notable differences in responses and concerns were also identified in relation to the perceived capabilities and limitations of AI technologies within educational contexts. The results further elucidated a spectrum of opinions on the benefits (e.g., scalability and tirelessness), drawbacks (e.g., deepfake technology and comfort-seeking behavior), and potential challenges (e.g., educational disillusionment and espionage) associated with AI integration. The study concluded by discussing the implications of these findings for STEM and non-STEM education and offering recommendations for the effective and ethical integration of AI technologies in classrooms.
+AD  - Imam Ali Univ, Tehran, IranPU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-5573
+J9  - COMPUT EDUC OPEN
+JI  - Computer Educ. Open
+DA  - JUN
+PY  - 2024
+VL  - 6
+C7  - 100190
+DO  - 10.1016/j.caeo.2024.100190
+C6  - MAY 2024
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001247839500001
+N1  - Times Cited in Web of Science Core Collection:  20
+Total Times Cited:  25
+Cited Reference Count:  33
+ER  -
+
+TY  - JOUR
+AU  - Huwer, J
+AU  - Thyssen, C
+AU  - Becker-Genschow, S
+AU  - Von Kotzebue, L
+AU  - Finger, A
+AU  - Kremser, E
+AU  - Berber, S
+AU  - Brückner, M
+AU  - Maurer, N
+AU  - Bruckermann, T
+AU  - Meier, M
+AU  - Thoms, LJ
+TI  - Competencies for teaching with and about artificial intelligence in the natural sciences - DiKoLAN AI
+T2  - COMPUTERS AND EDUCATION OPEN
+LA  - English
+KW  - Artificial intelligence
+KW  - STEM education
+KW  - Digital competencies
+KW  - AI literacy
+KW  - TPACK
+KW  - Preservice teachers
+KW  - PREDICTION
+KW  - EVOLUTION
+KW  - MODELS
+AB  - The rapid advancement and widespread adoption of digital technologies have transformed the education sector. Among these developments, the emergence of generative artificial intelligence (AI) tools such as ChatGPT has had a considerable impact on teaching and learning practices. While the integration of AI into educational settings is becoming increasingly common, subject-specific analyses, especially in STEM education, are still lacking. This paper examines the specific challenges and potential of AI in the context of STEM education. It does so by exploring how AI has transformed scientific disciplines and how these changes impact teaching and learning. It highlights the necessity for educators to acquire specific competencies to effectively incorporate AI into their instructional practices. Building on existing frameworks such as DigCompEdu and the subject-specific DiKoLAN, the paper proposes an AI-focused framework: DiKoLAN AI. This framework aligns AI-related teacher competencies with instructional practice in science education. It also provides a structure for categorizing existing teacher training programs. The paper outlines the development of the DiKoLAN AI framework and its content consensus validation by a total of 64 experts through three iterative cycles. Its practical application is demonstrated through 20 case studies from different authors, which offer a practical approach for supporting teacher training and curriculum design in AI-integrated STEM education. The paper concludes with a discussion of opportunities, challenges and future research needs for teacher professionalization.
+AD  - Univ Konstanz, Chair Sci Educ, Univ Str 10, D-78464 Constance, GermanyAD  - Thurgau Univ Teacher Educ, Chair Sci Educ, Unterer Schulweg 3, CH-8280 Kreuzlingen, SwitzerlandAD  - Univ Educ Freiburg, Inst Biol & Its Didact, Kunzenweg 21, D-79117 Freiburg, GermanyAD  - Univ Cologne, Dept Digital Educ Focus Artificial Intelligence, Herbert Lewin Str 10, D-50921 Cologne, GermanyAD  - Univ Salzburg, Dept Biol Educ, Hellbrunner Str 34, A-5020 Salzburg, AustriaAD  - Univ Leipzig, Ctr Teacher Training & Sch Res, Prager Str 38-40, D-04317 Leipzig, GermanyAD  - Tech Univ Darmstadt, Dept Phys, Hsch Str 6, D-64289 Darmstadt, GermanyAD  - Leibniz Univ Hannover, Inst Educ, Moore 11, D-30167 Hannover, GermanyAD  - Tech Univ Dresden, Chair Biol Educ, Zellescher Weg 19, D-01069 Dresden, GermanyC3  - University of KonstanzC3  - University of FreiburgC3  - University of Education FreiburgC3  - University of CologneC3  - Salzburg UniversityC3  - Leipzig UniversityC3  - Technical University of DarmstadtC3  - Leibniz University HannoverC3  - Technische Universitat DresdenFU  - Deutsche Telekom Stiftung
+FX  - This research was supported by Deutsche Telekom Stiftung.
+PU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-5573
+J9  - COMPUT EDUC OPEN
+JI  - Computer Educ. Open
+DA  - DEC
+PY  - 2025
+VL  - 9
+C7  - 100303
+DO  - 10.1016/j.caeo.2025.100303
+C6  - OCT 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001608546300002
+N1  - Times Cited in Web of Science Core Collection:  2
+Total Times Cited:  2
+Cited Reference Count:  106
+ER  -
+
+TY  - JOUR
+AU  - Park, J
+AU  - Teo, TW
+AU  - Teo, A
+AU  - Chang, J
+AU  - Huang, JS
+AU  - Koo, S
+TI  - Integrating artificial intelligence into science lessons: teachers' experiences and views
+T2  - INTERNATIONAL JOURNAL OF STEM EDUCATION
+LA  - English
+KW  - Artificial intelligence (AI)
+KW  - Teacher perception
+KW  - AI-integrated lessons
+KW  - Science lessons
+KW  - AI
+KW  - CURRICULUM
+AB  - BackgroundIn the midst of digital transformation, schools are transforming their classrooms as they prepare students for a world increasingly automated by new technologies, including artificial intelligence (AI). During curricular implementation, it has not made sense to teachers to teach AI as a stand-alone subject as it is not a traditional discipline in schools. As such, subject matter teachers may need to take on the responsibility of integrating AI content into discipline-based lessons to help students make connections and see its relevance rather than present AI as separate content. This paper reports on a study that piloted a new lesson package in science classrooms to introduce students to the idea of AI. Specifically, the AI-integrated science lesson package, designed by the research team, provided an extended activity that used the same context as an existing lesson activity. Three science teachers from different schools piloted the lesson package with small groups of students and provided feedback on the materials and implementation.FindingsThe findings revealed the teachers' perceptions of integrating AI into science lessons in terms of the connection between AI and science, challenges when implementing the AI lesson package and recommendations on improvements. First, the teachers perceived that AI and science have similarities in developing accurate models with quality data and using simplified reasoning, while they thought that AI and science play complementary roles when solving scientific problems. Second, the teachers thought that the biggest challenge in implementing the lesson package was a lack of confidence in content mastery, while the package would be challenging to get buy-in from teachers regarding curriculum adaptation and targeting the appropriate audience. Considering these challenges, they recommended that comprehensive AI resources be provided to teachers, while this package can be employed for science enrichment programs after-school.ConclusionsThe study has implications for curriculum writers who design lesson packages that introduce AI in science classrooms and for science teachers who wish to contribute to the development of AI literacy for teachers and the extension of the range of school science and STEM to students.
+AD  - Nanyang Technol Univ, Natl Inst Educ, 1 Nanyang Walk, Singapore 637616, SingaporeAD  - Assumption English Sch, 622 Upper Bukit Timah Rd, Singapore 678116, SingaporeAD  - AI Singapore, 3 Res Link,02-05 Innovat 4-0, Singapore 117602, SingaporeC3  - Nanyang Technological UniversityC3  - National Institute of Education (NIE) SingaporeFU  - Education Research Funding Programme, National Institute of Education (NIE), Nanyang Technological University, Singapore [PG 13/21 PJH]
+FX  - This paper refers to data from the research project 'Drafting Artificial Intelligence (AI) literacy curriculum materials with STEM education' [PG 13/21 PJH], funded by the Education Research Funding Programme, National Institute of Education (NIE), Nanyang Technological University, Singapore. The views presented in this paper are those of the authors and not the institution.
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 2196-7822
+J9  - INT J STEM EDUC
+JI  - Int. J. STEM Educ.
+DA  - OCT 20
+PY  - 2023
+VL  - 10
+IS  - 1
+C7  - 61
+DO  - 10.1186/s40594-023-00454-3
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:001087941100001
+N1  - Times Cited in Web of Science Core Collection:  65
+Total Times Cited:  82
+Cited Reference Count:  66
+ER  -
+
+TY  - JOUR
+AU  - Beege, M
+AU  - Hug, C
+AU  - Nerb, J
+TI  - AI in STEM education: The relationship between teacher perceptions and ChatGPT use
+T2  - COMPUTERS IN HUMAN BEHAVIOR REPORTS
+LA  - English
+KW  - Artificial intelligence
+KW  - ChatGPT
+KW  - AI in education
+KW  - Opportunities
+KW  - Challenges
+KW  - ACCEPTANCE
+KW  - RISKS
+AB  - The rapid development of AI in the recent years has triggered numerous discussions in the education sector since it offers numerous opportunities, but also challenges. This study addresses one context in which AI might become a relevant tool for different purposes: German secondary education. This study therefore examines the extent to which STEM teachers in German secondary education assess the benefits but also the risks of ChatGPT and how this influences the future use of AI in an educational context. As part of a questionnaire study, 102 STEM teachers were investigated. The current and future use of ChatGPT and various teacher variables were recorded with questionnaires based on classifications of researchers as well as political institutions. Relationships between the variables were explored using a path model investigating hypotheses regarding the affect heuristic, perceived risks and benefits as well as effects on teaching quality. In general, AI is still used relatively rarely, but future usage expectations are high compared to current usage. Results further revealed that perceived competence and benefits of ChatGPT have a positive influence on the use and intention to use it. Perceived risks and concerns have no significant influence on the usefulness of ChatGPT in the classroom, indicating that STEM teachers use AI in the classroom despite potential concerns and perceived risks. Additionally, perceived benefits and risks are negatively associated with each other, indicating that teachers rely on an affect heuristic when judging the usefulness of AI technology in the classroom.
+AD  - Univ Educ Freiburg, Dept Psychol, Freiburg, GermanyC3  - University of Education FreiburgC3  - University of FreiburgPU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2451-9588
+J9  - COMPUT HUM BEHAV REP
+JI  - Comput. Hum. Behav. Rep.
+DA  - DEC
+PY  - 2024
+VL  - 16
+C7  - 100494
+DO  - 10.1016/j.chbr.2024.100494
+C6  - OCT 2024
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001329671800001
+N1  - Times Cited in Web of Science Core Collection:  19
+Total Times Cited:  25
+Cited Reference Count:  57
+ER  -
+
+TY  - JOUR
+AU  - Alshorman, S
+TI  - THE READINESS TO USE AI IN TEACHING SCIENCE: SCIENCE TEACHERS' PERSPECTIVE
+T2  - JOURNAL OF BALTIC SCIENCE EDUCATION
+LA  - English
+KW  - science education
+KW  - artificial intelligence
+KW  - AI readiness
+KW  - science teachers' perspectives
+KW  - quantitative survey
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - EDUCATION
+AB  - This study aimed to assess the readiness of Jordanian science teachers for integrating Artificial Intelligence (AI) in science education, focusing on their perceptions, challenges, and training needs. A quantitative survey methodology was employed, using a 35-item questionnaire distributed to 136 science teachers in urban Jordan. The questionnaire, developed and refined through expert peer review and a pilot study, encompassed demographics, attitudes towards AI, perceived benefits and challenges of AI in science teaching, self-efficacy in using AI, and behavioural intentions regarding its use. The results indicated varying teacher readiness levels, influenced by gender, educational background, and concerns over data privacy and security. While there was a general sense of optimism about the potential of AI, significant challenges related to limited resource access and insufficient professional development were identified. These results emphasized the need for targeted policy initiatives and training programs to enhance teachers' readiness for AI adoption. The study's insights contributed to understanding the facilitators and barriers to AI integration in science education, highlighting the critical role of teacher readiness in the effective utilization of AI in educational contexts.
+AD  - Arab Open Univ, Jordan Branch, Amman, JordanPU  - SCI METHODICAL CTR-SCI EDUCOLOGICA
+PI  - SIAULIAI
+PA  - DONELAICIO ST 29, SIAULIAI, LT-78115, LITHUANIA
+SN  - 1648-3898
+J9  - J BALT SCI EDUC
+JI  - J. Balt. Sci. Educ.
+PY  - 2024
+VL  - 23
+IS  - 3
+SP  - 432
+EP  - 448
+DO  - 10.33225/jbse/24.23.432
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001309743200003
+N1  - Times Cited in Web of Science Core Collection:  18
+Total Times Cited:  21
+Cited Reference Count:  36
+ER  -
+
+TY  - JOUR
+AU  - Pei, B
+AU  - Lu, J
+AU  - Zhang, ZW
+AU  - Tuffour, P
+AU  - Park, S
+TI  - Enhancing AI literacy for educators: Where to start and to what end?
+T2  - COMPUTERS AND EDUCATION: ARTIFICIAL INTELLIGENCE
+LA  - English
+KW  - AI literacy for educators
+KW  - Literature review
+KW  - Core AI knowledge
+KW  - AI pedagogies
+KW  - Ethical AI integration
+KW  - Professional development
+KW  - TEACHERS
+KW  - STUDENTS
+KW  - CHATGPT
+AB  - As AI has become an integral part in current teaching and learning practices, educators' capacities to use AI technologies effectively and responsibly are closely tied to the quality of instruction and student learning outcomes. To provide a comprehensive examination for cultivating the relevant capacities, this study conducted a systematic literature review about AI literacy for educators. Informed by Bloom's Taxonomy, we investigated the existing research with a layered progression structure from five dimensions: definitions of educators' AI literacy, fundamental knowledge for understanding of AI, AI educational practices, educators' perspectives of AI applications, and pedagogies of integrating AI. The findings of this study revealed three key dimensions (i.e., human-AI interactions, harnessing AI tools, and ethical and societal implications) of educators' AI literacy and highlighted the importance of interrelationships among these dimensions. Furthermore, our study identified the fundamental knowledge that educators need to understand, the instructional scenarios in which the AI applications are applied, the associated opportunities and challenges, and the pedagogical approaches that have been proposed to effectively scaffold educators' engagement with AI. Overall, this literature review underscores the multidimensional and context-relevance nature of AI literacy for educators, developing from the interplay of multiple competencies within specific educational contexts. Finally, the study concludes by discussing implications for providing actionable insights to design training and professional development programs that better prepare educators to navigate the AI-driven educational environments.
+AD  - Univ S Florida, Dept Educ & Psychol Studies, 4110 USF Apple Dr, Tampa, FL 33620 USAAD  - Univ Georgia, Dept Workforce Educ & Instruct Technol, 850 Coll Stn Rd Suite 131, Athens, GA 30605 USAC3  - State University System of FloridaC3  - University of South FloridaC3  - University System of GeorgiaC3  - University of GeorgiaPU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-920X
+J9  - COMPUT EDUC-ARTIF IN
+JI  - Comput. Educ. Artif. Intell.
+DA  - JUN
+PY  - 2026
+VL  - 10
+C7  - 100550
+DO  - 10.1016/j.caeai.2026.100550
+C6  - JAN 2026
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001677204700001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  108
+ER  -
+
+TY  - JOUR
+AU  - Alexandron, G
+AU  - Aroch, I
+AU  - Cukurova, M
+AU  - Blonder, R
+TI  - Preparing in-service science teachers for the AI era: insights from an 'AI competence development' academic course
+T2  - INTERNATIONAL JOURNAL OF SCIENCE EDUCATION
+LA  - English
+KW  - AI literacy
+KW  - in-service teachers
+KW  - professional development
+KW  - PROFESSIONAL-DEVELOPMENT
+KW  - TECHNOLOGY
+AB  - As artificial intelligence (AI), and particularly Generative AI (GenAI), is increasingly being integrated into education, preparing teachers for the AI era is essential. This study presents the design, implementation, and evaluation of a graduate-level course for in-service STEM teachers; it was designed according to six established principles of effective teacher professional development (PD) and structured around the United Nations Educational, Scientific, and Cultural Organization (UNESCO)'s AI competency framework for teachers (AI-CFT). The course lasted 14 weeks and covered all AI-CFT aspects: human-centered mindset, ethics of AI, AI foundations, AI pedagogy, and AI for PD. A mixed-methods study was used to examine the reflection of AI-CFT aspects in teachers' learning, and their trust and self-efficacy regarding AI use. The findings from two consecutive course offerings (N = 25 and N = 19) revealed significant gains in teachers' self-efficacy and their understanding of the key AI-CFT aspects. Notably, teachers' trust in AI-based educational technology did not increase, while their growing attention to the ethical challenges and limitations of GenAI was in line with the course's emphasis on critical engagement and pedagogical alignment. The research contributes to the emerging area of AI competence development by providing a PD framework that is based on UNESCO's AI-CFT.
+AD  - Weizmann Inst Sci, Dept Sci Teaching, Rehovot, IsraelAD  - UCL, UCL Knowledge Lab, London, EnglandAD  - UCL, UCL Ctr Artificial Intelligence, London, EnglandC3  - Weizmann Institute of ScienceC3  - University of LondonC3  - University College LondonC3  - UCL Institute of EducationC3  - University of LondonC3  - University College LondonFU  - Israeli Ministry of Innovation, Science Technology [1001818798]
+FX  - This research was funded by the Israeli Ministry of Innovation, Science & Technology (grant number 1001818798).
+PU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 0950-0693
+SN  - 1464-5289
+J9  - INT J SCI EDUC
+JI  - Int. J. Sci. Educ.
+DA  - 2026 FEB 24
+PY  - 2026
+DO  - 10.1080/09500693.2026.2629342
+C6  - FEB 2026
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001702663100001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  50
+ER  -
+
+TY  - JOUR
+AU  - Sbhatu, DB
+AU  - Abdullah, N
+AU  - Olohunfunmi, AI
+TI  - The Nexus of Research, Policy, and Practice: Narrative Literature Review of AI Adoption in Future-Proof STEM Curriculum in Higher Education
+T2  - CANADIAN JOURNAL OF SCIENCE MATHEMATICS AND TECHNOLOGY EDUCATION
+LA  - English
+KW  - AI adoption
+KW  - Future-proof curriculum
+KW  - STEM higher education
+KW  - Unified policy frameworks
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - PERFORMANCE
+AB  - Artificial intelligence (AI) is a twenty-first century technological development influencing higher education. The purpose of this review is to establish how a research, policy, and practice nexus in AI adoption might inform the development of a future-proof STEM curriculum for higher education. For this reason, we reviewed scientific research reports and policy and strategy documents from various global agencies. The review discovered that (a) research on AI adoption in STEM higher education focuses on a narrower theme of education and learning; (b) policy frameworks and guidelines do not address the entire higher education system; and (c) AI adoption primarily focuses on curriculum implementation but provides limited support for curriculum design, development, and appraisal or review. Thus, we analysed the challenges of establishing an effective research-policy-practice system for producing future-proof STEM curricula in higher education and proposed system-wide reforms. We also showed some mechanisms for creating a unified framework for AI adoption.
+   L'intelligence artificielle (IA) repr & eacute;sente une avanc & eacute;e technologique du XXIe si & egrave;cle qui influence l'enseignement sup & eacute;rieur. L'objectif de cette recension est de d & eacute;terminer comment le lien entre la recherche, les politiques et les pratiques en mati & egrave;re d'adoption de l'IA pourrait & eacute;clairer l'& eacute;laboration d'un programme d'& eacute;tudes STIM & agrave; l'& eacute;preuve du temps pour l'enseignement sup & eacute;rieur. & Agrave; cette fin, nous avons examin & eacute; des rapports de recherche scientifique et des documents sur les politiques et les strat & eacute;gies provenant de divers organismes internationaux. Il en ressort que (a) les recherches sur l'adoption de l'IA dans l'enseignement sup & eacute;rieur en STIM se concentrent sur un th & egrave;me plus restreint, celui de l'& eacute;ducation et de l'apprentissage; (b) les cadres politiques et les lignes directrices ne couvrent pas l'ensemble du syst & egrave;me d'enseignement sup & eacute;rieur; et (c) l'adoption de l'IA privil & eacute;gie la mise en oe uvre des programmes d'& eacute;tudes, mais n'apporte qu'un soutien limit & eacute; & agrave; leur conception, & agrave; leur & eacute;laboration et & agrave; leur & eacute;valuation ou leur r & eacute;examen. Nous avons donc analys & eacute; les d & eacute;fis li & eacute;s & agrave; la mise en place d'un syst & egrave;me efficace de recherche, de politiques et de pratiques visant & agrave; cr & eacute;er des programmes d'& eacute;tudes STIM & agrave; l'& eacute;preuve du temps dans l'enseignement sup & eacute;rieur, et propos & eacute; des r & eacute;formes syst & eacute;miques. Nous avons & eacute;galement pr & eacute;sent & eacute; certains m & eacute;canismes permettant de d & eacute;finir un cadre unifi & eacute; pour l'adoption de l'IA.
+AD  - Univ Teknol MARA, Fac Educ, Puncak Alam 42300, Selangor, MalaysiaAD  - Mekelle Univ, Mekelle Inst Technol, POB 1632, Mekelle, EthiopiaC3  - Universiti Teknologi MARAC3  - Mekelle UniversityFU  - Scholars Rescue Fund of the International Institute of Education (SRF-IIF)
+FX  - The authors thank the Scholars Rescue Fund of the International Institute of Education (SRF-IIF) for granting a fellowship to Dr. Desta Berhe Sbhatu and the UiTM for hosting him during the preparation of this manuscript.
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1492-6156
+SN  - 1942-4051
+J9  - CAN J SCI MATH TECHN
+JI  - Can. J. Sci. Math. Technol. Educ.
+DA  - JAN 26
+PY  - 2026
+VL  - 26
+IS  - 1
+C7  - 5
+DO  - 10.1007/s42330-026-00427-y
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001676909900001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  155
+ER  -
+
+TY  - JOUR
+AU  - Jdaitawi, M
+AU  - Kan'an, AF
+AU  - Al-Mawadieh, R
+AU  - Hamadneh, B
+AU  - Alsabatin, H
+AU  - Alkafaween, S
+AU  - Alomar, O
+TI  - Machine learning (ML) in science and STEM education: a systematic review
+T2  - FRONTIERS IN EDUCATION
+LA  - English
+KW  - artificial intelligence
+KW  - machine learning
+KW  - ML
+KW  - science education
+KW  - stem
+KW  - ARTIFICIAL-INTELLIGENCE
+AB  - Especially in Machine Learning (ML), the quick development of Artificial Intelligence (AI) has heightened interest in its ability to aid science and STEM education. Still, ML has frequently been used as a technical tool for assessment and analysis inside Science and STEM education, with little integration of how these uses are educationally included and how they affect student learning and scientific thinking. With a particular emphasis on instructional roles, learning results, and persistent problems pertinent to science and STEM teaching and learning, this study offers a Systematic Analysis of empirical research investigating ML usage in science and STEM education. Following the PRISMA framework, a systematic search of the Scopus Database (SD) found 24 peer-reviewed, open-access empirical studies published between 2020 and 2025 investigating ML applications in Science and STEM education settings and K-12. The provided studies were examined in light of STEM discipline, instructional design, ML methods, learning environments, and stated effects on scientific thinking abilities as well as academic achievement. The results showed that ML in STEM education is mostly used as an analytical and diagnostic framework to facilitate automated assessment, learning analytics, misconception detection, and learning progression modeling. Most often used are methods of supervised learning, natural language processing, deep learning, and clustering approaches, especially in physics, integrated science, and data-rich Science and STEM learning contexts. ML solutions usually serve as teacher-facing decision-support systems rather than as learner-centered adaptive tools in several investigations. Learning effects demonstrate that ML most significantly helps Science and STEM education when integrated into pedagogically deliberate teaching approaches. Studies combining curriculum-aligned interventions, ML-driven feedback, and formative assessment reveal gains in scientific reasoning, problem-solving, and conceptual grasp. ML applications, on the other hand, concentrated mostly on prediction correctness or assessment automation, showing minimal direct impact on student success; their advantages are mediated via instructional decision-making rather than by means of student contact with ML systems. The review also points out important obstacles and research gaps: the prevalence of non-experimental designs, scant causal and longitudinal evidence, modeling higher-order Science and STEM thinking challenges, concerns about interpretability and fairness, and not enough focus on teacher professional capacity for ML-supported instruction. Generally, the results showed that although ML has improved assessment and analysis in Science and STEM education, its instructional and transformative potential is still untapped. Future studies in Science and STEM education should give theory-driven, equity-aware, and experimentally proven ML-integrated educational systems priority since they help to develop deeper scientific thought and long-term learning results.
+AD  - Najran Univ, Najran, Saudi ArabiaAD  - Az Zarqa Univ, Educ Sci Fac, Early Childhood Dept, Zarqa, JordanAD  - Irbid Natl Univ, Educ Sci Fac, Class Teacher Dept, Irbid, JordanAD  - Ajloun Univ, Educ Sci Fac, Special Educ Dept, Ajloun Natl Univ, Ajloun, JordanAD  - Zarqa Univ, Educ Sci Fac, Classroom Teacher Dept, Zarqa, JordanC3  - Najran UniversityC3  - Zarqa UniversityPU  - FRONTIERS MEDIA SA
+PI  - LAUSANNE
+PA  - AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+SN  - 2504-284X
+J9  - FRONT EDUC
+JI  - Front. Educ.
+DA  - MAR 10
+PY  - 2026
+VL  - 11
+C7  - 1751900
+DO  - 10.3389/feduc.2026.1751900
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001721786300001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  71
+ER  -
+
+TY  - JOUR
+AU  - Relmasira, SC
+AU  - Lai, YC
+AU  - Donaldson, JP
+TI  - Fostering AI Literacy in Elementary Science, Technology, Engineering, Art, and Mathematics (STEAM) Education in the Age of Generative AI
+T2  - SUSTAINABILITY
+LA  - English
+KW  - AI literacy
+KW  - generative AI
+KW  - STEAM education
+KW  - elementary school
+KW  - design-based research
+KW  - network analysis
+KW  - DESIGN-BASED RESEARCH
+AB  - The advancement of generative AI technologies underscores the need for AI literacy, particularly in Southeast Asia's elementary Science, Technology, Engineering, Art, and Mathematics (STEAM) education. This study explores the development of AI literacy principles for elementary students. Utilizing existing AI literacy models, a three-session classroom intervention was implemented in an Indonesian school, grounded in constructivist, constructionist, and transformative learning theories. Through design-based research (DBR) and network analysis of reflection papers (n = 77), the intervention was evaluated and redesigned. Findings revealed clusters of interdependent elements of learner experiences, categorized into successes, struggles, and alignments with learning theories. These were translated into design moves for future intervention iterations, forming design principles for AI literacy development. The study contributes insights into optimizing the positive effects and minimizing the negative impacts of AI in education.
+AD  - Educ Univ Hong Kong, Dept Math & Informat Technol, Hong Kong, Peoples R ChinaAD  - Satya Wacana Christian Univ, Primary Sch Teacher Educ, Salatiga 50711, IndonesiaAD  - Univ Alabama Birmingham, Dept Curriculum & Instruct, Birmingham, AL 35294 USAC3  - Education University of Hong Kong (EdUHK)C3  - Universitas Kristen Satya WacanaC3  - University of Alabama SystemC3  - University of Alabama BirminghamPU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2071-1050
+J9  - SUSTAINABILITY-BASEL
+JI  - Sustainability
+DA  - SEP
+PY  - 2023
+VL  - 15
+IS  - 18
+C7  - 13595
+DO  - 10.3390/su151813595
+WE  - Science Citation Index Expanded (SCI-EXPANDED)WE  - Social Science Citation Index (SSCI)AN  - WOS:001074458100001
+N1  - Times Cited in Web of Science Core Collection:  53
+Total Times Cited:  75
+Cited Reference Count:  35
+ER  -
+
+TY  - JOUR
+AU  - Avci, H
+AU  - Lunn, SJ
+AU  - Hazari, Z
+TI  - Exploring STEM educators' perspectives on the integration of AI-enabled technologies in teaching and learning
+T2  - COMPUTERS AND EDUCATION OPEN
+LA  - English
+KW  - Artificial intelligence integration
+KW  - STEM education
+KW  - Professional development
+KW  - Secondary school teachers
+KW  - Pedagogy
+KW  - ARTIFICIAL-INTELLIGENCE
+KW  - HIGH-SCHOOL
+KW  - TEACHERS
+KW  - QUESTIONS
+KW  - KNOWLEDGE
+AB  - The innovation and proliferation of artificial intelligence (AI) technologies are transforming Science, Technology, Engineering, and Mathematics (STEM) disciplines and pedagogical practices, making it essential to prepare educators for this evolving landscape. This qualitative study explores STEM educators' perceptions of how they developed proficiency with AI-enabled technologies, what motivated their adoption, and the challenges they faced in classroom integration. Using a cross-sectional survey design, we collected open-ended responses from 27 in-service secondary STEM educators in the United States and analyzed the data through the reflexive thematic analysis. Our findings revealed that STEM educators recognized AI as a cognitive scaffold that can support student understanding of complex content and a socio-affective tool that can help enhance teacher-student relationships. The participants highlighted that by streamlining routine tasks, AI allowed them to reclaim time for meaningful student interactions and responsive instruction. The participants also reported developing their AI proficiency through self-directed learning, peer support, and professional networks, driven by motivations to enhance instructional efficiency, support personalized learning, and prepare students for AI-driven futures. However, the participants emphasized several significant challenges, including lack of institutional support, the overwhelming abundance of AI tools, concerns about affordability, and students' growing overreliance on AI systems. These insights highlight the need for structured, discipline-specific professional development for inservice educators to promote effective and human-centered integration of AI in STEM education. This study contributes to a growing body of research by centering STEM educators' perspectives and offering novel insights into how to support their effective integration of AI technologies into STEM teaching and learning.
+AD  - Florida Int Univ, STEM Transformat Inst, Coll Arts Sci & Educ, Miami, FL 33199 USAAD  - Florida Int Univ, Sch Universal Comp Construct & Engn Educ, Miami, FL USAAD  - Florida Int Univ, Coll Arts Sci & Educ, Dept Teaching & Learning, Miami, FL USAC3  - State University System of FloridaC3  - Florida International UniversityC3  - State University System of FloridaC3  - Florida International UniversityC3  - State University System of FloridaC3  - Florida International UniversityPU  - ELSEVIER
+PI  - AMSTERDAM
+PA  - RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN  - 2666-5573
+J9  - COMPUT EDUC OPEN
+JI  - Computer Educ. Open
+DA  - DEC
+PY  - 2025
+VL  - 9
+C7  - 100304
+DO  - 10.1016/j.caeo.2025.100304
+C6  - OCT 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001608546300001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  70
+ER  -
+
+TY  - JOUR
+AU  - Fan, YC
+AU  - Kuo, BC
+AU  - Wu, PC
+AU  - Liao, CH
+TI  - A model for developing AI pedagogical and content knowledge in inservice and preservice non-STEM elementary teachers
+T2  - EDUCATION AND INFORMATION TECHNOLOGIES
+LA  - English
+KW  - Artificial intelligence
+KW  - Elementary teacher
+KW  - Inservice teacher
+KW  - Preservice teacher
+KW  - Technological pedagogical content knowledge
+KW  - COMPETENCES
+KW  - TPACK
+AB  - Rapid advances in artificial intelligence (AI) have transformed instruction and learning. This study developed and evaluated a nationwide teacher training model for enhancing the AI knowledge, AI pedagogical knowledge, AI content knowledge, and AI pedagogical and content knowledge (AIPACK) of inservice and preservice elementary teachers (ISETs and PSETs, respectively) with non-STEM backgrounds. The study applied a quasi-experimental design and included 31 ISETs and 28 PSETs who participated in an 18-hr training program covering basic knowledge about AI, AI-driven technologies, AI tools, AI platforms, and strategies for integrating AI into subject-specific teaching. The participants' AIPACK was assessed before and after training by using pretests and posttests of AIPACK questionnaire. The findings validated the effectiveness of the AIPACK model. The results revealed no significant difference in the pretest and posttest AIPACK scores between the ISETs and PSETs but significant improvements in all dimensions of AIPACK in both groups after training. This study also discussed the implications of the AIPACK training model for professional development, teacher education, and potential directions for future research in the era of AI.
+AD  - Natl Taichung Univ Educ, Dept Educ, Taichung, TaiwanAD  - Natl Taichung Univ Educ, Grad Inst Educ Informat & Measurement, Taichung, TaiwanAD  - Natl Taichung Univ Educ, Dept Special Educ, Taichung, TaiwanC3  - National Taichung University of EducationC3  - National Taichung University of EducationC3  - National Taichung University of EducationFU  - Ministry of Education, Taiwan
+FX  - The authors gratefully acknowledge the financial support from "Enhancing Curriculum Development and Teaching Capacity for Preservice and Inservice Teachers AIPACK" project, the Ministry of Education, Taiwan.
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1360-2357
+SN  - 1573-7608
+J9  - EDUC INF TECHNOL
+JI  - Educ. Inf. Technol.
+DA  - DEC
+PY  - 2025
+VL  - 30
+IS  - 18
+SP  - 26877
+EP  - 26897
+DO  - 10.1007/s10639-025-13813-0
+C6  - OCT 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001594019700001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  2
+Cited Reference Count:  37
+ER  -
+
+TY  - JOUR
+AU  - Tobias, AG
+AU  - Kittur, J
+TI  - Strategic innovations and future directions in deep learning for engineering applications: a systematic literature review
+T2  - FRONTIERS IN EDUCATION
+LA  - English
+KW  - artificial intelligence
+KW  - deep learning
+KW  - engineering
+KW  - systematic literature review
+KW  - neural networks
+KW  - CLASSIFICATION
+AB  - Background Deep learning (DL), a subset of machine learning and artificial intelligence (AI), is transforming engineering by addressing complex problems with innovative solutions. Despite its growing influence, a comprehensive review of current trends, applications, and research gaps in engineering disciplines is essential to understand its full potential, limitations, and potential educational implications.Purpose This study systematically explores the state, trends, and future directions of deep learning applications in engineering, and potential educational implications. The primary research question is: "What are the current applications, trends, and research gaps in the use of deep learning across engineering disciplines, and how can these insights guide future innovations in engineering practice?"Method A systematic literature review (SLR) was conducted in three phases: identification, screening, and synthesis. Articles were retrieved using the search term "deep learning + engineering" from databases like IEEE Xplore, Web of Science, and Google Scholar. After removing duplicates from an initial pool of 346 articles, abstracts and full texts were screened based on predefined exclusion criteria, narrowing the selection to 101 relevant studies. The synthesis categorized data into four themes: strategic methodologies, practical implementation, system optimization, and emerging applications.Results The analysis revealed DL's significant impact on engineering disciplines, especially mechanical and electrical engineering, with applications such as predictive maintenance and automated grid management. Key trends include strategic deep learning model development, practical evaluation frameworks, and the optimization of efficiency. However, research gaps remain in scalability, model interpretability, and real-world implementation.Conclusions This study underscores DL's transformative potential in engineering while identifying critical research gaps and opportunities. It provides a framework for future research and industry applications, emphasizing the importance of strategic innovation and interdisciplinary collaboration to advance deep learning in engineering.
+AD  - Univ Oklahoma, Gallogly Coll Engn, Comp Sci, Norman, OK USAAD  - Univ Oklahoma, Gallogly Coll Engn, Engn Pathways, Norman, OK 73019 USAC3  - University of Oklahoma SystemC3  - University of Oklahoma - NormanC3  - University of Oklahoma SystemC3  - University of Oklahoma - NormanFU  - Provost's Summer Undergraduate Research and Creative Activities (UReCA) Fellowship; University of Oklahoma Libraries
+FX  - The author(s) declare that financial support was received for the research and/or publication of this article. This project was supported by the Provost's Summer Undergraduate Research and Creative Activities (UReCA) Fellowship. Financial support was provided by the University of Oklahoma Libraries' Open Access Fund to cover the article processing charges.
+PU  - FRONTIERS MEDIA SA
+PI  - LAUSANNE
+PA  - AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+SN  - 2504-284X
+J9  - FRONT EDUC
+JI  - Front. Educ.
+DA  - AUG 12
+PY  - 2025
+VL  - 10
+C7  - 1583404
+DO  - 10.3389/feduc.2025.1583404
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001556617700001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  34
+ER  -
+
+TY  - CPAPER
+AU  - Phuong, PNT
+AU  - Van Hong, B
+AU  - Trung, NV
+AU  - De, DV
+AU  - Vi, TP
+AU  - Hien, LHP
+A1  - IEEE
+TI  - Utilization of Artificial Intelligence in STEM education: A study in Vietnam
+T2  - 2025 10TH INTERNATIONAL STEM EDUCATION CONFERENCE, ISTEM-ED
+LA  - English
+CP  - 10th International STEM Education Conference-iSTEM-Ed
+KW  - AI in education
+KW  - STEM Education
+KW  - Edtech
+KW  - STEM in Vietnam
+KW  - Personalized Learning
+KW  - Technological Infrastructure
+AB  - The integration of Artificial Intelligence (AI) into education has transformed teaching and learning methodologies worldwide, particularly in Science, Technology, Engineering, and Mathematics (STEM) disciplines. This study explores the utilization of AI in STEM education in Vietnam, focusing on its implementation, benefits, and challenges. Through a mixed-methods approach, including surveys and interviews with educators, students, and policymakers, the research investigates how AI tools-such as intelligent tutoring systems, adaptive learning platforms, and data analytics-are being adopted in Vietnamese STEM classrooms. Findings reveal that AI enhances personalized learning experiences, improves student engagement, and supports teachers in delivering complex concepts effectively. In Vietnam, where STEM education is a national priority, AI applications are increasingly bridging gaps in resource availability and teacher training. However, challenges such as limited technological infrastructure, high implementation costs, and a lack of AI literacy among educators hinder widespread adoption. The study also highlights cultural and systemic factors influencing AI integration, including resistance to change and disparities between urban and rural educational settings. This research contributes to the global discourse on AI in education by offering insights into its potential and limitations within a developing country context, providing recommendations for policymakers and educators to optimize AI-driven STEM education in Vietnam.
+AD  - Ho Chi Minh City Univ Technol & Educ, Inst Tech Educ, Ho Chi Minh City, VietnamAD  - KDI Educ JSC, Training Ctr, Ho Chi Minh City, VietnamAD  - Ly Tu Trong Coll, Ho Chi Minh City, VietnamAD  - VNU Univ Educ, Hanoi, VietnamC3  - Ho Chi Minh City University of Technology & Engineering (HCM-UTE)C3  - Vietnam National University Hanoi (VNU Hanoi) SystemFU  - Vingroup Innovation Foundation (VINIF) [VINIF.2024.TS.104]
+FX  - We sincerely thank the educators and teachers whose insights and experiences enriched our seminar on AI in STEM education, shaping meaningful discussions and inspiring continued collaboration for educational innovation. Le Hoang Phuoc Hien was funded by the Master, PhD Scholarship Programme of Vingroup Innovation Foundation (VINIF), code VINIF.2024.TS.104.
+PU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 979-8-3315-4277-1
+SN  - 979-8-3315-4276-4
+PY  - 2025
+C7  - P06631
+DO  - 10.1109/iSTEM-ED65612.2025.11129400
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001597072200086
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  17
+ER  -
+
+TY  - CPAPER
+AU  - Lindrup, M
+AU  - Jacobsen, RM
+AU  - Wester, J
+AU  - van Berkel, N
+AU  - Raptis, D
+AU  - Nielsen, PA
+A1  - ACM
+TI  - Prompt Machine: A Tangible Generative AI Tool for Supporting Children's Learning and Literacy
+T2  - PROCEEDINGS OF THE 2025 ACM DESIGNING INTERACTIVE SYSTEMS CONFERENCE, DIS 2025
+LA  - English
+CP  - 2025 Designing Interactive Systems Conference-DIS
+KW  - Learning
+KW  - Secondary School
+KW  - AI Literacy
+KW  - Children
+KW  - Tangible interaction
+KW  - Generative AI
+KW  - K-12
+KW  - ARTIFICIAL-INTELLIGENCE
+AB  - Generative AI technologies are moving into school settings. However, there is confusion about how, when, and why these technologies should be used. Our aim is to provide insights on how AI technology can be meaningfully integrated into schools, with a specific focus on secondary school education. Informed by ten teachers, we developed Prompt Machine, a tangible learning tool that serves three central purposes; 1) scaffold curriculum learning, 2) support development of AI literacy, and 3) act as a focal point among pupils and teachers for discussing possibilities and limitations of AI. Based on a study with 33 pupils and their teachers, we present findings on tangible and collaborative AI interactions, facilitation of AI, and integration of AI into curricula. Additionally, we reflect on challenges and opportunities for AI in education from the perspective of teachers and learners and discuss future steps for tangible AI.
+AD  - Aalborg Univ, Aalborg, DenmarkC3  - Aalborg UniversityFU  - IT-Vest, "Computational Thinking in CS" project; Carlsberg Foundation [CF21-0159]
+FX  - This work was partially funded by IT-Vest, "Computational Thinking in CS" project and by the Carlsberg Foundation, grant CF21-0159.
+PU  - ASSOC COMPUTING MACHINERY
+PI  - NEW YORK
+PA  - 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+SN  - 979-8-4007-1485-6
+PY  - 2025
+SP  - 489
+EP  - 505
+DO  - 10.1145/3715336.3735673
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001555741000032
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  91
+ER  -
+
+TY  - JOUR
+AU  - Li, SF
+AU  - Ng, SKK
+AU  - Cheung, SKS
+AU  - Chui, KT
+AU  - Lee, LK
+TI  - Integrating AI learning in higher education: the role of educational AI tools and the need for continuous adaptation
+T2  - INTERNATIONAL JOURNAL OF INNOVATION AND LEARNING
+LA  - English
+KW  - artificial intelligence
+KW  - agile blended learning
+KW  - educational AI tools
+KW  - student engagement
+KW  - student satisfaction
+AB  - Integrating AI in higher education is an emerging trend. As one of the leading educational AI tools, Microsoft Learn for educators provides quality AI materials, empowering educators outside the IT field to incorporate AI content into their courses. This study focuses on how to provide students with artificial intelligence experiences to adapt to the rapid changes in future technology. Interviews with educators and students reveal that while students are receptive to AI learning experiences, educators recognise their constraints in teaching AI without an IT background. Preliminary research found that if teachers intend to participate in the integration of AI content, they must continue to receive advanced training. Teaching in collaboration with IT teachers during the teaching process is also recommended. Teachers' psychological development must also be addressed to strengthen their confidence. Course content must be well integrated with students' interests and the need to increase participation.
+AD  - Chung Hua Univ, Dept Architecture & Urban Planning, 707 Sect 2,WuFu Rd, Hsinchu, TaiwanAD  - Shenzhen Polytech Univ, Shenzhen, Guangdong, Peoples R ChinaAD  - Hong Kong Metropolitan Univ, Ho Man Tin, Kowloon, Hong Kong, Peoples R ChinaC3  - Chung Hua UniversityC3  - Shenzhen Polytechnic UniversityC3  - Hong Kong Metropolitan UniversityPU  - INDERSCIENCE ENTERPRISES LTD
+PI  - GENEVA
+PA  - WORLD TRADE CENTER BLDG, 29 ROUTE DE PRE-BOIS, CASE POSTALE 856, CH-1215 GENEVA, SWITZERLAND
+SN  - 1471-8197
+SN  - 1741-8089
+J9  - INT J INNOV LEARN
+JI  - Int. J. Innov. Learn.
+PY  - 2025
+VL  - 38
+IS  - 3
+DO  - 10.1504/IJIL.2025.148431
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001566750400003
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  22
+ER  -
+
+TY  - JOUR
+AU  - Inuwa, AU
+AU  - Sulaiman, S
+AU  - Samsudin, R
+TI  - Systematic Literature Review on Artificial Intelligence-Driven Personalized Learning
+T2  - INTERNATIONAL JOURNAL OF ADVANCED COMPUTER SCIENCE AND APPLICATIONS
+LA  - English
+KW  - Personalized learning
+KW  - model
+KW  - framework
+KW  - approach
+KW  - technique
+KW  - systematic literature review
+KW  - personalized learning components
+KW  - artificial intelligence
+KW  - FRAMEWORK
+KW  - EDUCATION
+KW  - STUDENTS
+KW  - MODEL
+AB  - Artificial Intelligence (AI) is widely used in various contexts, including education at different levels, such as K-12 (kindergarten through 12(th) grade) and higher learning. The impact of AI in education is becoming increasingly significant, making the academic sphere more effective, personalized, global, context-intensive, and asynchronous. Despite the publication of several systematic literature reviews, mapping studies, and reviews on the use of AI in education, there is still a lack of reviews focusing on personalized learning (PL) frameworks, models, and approaches at various levels especially the preuniversity level for Science, Technology, Engineering, and Mathematics (STEM) subjects. To address this gap, our work presents a systematic literature review of AI-driven PL models, frameworks, and approaches published over the past ten years from 2013 to 2023, extracted from the Scopus database. This review focuses on the AI techniques used, personalized learning elements, components, attributes, and the possibility of replicating the technique in pre-university level studies, and gaps or prospects that will attract further research. The study reviewed 69 articles, downloaded via the Scopus database, and reported the most used AI techniques, PL components or factors, trends, and prospects for future research. The results show that most existing studies focus on higher learning that requires further research at the pre-university level. In addition, machine learning and deep learning are identified as the most suitable and frequent techniques besides other technologies, knowledge delivery, learners' needs, behavior and interest as the most required components for personalized systems in diverse fields. In terms of publication output by country, the study indicates that Switzerland, USA, UK, and China are leading contributors to PL research. Thus, this study calls for further research on AIdriven personalized learning that thoughtfully integrates educational theories, subject-specific content, and industry needs to enhance outcomes and learner satisfaction.
+AD  - Univ Teknol Malaysia, Fac Comp, Johor Baharu 81310, Johor, MalaysiaC3  - Universiti Teknologi MalaysiaFU  - Centre for Advancement in Rural Education Information (iCARE) UTM-KEJORA Cost Centre [4B905]; UTM [05M01]
+FX  - This study is partly supported by the Centre for Advancement in Rural Education Information (iCARE) UTM-KEJORA Cost Centre No. 4B905 and its matching grant from UTM, Cost Centre No. 05M01.
+PU  - SCIENCE & INFORMATION SAI ORGANIZATION LTD
+PI  - WEST YORKSHIRE
+PA  - 19 BOLLING RD, BRADFORD, WEST YORKSHIRE, 00000, ENGLAND
+SN  - 2158-107X
+SN  - 2156-5570
+J9  - INT J ADV COMPUT SC
+JI  - Int. J. Adv. Comput. Sci. Appl.
+PY  - 2025
+VL  - 16
+IS  - 6
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001578707800001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  107
+ER  -
+
+TY  - CPAPER
+AU  - Zhou, XF
+AU  - Lyu, HJ
+AU  - Sa, YX
+AU  - Li, MF
+AU  - Sarkar, A
+AU  - Luo, JB
+AU  - Daley, M
+AU  - Bai, Z
+ED  - Cristea, AI
+ED  - Walker, E
+ED  - Lu, Y
+ED  - Santos, OC
+ED  - Isotani, S
+TI  - Empower Secondary School Teachers to Create ML-Supported Inquiry-Based Learning Activities
+T2  - ARTIFICIAL INTELLIGENCE IN EDUCATION, AIED 2025, PT I
+LA  - English
+CP  - 26th International Conference on Artificial Intelligence in Education-AIED
+KW  - Authoring Tool
+KW  - Inquiry-Based Learning
+KW  - AI Literacy
+AB  - The rapid advancement of Artificial Intelligence (AI) necessitates preparing the next generation to be AI- and data-literate citizens and problem solvers. Despite efforts to integrate AI into K-12 education, many teachers lack the expertise to create meaningful AI learning experiences. We developed ML4Inq, an innovative online authoring tool that enables secondary school teachers to create data-driven inquiry-based learning (IBL) activities with machine learning (ML) technologies such as clustering and classification. Findings of a co-design workshop with 14 secondary school teachers show that teachers successfully created a diverse range of curriculum-aligned activities using ML4Inq, in collaboration with ML experts. We discovered key connections between ML-revealed patterns and IBL behaviors, offering design implications for future tools that support ML practices in secondary schools.
+AD  - Univ Rochester, Rochester, NY 14627 USAAD  - Microsoft Res, Cambridge, EnglandAD  - Shanghai Jiao Tong Univ, Shanghai, Peoples R ChinaC3  - University of RochesterC3  - MicrosoftC3  - Microsoft United KingdomC3  - Shanghai Jiao Tong UniversityFU  - National Science Foundation (NSF) RETTL program [2238675]; NSF NRT project [1922591]
+FX  - We want to acknowledge our anonymous study participants for their time and Minh Nguyen for contributing to the system development. We would like to thank the support from the National Science Foundation (NSF) RETTL program (Award No. 2238675) and the industry fellowship through the NSF NRT project (Award No. 1922591).
+PU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 2945-9133
+SN  - 1611-3349
+SN  - 978-3-031-98413-6
+SN  - 978-3-031-98414-3
+J9  - LECT NOTES ARTIF INT
+PY  - 2025
+VL  - 15877
+SP  - 150
+EP  - 164
+DO  - 10.1007/978-3-031-98414-3_11
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001655288800011
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  40
+ER  -
+
+TY  - JOUR
+AU  - Starr, LJ
+AU  - Wickam, MJ
+TI  - Understanding Secondary Educators' Readiness and Pedagogical Content Knowledge for Artificial Intelligence Integration
+T2  - TECHTRENDS
+LA  - English
+KW  - AI knowledge
+KW  - AI-related Pedagogical Content Knowledge (AI-PACK)
+KW  - AI-pedagogical knowledge
+KW  - Artificial intelligence
+KW  - GenAI
+KW  - Review
+AB  - The integration of artificial intelligence (AI) into secondary education is rapidly reshaping the roles and responsibilities of educators. This review applies the promising new AI-PACK conceptual framework to explore how secondary educators leverage AI-related pedagogical content knowledge to prepare themselves and their schools for an AI-powered future. While AI awareness is increasing among secondary educators, many educators remain unprepared to integrate AI tools effectively into their teaching. Literature identifies professional development as the primary way to equip teachers with the pedagogical knowledge needed to integrate AI and AI tools into teaching practices. Gaps remain in understanding the ethical implications of AI use by educators and students, current pedagogical practices for integrating AI tools, and the efficacy of the AI-PACK framework.
+AD  - Komatsu, Milwaukee, WI USAAD  - Bethel Univ, St Paul, MN 55112 USAPU  - SPRINGER INT PUBL AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 8756-3894
+SN  - 1559-7075
+J9  - TECHTRENDS
+JI  - TechTrends
+DA  - APR
+PY  - 2026
+VL  - 70
+IS  - 2
+SP  - 391
+EP  - 397
+DO  - 10.1007/s11528-025-01151-4
+C6  - NOV 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001622468500001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  36
+ER  -
+
+TY  - JOUR
+AU  - Radvila, V
+AU  - Bredelyte, A
+AU  - Lekutiene, K
+TI  - Empowering STEAM Educators through AI : A Conceptual Framework for Adaptive, Inclusive Professional Development
+T2  - SOCIAL WELFARE INTERDISCIPLINARY APPROACH
+LA  - English
+KW  - Artificial Intelligence
+KW  - teacher professional development
+KW  - STEAM education
+KW  - TPACK
+KW  - educational equity
+KW  - design-based research
+AB  - The growing demand for interdisciplinary Science, Technology, Engineering, Arts, and Mathematics (STEAM) education has placed increasing pressure on secondary education teachers to develop integrative, technology-enhanced pedagogical competencies. However, conventional models of professional development (PD) often fall short in addressing the complex, practice-based learning needs required for effective STEAM instruction. This conceptual study explores the potential of Artificial Intelligence (AI) to transform teacherPD by synthesizing recent high-impactliterature (2018-2025) across the fields of educational technology, learning sciences, and AI ethics. Four thematic strands are identified: personalization of learning, enhancement of Technological Pedagogical Content Knowledge (TPACK), support for collaboration and reflection, and challenges related to ethics, equity, and teacher readiness. In response, the paper proposes the Adaptive AI-STEAM PD Cycle (A2SPDC)-a six-phase framework that integrates AI-driven assessment, personalized pathways, practice environments,feedback, peer collaboration, and reflective analytics. The framework aims to promote context-sensitive, teacher-centered, and ethically responsible professional learning. While conceptual in nature, this work contributes a theoretically grounded model toguiding future empirical research and policy design, with the broader goal of supporting equitable, innovative, and socially responsive teacher development in STEAM education.
+AD  - Klaipeda Univ, Klaipeda, LithuaniaC3  - Klaipeda UniversityPU  - VILNIUS UNIV PRESS
+PI  - VILNIUS
+PA  - 9 SAULETEKIO AV, VILNIUS, LITHUANIA
+SN  - 2029-7424
+SN  - 2424-3876
+J9  - SOC WELF INTERDISCIP
+JI  - Soc. Welf. Interdiscip. Approach
+PY  - 2025
+VL  - 15
+SP  - 160
+EP  - 174
+DO  - 10.15388/SW.2025.15.9
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001619420000002
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  50
+ER  -
+

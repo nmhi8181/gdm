@@ -1,0 +1,10 @@
+Report: D:\codex\gdm\ref\downloaded_articles\reports_test5\download_report_20260405_120859.csv
+Generated: 2026-04-05 12:08:59
+
+Status summary:
+no_open_pdf_found: 3
+oa_found_but_not_downloaded: 1
+downloaded_pdf: 1
+
+Downloaded files:
+D:\codex\gdm\ref\downloaded_articles\pdf_test5\002_Artificial Intelligence Literacy Scientific Impact of LearningML Software.pdf
